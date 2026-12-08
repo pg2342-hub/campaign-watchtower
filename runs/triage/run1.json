@@ -1,542 +1,446 @@
 {
- "prompt": "2f059cc41a97",
+ "prompt": "649205168ad3",
  "model": "claude-opus-5-5",
  "effort": "low",
  "usage": {
-  "input_tokens": 63641,
-  "output_tokens": 27195,
-  "cache_read_input_tokens": 80470,
+  "input_tokens": 51135,
+  "output_tokens": 19710,
+  "cache_read_input_tokens": 65614,
   "cache_creation_input_tokens": 1238
  },
- "cost_usd": 0.4104,
+ "cost_usd": 0.309,
  "results": {
-  "A033": {
-   "cause": "other",
-   "verdict": "act",
-   "owner": "distributor_rep",
-   "confidence": 45,
-   "next_step": "On the next scheduled call, the distributor rep should check SMOKIN' JOE'S #17 shelf stock of McCormick vodka and cream liqueur and offer a reorder.",
-   "reason": "The account is still buying strongly from all suppliers (22.8\u201381.2 cases a week in the last 4 weeks, versus 13.7\u201324.2 last year), so it has not stopped ordering. Rivals in the category stayed sporadic (at most 1.2 cases in any week), so no competitor took the volume. McCormick normally orders in small lumpy bursts (2.1, 1.0, 2.2 cases with gaps of up to 3 weeks), and last year these same weeks were also thin (1.1 cases total). That makes this 4-week gap likely ordering noise, which is worth a light check rather than an escalation."
-  },
-  "A008": {
-   "cause": "lost_to_competitor",
-   "verdict": "act",
-   "owner": "distributor_rep",
-   "confidence": 62,
-   "next_step": "Have the distributor rep visit Casey's #2792 this week to check shelf placement for Jagermeister and ask why Park Street Imports liqueur/tequila replaced its reorders.",
-   "reason": "Jagermeister went from 7.8 cases over 9 of 13 weeks to 0 for the last 4 weeks. Over those same weeks the store's all-supplier volume held at 7.6\u201324.2 cases, and Park Street Imports went from 0 to 0.4, 0.4 and 1.7 cases in the same categories, so this is not a store closure or a feed gap."
-  },
-  "A038": {
-   "cause": "territory_decline",
-   "verdict": "act",
-   "owner": "supplier_rep",
-   "confidence": 60,
-   "next_step": "Have the McCormick field rep pull Dallas County account-level vodka orders for November and visit the accounts whose orders lapsed since late October to restore placements.",
-   "reason": "McCormick fell to 4.4 cases a week (2.7, 3.0, 8.5, 3.3) against 10.4 a week in the same weeks last year. All suppliers held near 1,061 against about 1,080 before. Blue Ox (about 14) and USDP stayed flat, and Gallo rose only about 1.7 a week, so no single rival clearly took the volume; the 18.6 spike on 10/26 inflates the baseline, which keeps confidence moderate."
-  },
-  "A055": {
-   "cause": "other",
-   "verdict": "no_action",
-   "owner": "none",
-   "confidence": 45,
-   "next_step": "Keep the alert open and re-check Campari America orders at this Walmart over the next 4 weeks before raising it with the supplier or distributor rep.",
-   "reason": "Campari's history here is sparse (only 2.2 cases in the 12 weeks shown, and last year also had many zero weeks), while all-supplier volume continues (41-120 cases/week) and rival category volume stayed small and flat (Blue Ox, Laird and USDP each ~0-2.3 cases/week with no rise), so this looks like irregular low-volume ordering, not a competitor takeover, closure or data gap."
-  },
-  "A063": {
-   "cause": "seasonal_pattern",
-   "verdict": "no_action",
-   "owner": "none",
-   "confidence": 80,
-   "next_step": "Close the alert and re-check Polk County after the December holiday weeks against last year's same weeks.",
-   "reason": "Last 4 weeks averaged 32.3 vs 22.6 in the same weeks last year, and last year also fell from a 61.5 average in the prior 8 weeks, so this year is running above last year; all suppliers held near 10,000/week and no rival rose to take the volume."
-  },
-  "A065": {
-   "cause": "data_feed_gap",
-   "verdict": "route_to_ops",
-   "owner": "platform_ops",
-   "confidence": 62,
-   "next_step": "Have platform ops confirm whether Johnson County shipment data for the weeks of 2026-11-16 and 2026-11-23 is complete before alerting the supplier, then rerun the comparison once the late data arrives.",
-   "reason": "All-supplier volume in Johnson County fell to 1,571.9 and 1,198.5 cases in the last two weeks, against roughly 2,700\u20133,100 before and 3,381.6 and 2,230.1 in the same weeks last year, so the whole territory dropped at once. The supplier's 8-week baseline of 15.3 was also inflated by a one-off 42.7-case week on 9-28, and its 7.8 and 7.1 cases in the weeks of 11-09 and 11-16 are close to last year's 9.7 and 14.4 range."
-  },
-  "A029": {
-   "cause": "territory_decline",
-   "verdict": "act",
-   "owner": "supplier_rep",
-   "confidence": 45,
-   "next_step": "Have the Gallo rep pull Webster County account-level brandy and flavored vodka orders for the last 4 weeks and visit the top accounts whose orders fell versus September\u2013October.",
-   "reason": "Gallo averaged 6.4 cases a week in the last 4 weeks versus 9.0 before, while all suppliers rose from about 438 to 497 and last year held flat (7.7 vs 7.65), but the earlier average was inflated by one-off 15.4 and 12.7 weeks and no rival rose steadily (Park Street's 25.0 is a single spike), so this is a modest, possibly noisy decline."
-  },
-  "A016": {
-   "cause": "account_stopped_everything",
-   "verdict": "route_to_ops",
-   "owner": "platform_ops",
-   "confidence": 80,
-   "next_step": "Ops should check whether Willys Wine & Spirits Bettendorf is still licensed and open, and whether its orders are still reaching the state feed, before anyone contacts Gallo.",
-   "reason": "All-supplier volume at this account fell from 187.8\u2013279.2 cases a week to 0.0 for four straight weeks starting 2026-11-02, and every tracked rival went to 0.0 at the same time, so Gallo's drop from 7.1 to 0.0 is an account-wide stop and not a competitive loss; last year the store kept ordering (35.6\u201379.9 cases), so this is not seasonal either."
-  },
-  "A047": {
-   "cause": "account_stopped_everything",
-   "verdict": "route_to_ops",
-   "owner": "platform_ops",
-   "confidence": 85,
-   "next_step": "Platform ops should check DHAKALS LLC's license status and whether its orders are reaching the state feed before anyone contacts Moet Hennessy USA.",
-   "reason": "All-supplier orders at the account dropped from 13.0-25.2 cases a week to 0.0 in each of the last 4 weeks, against 14.6-19.9 the same weeks last year, and rivals Remy and Campari also went to 0, so this is an account-wide stop rather than a Moet-specific loss."
-  },
-  "A059": {
-   "cause": "seasonal_pattern",
-   "verdict": "no_action",
-   "owner": "none",
-   "confidence": 50,
-   "next_step": "Leave this alert closed and recheck the account in four weeks; escalate to the distributor rep only if orders are still zero by late December while Park Street keeps ordering.",
-   "reason": "The brand's ordering here is sporadic: 0.0 from 2026-09-07 through 09-28, then only 1.2, 1.0 and 1.3 cases. Last year these same weeks were also near zero (1.0 then 0.0 from 11/09 to 11/23). The store is still buying from all suppliers (16.6\u201336.6 cases a week, in line with its September lull), and rivals only show scattered 1.0\u20131.2 case orders, so no competitor is clearly taking the volume."
-  },
-  "A020": {
-   "cause": "account_stopped_everything",
-   "verdict": "route_to_ops",
-   "owner": "platform_ops",
-   "confidence": 88,
-   "next_step": "Platform ops should check whether QUICK MART / HIAWATHA is still open and licensed, or whether its orders stopped reaching the feed, before anyone contacts Gallo.",
-   "reason": "All-supplier orders at the account went from 16.9-36.9 cases a week to 0.0 in each of the last 4 weeks, against 18.7-27.9 in the same weeks last year, and rivals McCormick (2.3-6.4 to 0.0) and Laird also went to zero, so no competitor took Gallo's volume."
-  },
-  "A036": {
-   "cause": "data_feed_gap",
-   "verdict": "route_to_ops",
-   "owner": "platform_ops",
-   "confidence": 75,
-   "next_step": "Have platform ops check whether the Black Hawk County state shipment feed for the weeks of 11-16 and 11-23 is complete before anyone contacts McCormick.",
-   "reason": "All-supplier volume fell to 1,165.5 and 1,028.7 cases in the last two weeks, against roughly 2,300-3,100 before and 2,308.1 and 1,702.7 in the same weeks last year, while Laird (23.8, 20.2), Gallo (9.9, 9.8) and Blue Ox (12.8, 8.5) dropped together with McCormick (20.9, 17.1), so this points to incomplete data rather than lost demand or a rival taking the volume."
-  },
-  "A014": {
-   "cause": "seasonal_pattern",
-   "verdict": "no_action",
-   "owner": "none",
-   "confidence": 60,
-   "next_step": "Keep watching Dubuque County and re-check after the first two December weeks, especially once the Thanksgiving week settles.",
-   "reason": "The 8.8 baseline is inflated by a single 23.1-case spike on 10-19 (about 6.7 a week without it), and the last-4-week average of 5.8 is in line with last year's 5.5 for the same weeks, when last year also fell from 8.2. All-supplier volume held at 1,506\u20132,124 a week, and no rival rose in a sustained way: Campari's 19.5 was a one-week spike."
-  },
-  "A043": {
-   "cause": "lost_to_competitor",
-   "verdict": "act",
-   "owner": "supplier_rep",
-   "confidence": 45,
-   "next_step": "Have the Ole Smoky rep visit Fareway #980 Knoxville this week to check shelf placement in Tennessee whiskey/flavored spirits and pitch a reorder against the Park Street items that just came in.",
-   "reason": "Ole Smoky ordered only small 0.5-case drops (1.5 cases in the 12 weeks shown) and has had none since 10-19, while the store kept buying overall (153.3 and 36.8 cases in mid-November) and Park Street rose from 0 to 4.7 cases in 11-16; however, volumes are tiny and last year was similarly sparse, so confidence is moderate."
-  },
-  "A035": {
-   "cause": "other",
-   "verdict": "no_action",
-   "owner": "none",
-   "confidence": 55,
-   "next_step": "Leave the alert closed and re-check McCormick orders at this account after two more weeks of data before raising it with anyone.",
-   "reason": "McCormick is a sporadic ~1-case orderer here (3 orders, 3.5 cases in the 12 weeks shown; last year also 0-1 cases most weeks with gaps of 3+ weeks), the account kept buying (9.1-18.9 cases/week from all suppliers in the latest 4 weeks), and no rival clearly took the volume (Laird 1.2, USDP 0-1 cases), so a 4-week gap is within its normal pattern."
-  },
-  "A021": {
-   "cause": "lost_to_competitor",
-   "verdict": "act",
-   "owner": "distributor_rep",
-   "confidence": 40,
-   "next_step": "Have the distributor rep visit Fareway #177 Fort Madison this week to check Gallo's bourbon and gin shelf facings and reorder status, and get the store back on its usual small Gallo order.",
-   "reason": "Gallo went from 1.4 cases over the 8 weeks to Oct 26 to 0.0 over the 4 weeks since, while the store kept buying overall (160.7, 14.3, 23.3, 11.0 cases) and Infinium (0.5) and Cedar Ridge (0.2) picked up small orders in the same categories. Confidence is low because the volumes are tiny, last year was near zero in these weeks too (0.4 total), and no single rival clearly took the volume."
-  },
   "A026": {
-   "cause": "other",
-   "verdict": "no_action",
-   "owner": "none",
-   "confidence": 50,
-   "next_step": "Re-check Marshall County Gallo cases after the first two post-Thanksgiving weeks, using a baseline without the 17.3-case Oct 26 spike, before alerting the supplier.",
-   "reason": "The 36% drop is mostly artifact: the 10.1 baseline is inflated by a one-off 17.3-case week (about 9.0 without it), and the lowest week is Thanksgiving week (3.8). Meanwhile all suppliers fell about 16% (668 to 558 a week, 422 and 419 in mid-November against 745 and 869 last year), and rivals Park Street and USDP did not gain. That rules out a clean competitor loss, a territory decline or a feed gap."
-  },
-  "A027": {
-   "cause": "territory_decline",
-   "verdict": "act",
-   "owner": "supplier_rep",
-   "confidence": 50,
-   "next_step": "Have the Gallo rep pull Warren County account-level vodka orders for the last four weeks, find which stores cut or skipped orders, and schedule visits to the top ones this week.",
-   "reason": "Gallo fell from about 8.2/wk (excluding the 22.7 Labor Day spike) to 5.0/wk, with a steady slide of 8.0, 6.1, 3.6, then 2.4, and sits below last year's 6.9/wk for the same weeks; all suppliers held near 440-560/wk, and rivals Blue Ox (about 12.8) and McCormick (about 9.9) were steady to slightly up, so no single rival clearly took the volume, though the small case counts keep this noisy."
-  },
-  "A018": {
-   "cause": "seasonal_pattern",
-   "verdict": "no_action",
-   "owner": "none",
-   "confidence": 55,
-   "next_step": "Leave the alert closed and recheck THE BOONEDOCKS' Gallo orders in late spring, when last year's ordering resumed, before raising it with anyone.",
-   "reason": "Last year Gallo also went to 0.0 in the same four weeks (Nov 2 through Nov 23) after small fall orders of 0.0 to 0.7, while all-supplier volume held at 17.0 to 45.5 against 23.3 to 39.6 last year, and rivals took only 1.3 cases once (Laird, Nov 2), so this looks like the account's usual off-season lull, not a lost account."
-  },
-  "A030": {
-   "cause": "account_stopped_everything",
-   "verdict": "route_to_ops",
-   "owner": "platform_ops",
-   "confidence": 85,
-   "next_step": "Platform ops should check whether DHAKALS LLC's license is still active and whether its orders are reaching the state feed before anyone contacts McCormick.",
-   "reason": "All-supplier orders at the account fell from 13.0\u201325.2 cases a week to 0.0 in all four weeks starting 2026-11-02, alongside McCormick, and no rival vodka supplier picked up any volume, while last year the account kept ordering 14.6\u201319.9 cases in the same weeks."
-  },
-  "A034": {
-   "cause": "lost_to_competitor",
-   "verdict": "act",
-   "owner": "distributor_rep",
-   "confidence": 45,
-   "next_step": "Have the distributor rep visit Uptown Liquor this week to check McCormick vodka and cream liqueur shelf placement and ask whether the store switched to Gallo or another brand, and offer a reorder.",
-   "reason": "The account kept buying normally (29-36 cases/week from all suppliers in the last 4 weeks), and McCormick went to 0 after ordering 2.2 cases on 10-26, while Gallo showed up with 2.2 cases on 11-09 in the same categories; last year McCormick ordered about 1 case/week in these same weeks, so this is not seasonal, though the volumes are small and the evidence is thin."
-  },
-  "A056": {
-   "cause": "other",
-   "verdict": "no_action",
-   "owner": "none",
-   "confidence": 55,
-   "next_step": "Leave the alert closed and re-check Campari America at this account after four more weeks of orders, routing it to the distributor rep only if the zero streak continues past the holidays.",
-   "reason": "Campari's volume here is tiny and sporadic: it ran 0.0\u20130.2 cases most weeks, and two October spikes (1.0, 1.2) inflated the baseline. Last year it also sat at 0.0\u20130.2 in November. All suppliers held steady at 19.5\u201332.2, so the account is still buying, and rivals in the category show no matching rise (Gallo 0.2, Jagermeister 0.2). The quiet stretch looks like ordinary noise, not lost business."
-  },
-  "A007": {
-   "cause": "other",
-   "verdict": "act",
-   "owner": "distributor_rep",
-   "confidence": 50,
-   "next_step": "Have the distributor rep visit Hy-Vee Red Oak this week to check Jagermeister shelf stock and place a holiday reorder.",
-   "reason": "The store kept buying overall (51\u2013107 cases a week in the last 4 weeks, in line with last year's 56\u2013118), and rival cordials stayed near zero (at most 0.2 cases a week), yet Jagermeister went from 1.2\u20132.2 case orders to 0.0 for 4 weeks when last year it ordered 4.0 cases in the same pre-holiday weeks; this points to an account-level lapse that no category rival took, so it is not seasonal or a data gap."
-  },
-  "A001": {
-   "cause": "seasonal_pattern",
-   "verdict": "no_action",
-   "owner": "none",
-   "confidence": 55,
-   "next_step": "Leave the alert closed and recheck HY-VEE #4 Cedar Ridge orders after the first two December weeks, raising it with the distributor rep only if orders stay at zero past the point where last year's pattern picked up.",
-   "reason": "Cedar Ridge orders here come in lumps (5.0 cases on 10-26, otherwise 0-1), and the same four weeks last year totaled only 0.4 cases. The store kept buying from all suppliers (120-194 cases a week), and no rival rose: Blue Ox stayed at 0-3.3 and Gallo and McCormick stayed under 1.2. So the quiet stretch matches last year's lull rather than a loss."
-  },
-  "A010": {
-   "cause": "territory_decline",
-   "verdict": "act",
-   "owner": "supplier_rep",
-   "confidence": 50,
-   "next_step": "Have the Mast-Jagermeister rep pull Pottawattamie County account-level orders for the last 4 weeks and visit the top accounts whose Jagermeister orders fell to find where the volume went.",
-   "reason": "Mast-Jagermeister fell from 19.2 to 10.9 cases a week while all suppliers held steady (about 1,560 vs 1,577 a week). The same weeks last year averaged 14.7, against 13.3 in the 8 weeks before, so this is not a seasonal dip, and no rival rose (Campari dropped to 0.1\u20138.7), which makes this a lower-confidence call given how noisy the weekly numbers are and that the category's rivals also softened."
-  },
-  "A054": {
-   "cause": "other",
-   "verdict": "no_action",
-   "owner": "none",
-   "confidence": 55,
-   "next_step": "Leave this alert closed and re-check Campari America at WAL-MART 0559 after four more weeks to see whether sporadic orders resume.",
-   "reason": "The visible weeks show Campari ordering only sporadically (1.0, 1.2, 1.2 cases across 12 weeks, versus 2.2 and 1.0 last year), so four zero weeks fit its normal intermittent pattern; the account's total stayed steady at 40-63 cases and rivals in the category bought only 0.5-1.0 cases, so nothing points to a lost account, a closed store, or a feed gap."
-  },
-  "A012": {
-   "cause": "data_feed_gap",
-   "verdict": "route_to_ops",
-   "owner": "platform_ops",
-   "confidence": 85,
-   "next_step": "Have platform ops check whether Story County order data for the weeks of 2026-11-16 and 2026-11-23 arrived complete from the state feed, then re-run the alert once those weeks are backfilled.",
-   "reason": "All-supplier cases in Story County fell from about 1,400-1,950 a week to 380.7 and 241.7 in the last two weeks, against 1,409.7 and 1,008.2 the same weeks last year; tracked rivals Campari (1.1, 0.7) and Remy (1.0, 0.0) collapsed at the same time, so Mast-Jagermeister's drop to 4.2 and 0.2 reflects missing data, not lost demand. The 4-week average was also pulled down by comparison to a 34.3-case spike in the week of 2026-10-05."
-  },
-  "A009": {
-   "cause": "account_stopped_everything",
-   "verdict": "route_to_ops",
-   "owner": "platform_ops",
-   "confidence": 85,
-   "next_step": "Have platform ops check DHAKALS LLC's license status and whether its orders are still reaching the state data feed before anyone contacts the supplier.",
-   "reason": "All-supplier orders at the account dropped from 13\u201325 cases a week to 0.0 in each of the last 4 weeks, against 14.6\u201319.9 a year ago, and the rival William Grant also went to 0.0, so the account stopped everything rather than switching brands."
-  },
-  "A060": {
-   "cause": "other",
-   "verdict": "no_action",
-   "owner": "none",
-   "confidence": 55,
-   "next_step": "Leave the alert closed and recheck this account in four weeks, escalating to the distributor rep only if Prestige stays at zero while category rivals keep ordering.",
-   "reason": "Prestige is a tiny, sporadic line here (5.2 cases over 13 weeks, never more than 2.3 in a week, with multi-week zero runs last year too), the account kept buying overall (168.4 and 69.3 cases in mid-November), and rivals were also mostly at zero with only Park Street's 5.0 cases, so a four-week gap looks like normal lumpiness rather than a loss."
-  },
-  "A005": {
-   "cause": "other",
-   "verdict": "act",
-   "owner": "distributor_rep",
-   "confidence": 45,
-   "next_step": "Have the distributor rep check Jagermeister stock at SAVE MORE Davenport on the next call and take a reorder if the shelf is low.",
-   "reason": "The store is still buying overall (79.4 and 46.1 cases in the last two weeks; the 0.0 week of 11-09 looks like a one-week blip), so it has not closed. No rival clearly took the volume: William Grant fell to 0.5 and 0.0 and Campari's 1.5 is a single week. Jager's orders are small and lumpy, and last year it also went four straight weeks at 0.0 (10-19 to 11-09), so this looks like a normal ordering gap, though this year's 0 trails last year's 2.8 for the same weeks."
-  },
-  "A028": {
-   "cause": "other",
-   "verdict": "no_action",
-   "owner": "none",
-   "confidence": 70,
-   "next_step": "No outreach needed; recheck Dickinson County Gallo volume after two more non-holiday weeks, with the Labor Day spike excluded from the baseline.",
-   "reason": "The 10.0 baseline is inflated by a one-off 30.7-case Labor Day week; without it the prior 7 weeks average 7.0, close to the recent 6.6, which is above last year's 5.7 for the same weeks, while all-supplier volume (380\u2013692) and rival suppliers show no shift."
-  },
-  "A024": {
-   "cause": "data_feed_gap",
-   "verdict": "route_to_ops",
-   "owner": "platform_ops",
-   "confidence": 80,
-   "next_step": "Have platform ops check whether the state shipment feed for Black Hawk County is complete for the weeks of 2026-11-16 and 2026-11-23, and backfill it before anyone contacts Gallo.",
-   "reason": "Gallo fell from 69.9 to 29.1 and 26.0 cases in the last two weeks, while all suppliers in the county fell at the same time from 2,296.9 to 1,165.5 and 1,028.7 (about half of last year's 2,308.1 and 1,702.7), and the rivals collapsed too (Park Street fell from 31.2 to 5.1 and 2.0), so no competitor took the volume and this is not seasonal (Gallo's same weeks last year were 64.4 and 60.7)."
-  },
-  "A064": {
-   "cause": "other",
-   "verdict": "no_action",
-   "owner": "none",
-   "confidence": 60,
-   "next_step": "Close the alert and re-check Sioux County after 4 more weeks, using a baseline that excludes the Labor Day week.",
-   "reason": "The 17.0 baseline is inflated by a single 64.2-case Labor Day week; without it the prior 7 weeks average about 10.3, close to the recent 8.5. All-supplier volume held at 235\u2013427 cases a week, and no rival in Canadian whisky or cordials gained more than about 4 cases, so this looks like a one-off holiday spike rather than a real decline."
-  },
-  "A019": {
-   "cause": "seasonal_pattern",
-   "verdict": "no_action",
-   "owner": "none",
-   "confidence": 55,
-   "next_step": "Leave the alert closed and recheck T-0086 Gallo orders in early January to confirm the account picks the brand back up after the holiday period, as it did last year.",
-   "reason": "Last year Gallo also had 0.0 cases at this store in every week from 09-28 through 11-23, the account is still ordering lumpily from other suppliers (6.0 and 3.2 cases in the last 4 weeks), and no tracked rival buys Gallo's categories here, so there is no sign of a lost sale."
-  },
-  "A050": {
-   "cause": "account_stopped_everything",
-   "verdict": "route_to_ops",
-   "owner": "platform_ops",
-   "confidence": 70,
-   "next_step": "Platform ops should check whether SUPER SAVER LIQOR / MUSCATINE is still licensed and whether its orders are reaching the state feed before anyone contacts the supplier.",
-   "reason": "All-supplier volume at the account fell to 0.0 in three of the last four weeks (Nov 2, Nov 16, Nov 23), against 5.9\u201317.0 last year; no other tracked supplier sells imported brandies here, so this is not a competitor loss."
-  },
-  "A048": {
    "cause": "account_stopped_everything",
    "verdict": "route_to_ops",
    "owner": "platform_ops",
    "confidence": 80,
-   "next_step": "Platform ops should check whether ROYAL FOOD & LIQUOR's license is still active and whether its orders are still reaching the state feed before anyone contacts Moet Hennessy USA.",
-   "reason": "All-supplier volume at the account fell from 14.4-20.8 cases a week to 0.0 for the three weeks from 2026-11-09 while last year held 8.8-18.2, and rivals Remy, Campari and Park Street also went to 0.0, so this is the account stopping everything rather than a loss to a competitor."
+   "next_step": "Platform ops should check Mega Saver Council Bluffs' license and store status and confirm whether its orders are still reaching the state data feed before anyone contacts McCormick.",
+   "reason": "All-supplier orders at this account dropped from 5.7\u201310.4 cases a week to 0.0 in each of the last 4 weeks, at the same moment McCormick (1.1 the week before) and rivals Laird and Gallo went to zero, so no competitor took the volume; last year the same weeks had 1.3\u20139.6 cases, so this is not a seasonal pattern."
   },
-  "A040": {
-   "cause": "other",
-   "verdict": "act",
-   "owner": "distributor_rep",
-   "confidence": 45,
-   "next_step": "Have the distributor rep visit Hy-Vee Fort Dodge (1192) this week to check Ole Smoky shelf stock, whether the 4.5-case load-in from Sept 28 is still selling through, and take a reorder.",
-   "reason": "The store keeps buying overall (22.5\u2013108.3 cases a week, in line with last year), no tracked rival in Tennessee whiskey or flavored spirits picked up volume, and Ole Smoky's 8 straight zero weeks (versus 3.3 cases last year over the same stretch) look like a small, lumpy account-level lapse, possibly overstock after the 4.5-case order, rather than a competitor loss, closure, data gap, or seasonal dip."
-  },
-  "A002": {
-   "cause": "other",
-   "verdict": "no_action",
-   "owner": "none",
-   "confidence": 55,
-   "next_step": "Recheck this account after the week of 2026-12-07, when its roughly six-week 5-case reorder would be due, and escalate to the distributor rep only if it is still at zero.",
-   "reason": "Cedar Ridge orders here in lumpy 5-case drops (9/14, 10/26) with 0.5-case fills between, so four empty weeks fit that cadence; the store kept buying (56-202 cases/week before the Thanksgiving 0.2 blip) and rivals in the category held flat (Blue Ox ~3 cases/week, McCormick and Gallo near 1), so no competitor took the volume."
-  },
-  "A022": {
-   "cause": "seasonal_pattern",
-   "verdict": "no_action",
-   "owner": "none",
+  "A042": {
+   "cause": "account_stopped_everything",
+   "verdict": "route_to_ops",
+   "owner": "platform_ops",
    "confidence": 80,
-   "next_step": "Note the alert as seasonal and recheck Gallo's Polk County cases against last year's weeks in early December.",
-   "reason": "Last year Gallo dropped the same way in the same weeks: 106.1, 119.5, 114.8 and 92.4, against this year's 129.2, 111.0, 141.5 and 90.7, which average about 108 last year versus 118 now; all suppliers held near 10,000 a week, and rivals Blue Ox (about 196) and McCormick (about 188) stayed flat, so no competitor took the volume."
-  },
-  "A025": {
-   "cause": "data_feed_gap",
-   "verdict": "route_to_ops",
-   "owner": "platform_ops",
-   "confidence": 85,
-   "next_step": "Have platform ops confirm whether Story County order data for the weeks of 2026-11-16 and 2026-11-23 is complete before anyone contacts Gallo.",
-   "reason": "All-supplier cases in Story County fell from 1,398.5 to 380.7 and then 241.7 in the last two weeks, against 1,409.7 and 1,008.2 last year, and every tracked vodka rival collapsed at the same time (Blue Ox 19.1 to 1.2), so Gallo's drop from 32.3 to 4.4 reflects missing data rather than a change in demand."
-  },
-  "A013": {
-   "cause": "territory_decline",
-   "verdict": "act",
-   "owner": "supplier_rep",
-   "confidence": 65,
-   "next_step": "Have the Mast-Jagermeister rep pull Woodbury County account-level orders for the last 4 weeks, identify which regular buyers cut back, and call on the top three this week.",
-   "reason": "Mast-Jagermeister fell to 5.9 cases/week (6.8, 5.5, 7.2, 4.0) from 9.9, while all suppliers held around 1,800/week, last year rose to 7.8-15.4 in the same weeks rather than dipping, and no rival clearly took the volume (Campari 5.6-16.0 is in its usual range, Remy and Infinium are small)."
-  },
-  "A062": {
-   "cause": "other",
-   "verdict": "no_action",
-   "owner": "none",
-   "confidence": 55,
-   "next_step": "Close the alert as noise and let the platform's normal monitoring re-flag the account only if it gets a cumulative volume threshold, for example 1+ case per quarter.",
-   "reason": "The supplier's whole baseline was 0.5 cases over 13 weeks, and the table shows only one order (0.1 on 10-26), not the 11 order weeks the alert claims; meanwhile the account kept buying from all suppliers (8.7\u201314.2 cases most weeks, 11.0 at Thanksgiving, with a one-off -0.1 return on 11-16), and category rivals bought only sporadically (Blue Ox 1.3, USDP 0.9), so no competitor clearly took a meaningful volume."
-  },
-  "A046": {
-   "cause": "territory_decline",
-   "verdict": "act",
-   "owner": "supplier_rep",
-   "confidence": 55,
-   "next_step": "Have the Ole Smoky rep pull account-level Johnson County orders for Nov 2\u20139 to find which accounts stopped reordering and call them this week, and flag the Nov 16\u201323 all-supplier shortfall to platform ops so it is not read as demand.",
-   "reason": "Ole Smoky fell to 4.7 and 2.9 cases in Nov 2\u20139, against 7.6 and 8.2 last year, while all suppliers held near normal (3,066.5 and 2,674.7). The later all-supplier collapse to 1,571.9 and 1,198.5 looks like a feed gap that does not explain the earlier drop, and the only tracked rival, Park Street, shipped about 0 cases, so no competitor took the volume."
-  },
-  "A066": {
-   "cause": "territory_decline",
-   "verdict": "act",
-   "owner": "supplier_rep",
-   "confidence": 64,
-   "next_step": "Have the supplier rep pull the Dickinson County account list for Canadian whisky and spiced rum and visit the top accounts whose orders fell since October, checking for lost shelf space, stockouts, or pricing problems.",
-   "reason": "The last 4 weeks averaged 4.7 cases, against 15.7 in the same weeks last year. The 13.9 baseline is inflated by 33.2 and 30.6 in early September. Even so, the drop is real: all suppliers rose from about 504 to 550 a week, and tracked rivals stayed near 0\u20131 cases, so no competitor took the volume."
-  },
-  "A052": {
-   "cause": "lost_to_competitor",
-   "verdict": "act",
-   "owner": "distributor_rep",
-   "confidence": 55,
-   "next_step": "Have the distributor rep visit MK Minimart this week to check the imported brandy shelf and ask why Moet Hennessy (Hennessy) reorders stopped while Infinium Spirits started, then pitch a restock.",
-   "reason": "Moet Hennessy went to 0.0 cases for the last 4 weeks while the account's all-supplier volume held steady (5.2\u201311.1 cases a week, close to last year's 5.4\u20139.6), and Infinium Spirits started ordering imported brandies in those same weeks (0.5, 0.5, 0.9) after zero before; last year had small Moet orders (0.4, 0.9) in these weeks, so this is not a seasonal dip, though the volumes are small enough that confidence is moderate."
-  },
-  "A041": {
-   "cause": "other",
-   "verdict": "no_action",
-   "owner": "none",
-   "confidence": 55,
-   "next_step": "Leave the alert closed and recheck this account's Ole Smoky orders after the holiday weeks, in mid-December.",
-   "reason": "Ole Smoky here is a tiny, lumpy line: the 8.0 cases are mostly one 5.0-case order on 10-26 plus scattered 0.5s, and last year showed similar sporadic 0-0.9 weeks; meanwhile the store's total orders held (17.7-58.5 cases/week in the last 4 weeks), and no rival orders these categories here, so this is neither a competitor loss nor the store going dark."
-  },
-  "A023": {
-   "cause": "data_feed_gap",
-   "verdict": "route_to_ops",
-   "owner": "platform_ops",
-   "confidence": 72,
-   "next_step": "Have platform ops confirm whether the Johnson County distributor feed for the weeks of 2026-11-16 and 2026-11-23 is complete before anyone contacts Gallo about the drop.",
-   "reason": "All-supplier cases fell to 1,571.9 and 1,198.5 in the last two weeks against 3,381.6 and 2,230.1 last year (about half), and the tracked vodka rivals fell together (Blue Ox 20.8 to 8.8 to 6.8), so Gallo's 46.7 and 27.3 match a county-wide drop rather than a brand loss; Thanksgiving makes the last week lumpy, but it does not explain the 11-16 week."
-  },
-  "A051": {
-   "cause": "other",
-   "verdict": "act",
-   "owner": "supplier_rep",
-   "confidence": 45,
-   "next_step": "Have the Moet Hennessy rep visit H AND A MINI MART /BP this week to check shelf presence of its imported brandy (Hennessy) and ask why reorders stopped.",
-   "reason": "Moet Hennessy went from 5.7 cases over 9 of 13 weeks to 0.0 in the last 4 weeks while the account's all-supplier volume rose (27.5 and 28.6 in two of those weeks vs about 8-15 before), so the account did not stop buying; last year's same weeks were near zero but this account had no Moet history then, so that is no seasonal baseline; tracked rivals in the category stayed at about 0, so no competitor visibly took the volume, leaving the cause unexplained by the listed options but worth a sales call."
+   "next_step": "Platform ops should check whether Royal Food & Liquor's license is still active and whether its orders since 2026-11-09 are missing from the state feed, before anyone contacts Moet Hennessy.",
+   "reason": "All-supplier orders at the account went from 14.4-20.8 cases a week to 0.0 for the three weeks from 2026-11-09, while last year those weeks had 8.8-18.2 cases and no rival in imported brandies picked up volume, so the account stopped buying everything rather than switching away from Moet Hennessy."
   },
   "A037": {
    "cause": "seasonal_pattern",
    "verdict": "no_action",
    "owner": "none",
-   "confidence": 78,
-   "next_step": "Close the alert and recheck McCormick's Dubuque County cases against the same weeks last year after the December holiday weeks.",
-   "reason": "Last year the same weeks also fell, from about 26.7 to 12.2 cases a week. This year's 12.8 a week is in line with that, and all-supplier volume held at roughly 1,500 to 2,100 cases a week, so the drop matches the seasonal pattern rather than a lost-share problem."
+   "confidence": 50,
+   "next_step": "Leave the account unflagged and recheck after the December holiday weeks to see whether Ole Smoky orders resume after the 5.0-case load-in on 2026-10-26.",
+   "reason": "The store kept buying from other suppliers (17.7\u201358.5 cases a week in the last 4 weeks), and no tracked rival orders Tennessee whiskey here. Last year the same 4 weeks had only 0.9 cases of Ole Smoky. The recent 0.0 likely reflects small, lumpy 0.5-case ordering after a 5.0-case stock-up, not a lost account."
   },
-  "A049": {
+  "A010": {
+   "cause": "territory_decline",
+   "verdict": "act",
+   "owner": "supplier_rep",
+   "confidence": 70,
+   "next_step": "Have the Jagermeister rep pull Linn County account-level orders for the last 4 weeks versus the prior 8 to find which accounts cut back, and call on the biggest drops this week.",
+   "reason": "Jagermeister fell from about 30.7 to a flat 16 cases a week for 4 straight weeks, while all suppliers held at 3,735-4,917 a week (no feed gap) and the same weeks last year ran 28-44 cases (not seasonal); Campari, William Grant and Remy together added only about 7 cases a week, so no single rival clearly took the roughly 15-case loss."
+  },
+  "A027": {
+   "cause": "lost_to_competitor",
+   "verdict": "act",
+   "owner": "distributor_rep",
+   "confidence": 55,
+   "next_step": "Have the distributor rep visit Newton Market this week to check McCormick vodka shelf presence and pricing against Blue Ox and Gallo, then place a reorder.",
+   "reason": "McCormick went from 7 cases in the prior 8 weeks to 0 in the last 4 (last year it had 2 in those weeks). Over the same span the account's total orders held at 9\u201310 cases a week, plus 28.9 at Thanksgiving, so the store did not stop buying. Blue Ox rose to 5.5 cases (3.0, 1.7, 0.8) and Gallo added 2.3 in the same vodka categories, so this looks like a competitor gain rather than a closure or a data gap. McCormick's ordering is lumpy, so a 4-week gap could still be noise, which keeps confidence moderate."
+  },
+  "A005": {
    "cause": "account_stopped_everything",
    "verdict": "route_to_ops",
    "owner": "platform_ops",
    "confidence": 85,
-   "next_step": "Ops should check whether Quick Mart Hiawatha is still open and licensed, and whether its orders are reaching the state feed, before anyone contacts Moet Hennessy.",
-   "reason": "All-supplier cases at this account fell from 22.2 in the week of 10-26 to 0.0 in each of the last 4 weeks, while last year those weeks ran 18.7\u201327.9, so the whole account stopped, not just Moet Hennessy; no rival brandy supplier is tracked here to suggest a switch."
+   "next_step": "Ops should check whether MEGA SAVER / COUNCIL BLUFFS closed, lost its license, or dropped out of the state feed, before anyone contacts the supplier.",
+   "reason": "All-supplier cases at this account fell from 5.7\u201310.4 per week through 2026-10-26 to 0.0 in each of the last 4 weeks, while last year those weeks had 1.3\u20139.6, so the account stopped buying everything, not just Mast-Jagermeister."
   },
-  "A042": {
-   "cause": "other",
-   "verdict": "act",
-   "owner": "distributor_rep",
-   "confidence": 45,
-   "next_step": "Have the distributor rep visit Newton Quickstop this week to check Ole Smoky shelf stock and ask why reorders stopped, offering a reorder if the shelf is empty.",
-   "reason": "The store kept buying from other suppliers (5.2\u201313.0 cases a week after its last Ole Smoky order of 0.5 on 2026-10-05), so it did not stop ordering everything, and no tracked rival in flavored neutral grain spirits or Tennessee whiskey is ordering here, so there is no visible competitor take-over; last year shows 0.0 for everything, so there is no seasonal baseline, which leaves an unexplained single-brand drop at an active small account."
-  },
-  "A011": {
-   "cause": "seasonal_pattern",
-   "verdict": "no_action",
-   "owner": "none",
-   "confidence": 72,
-   "next_step": "No outreach is needed; re-check Clinton County after the December weeks to confirm Mast-Jagermeister stays in line with last year.",
-   "reason": "Last year the same 4 weeks averaged 6.4 cases against 11.0 in the 8 weeks before (down 42%), close to this year's 7.1 vs 13.0 (down 46%), while all suppliers held at about 1,240-1,430 a week and rivals stayed small and noisy (Campari's 17.9 spike was a single week)."
-  },
-  "A017": {
-   "cause": "lost_to_competitor",
-   "verdict": "act",
-   "owner": "distributor_rep",
-   "confidence": 50,
-   "next_step": "Have the distributor rep visit Sub Express & Gas this week, check whether Gallo vodka is still on the shelf, and pitch a reorder against McCormick.",
-   "reason": "Gallo has been at 0.0 for the last four weeks (and in 6 of the last 8), while all-supplier volume held at 12-23 cases a week, above last year's 11-21, so the store did not stop ordering. McCormick kept buying 1-5 cases a week in the same vodka categories (5.4 on 11-09), though it did not clearly rise as Gallo fell, which is why confidence is only moderate."
-  },
-  "A032": {
-   "cause": "lost_to_competitor",
-   "verdict": "act",
-   "owner": "supplier_rep",
-   "confidence": 50,
-   "next_step": "Have the McCormick rep visit Sioux-Per Center this week, check whether its vodka facings were swapped for Laird, Revelton or Blue Ox, and pitch a reorder.",
-   "reason": "The account kept buying, with 20.4, 10.2 and 13.4 total cases in the three quiet weeks versus 5.7-11.3 last year, so it did not stop ordering. McCormick dropped from 6 cases in Oct to 0, while Laird (1.0), Revelton (1.7) and Blue Ox (2.0) each picked up small American vodka orders. The volumes are small and the account's McCormick ordering was lumpy even before, so confidence is moderate."
-  },
-  "A057": {
-   "cause": "other",
-   "verdict": "no_action",
-   "owner": "none",
-   "confidence": 45,
-   "next_step": "Leave this alert closed and re-check Pit Stop Liquor's Campari America orders after two more weeks of data, escalating to the distributor rep only if the gap continues past mid-December.",
-   "reason": "The alert overstates the history: Campari ordered only about 2.4 cases in 4 weeks, mostly from two 1.0-case orders, and had already gone to 0.0\u20130.2 cases a week since 10-05. The account kept ordering 12\u201320 cases a week from all suppliers, apart from the Thanksgiving week at 5.7. Last year Campari was also tiny here at 0.0\u20130.4 cases a week. No tracked rival in its categories picked up volume, with each at 0.1 cases or less, so this is a tiny, irregular account, not a competitive loss or a data gap."
-  },
-  "A015": {
-   "cause": "other",
-   "verdict": "no_action",
-   "owner": "none",
-   "confidence": 70,
-   "next_step": "Re-baseline this alert with the two one-off spike weeks (20.4 and 21.1 cases) capped or excluded, and confirm the county stays at its usual 3-6 cases a week next week.",
-   "reason": "The 8.5-case baseline is inflated by two large one-off orders (20.4 on 10-05 and 21.1 on 10-26); without them the prior weeks ran about 4.5 a week. The last 4 weeks averaged 4.1, above last year's roughly 3.1 for the same weeks, while all suppliers (about 1,000-1,100 a week) and rivals Campari and Remy held flat, so there is no real decline."
-  },
-  "A044": {
-   "cause": "data_feed_gap",
-   "verdict": "route_to_ops",
-   "owner": "platform_ops",
-   "confidence": 72,
-   "next_step": "Have platform ops check whether Black Hawk County order data for the weeks of 2026-11-16 and 2026-11-23 is complete before telling the supplier anything.",
-   "reason": "All-supplier volume fell to 1,165.5 and 1,028.7 in the last two weeks, against about 2,300 to 3,000 before and 2,308.1 and 1,702.7 last year, so Ole Smoky's drop to 9.8 and 9.4 tracks a county-wide data drop. The 8-week baseline is also inflated by a one-off 137.7-case week on 2026-10-12, and Park Street Imports shows no gain."
-  },
-  "A058": {
+  "A023": {
    "cause": "territory_decline",
    "verdict": "act",
    "owner": "supplier_rep",
-   "confidence": 58,
-   "next_step": "Have the Campari America rep pull Pottawattamie County account-level orders for the last 4 weeks, identify the top accounts that cut or skipped orders versus September\u2013October, and call on them this week.",
-   "reason": "Campari fell to 8.6 cases a week from 17.7 while all suppliers held steady (about 1,561 vs 1,577 a week), and last year showed no dip in the same weeks (about 15.7 vs 17.4). No rival clearly took the volume: Jagermeister and Gallo stayed flat, and Prestige's 20.5 was a one-week spike. Weekly swings are large and Thanksgiving fell in the window, which lowers confidence."
+   "confidence": 45,
+   "next_step": "Have the Gallo rep pull Warren County account-level vodka orders for the last four weeks and find which regular accounts slowed or skipped orders since early November.",
+   "reason": "The 50% drop is inflated by the 22.7-case Labor Day week; without it the baseline is about 8.2. Even so, Gallo's last 4 weeks (8.0, 6.1, 3.6, 2.4, avg 5.0) trail the same weeks last year (avg 6.9). All suppliers held steady (about 496 vs 500 a week), and Blue Ox (about 12.7) and McCormick (up from 7.8 to 9.9) gained only modestly, so no single rival clearly took the volume."
   },
-  "A061": {
-   "cause": "seasonal_pattern",
-   "verdict": "no_action",
-   "owner": "none",
-   "confidence": 55,
-   "next_step": "Leave the alert closed and re-check this account in early spring, when last year's ordering would be expected to resume, before raising it with the supplier.",
-   "reason": "The account is still buying normally (17\u201352 cases a week from all suppliers, close to last year), and no rival in the category rose (Campari, Jagermeister and Park Street are all at 0.4 cases a week or less), so it was not lost to a competitor; last year these same 12 weeks held only 0.7 cases of this supplier, against 1.6 this year, so the quiet stretch matches last year's lull."
+  "A043": {
+   "cause": "lost_to_competitor",
+   "verdict": "act",
+   "owner": "distributor_rep",
+   "confidence": 60,
+   "next_step": "Have the distributor rep visit Speedee Mart 1512 this week to check the Hennessy shelf facings and ask why the store switched its imported brandy orders to Misa Imports.",
+   "reason": "Moet Hennessy went from 6.6 cases over 2026-09-07 to 10-19 to 0 for the last 4 weeks, while the store's all-supplier volume held at 3.5-11.2 cases a week and Misa Imports went from 0 to 2.9 cases of imported brandy in those same 4 weeks, which looks like a switch rather than a closure or a data gap."
   },
   "A045": {
    "cause": "data_feed_gap",
    "verdict": "route_to_ops",
    "owner": "platform_ops",
    "confidence": 80,
-   "next_step": "Have platform ops check whether Story County order data for the weeks of 2026-11-16 and 2026-11-23 is complete and backfill it before anyone contacts Ole Smoky.",
-   "reason": "All suppliers in Story County fell from about 1,400-1,950 cases a week to 380.7 and 241.7 in the last two weeks (last year 1,409.7 and 1,008.2), and the 19.5 baseline is inflated by a one-off 119.9-case week on 10-12, while Ole Smoky's other weeks of 3-9 cases are in line with its usual level."
+   "next_step": "Have platform ops check whether the Black Hawk County state shipment feed is complete for the weeks of 2026-11-16 and 2026-11-23 and backfill any missing records before anyone contacts Moet Hennessy.",
+   "reason": "All-supplier volume in the county fell from 2,296.9 to 1,165.5 cases (about half of last year's 2,308.1) in the same week Moet Hennessy fell from 24.5 to 3.6, and rivals Remy (7.2 to 1.3) and Campari (1.7 to 0.4) dropped too, while last year showed no such dip, so the data looks incomplete rather than demand having moved."
   },
-  "A031": {
+  "A020": {
+   "cause": "data_feed_gap",
+   "verdict": "route_to_ops",
+   "owner": "platform_ops",
+   "confidence": 80,
+   "next_step": "Have platform ops check whether the state shipment feed for Black Hawk County is complete for the weeks of 2026-11-16 and 2026-11-23 before anyone contacts Gallo.",
+   "reason": "Gallo fell from 69.9 to 29.1 and 26.0 in the last two weeks, and all suppliers fell at the same time from 2,296.9 to 1,165.5 and 1,028.7 (about half of last year's 2,308.1). Tracked rivals also collapsed, with Park Street at 5.1 and 2.0, so no competitor took the volume and the drop points to incomplete data rather than lost demand."
+  },
+  "A052": {
+   "cause": "other",
+   "verdict": "no_action",
+   "owner": "none",
+   "confidence": 70,
+   "next_step": "Close the alert, and adjust this rule to use a median or spike-trimmed baseline so single large loads like the Labor Day week don't trigger it.",
+   "reason": "The 17.0 baseline is inflated by two one-off spikes, 64.2 in the Labor Day week and 31.7 on 10/26. Without them the prior weeks ran about 2\u201312 cases (median about 7), so the recent 7.0, 12.5, 6.5 and 8.0 are in line. All-supplier volume held at 235\u2013427 a week, and no rival in the category rose (Jagermeister, Campari and USDP all stayed under 2 cases a week)."
+  },
+  "A016": {
+   "cause": "account_stopped_everything",
+   "verdict": "route_to_ops",
+   "owner": "platform_ops",
+   "confidence": 85,
+   "next_step": "Platform ops should check whether Liquor on the Corner in Cherokee is still open and licensed, and whether its orders are still reaching the state shipment data, before anyone contacts Gallo.",
+   "reason": "All-supplier orders at the account dropped from 26\u201343 cases a week to 0.0 in each of the last 4 weeks (last year 17.7\u201329.8), and rivals USDP and Park Street also show 0.0, so the whole account went dark rather than Gallo losing it to a competitor."
+  },
+  "A002": {
+   "cause": "other",
+   "verdict": "no_action",
+   "owner": "none",
+   "confidence": 55,
+   "next_step": "Re-check this account after the first full post-Thanksgiving week, and ask the distributor rep to confirm the next Cedar Ridge reorder only if it is still at zero by mid-December.",
+   "reason": "Cedar Ridge orders here are lumpy, with about 5-case drops every few weeks (5.0 on 9-14 and 10-26, and 5.0 and 5.4 in scattered weeks last year), so three ordinary quiet weeks are within that pattern; the store kept buying (93.9, 56.1 and 202.4 all-supplier cases), the 0.2 Thanksgiving week is a holiday blip, and Blue Ox (about 3 cases a week) and McCormick did not clearly rise to take the volume."
+  },
+  "A001": {
+   "cause": "seasonal_pattern",
+   "verdict": "no_action",
+   "owner": "none",
+   "confidence": 55,
+   "next_step": "Leave the alert closed and recheck this account's Cedar Ridge orders after the December holiday weeks to confirm it resumes as it did last year.",
+   "reason": "The store is still ordering overall (120.7\u2013194.3 cases a week across all suppliers). Cedar Ridge ordered only 0.4 cases in these same four weeks last year, so the current zeros match its usual lumpy pattern. No rival rose to take the volume: Gallo, Blue Ox and McCormick each stayed between 0 and 3.3 cases a week."
+  },
+  "A032": {
+   "cause": "data_feed_gap",
+   "verdict": "route_to_ops",
+   "owner": "platform_ops",
+   "confidence": 75,
+   "next_step": "Platform ops should check whether Black Hawk County order data for the weeks of Nov 16 and Nov 23 is complete before anyone contacts McCormick.",
+   "reason": "All suppliers in the county fell from about 2,300-3,100 to 1,165.5 and 1,028.7 in the last two weeks, against 2,308.1 and 1,702.7 last year, and rivals Laird (39.3 to 23.8/20.2), Gallo (21.6 to 9.9/9.8) and Blue Ox (16.5 to 12.8/8.5) dropped in step with McCormick (20.9, 17.1), so the drop is countywide and not one rival taking volume."
+  },
+  "A008": {
+   "cause": "seasonal_pattern",
+   "verdict": "no_action",
+   "owner": "none",
+   "confidence": 55,
+   "next_step": "Hold this alert and re-check SUPER SAVER IV's Jagermeister orders after the December holiday weeks; raise it to the distributor rep only if it is still at zero then.",
+   "reason": "The account is still buying from all suppliers (44\u201385 cases a week in November). Last year this item was also near zero in the same four weeks (0.0, 0.4, 0.0, 0.0 vs 0.0 this year) after a mid-October order (1.2 last year, 4.1 this year). No rival in the category picked up volume (Campari 0.0\u20130.2 and Park Street 0.0\u20130.5 in the latest four weeks), so this looks like normal lumpy reordering, not a lost account."
+  },
+  "A018": {
+   "cause": "territory_decline",
+   "verdict": "act",
+   "owner": "supplier_rep",
+   "confidence": 72,
+   "next_step": "Have the Gallo rep pull the account-level Polk County vodka orders for November to find which stores cut back since 2026-11-02 and call on the largest decliners this week.",
+   "reason": "Gallo fell from about 250-280 cases a week to 91-142 starting 2026-11-02 while all suppliers held near 8,900-10,900 (in line with last year), last year's same weeks stayed 185-239, and rivals Blue Ox (~184-227), McCormick (134-229, noisy) and USDP (~68-85) show no clear rise that would account for the roughly 130-case weekly loss."
+  },
+  "A044": {
+   "cause": "account_stopped_everything",
+   "verdict": "route_to_ops",
+   "owner": "platform_ops",
+   "confidence": 70,
+   "next_step": "Platform ops should check whether Super Saver Liquor Muscatine is still licensed and ordering, and whether its orders are reaching the state feed, before anyone contacts Moet Hennessy.",
+   "reason": "All-supplier volume at the account went to 0.0 in three of the last four weeks (Nov 2, Nov 16, Nov 23), against 5.9-17.0 last year, and no rival brandy supplier picked up volume, so the whole account stopped rather than this brand losing share."
+  },
+  "A030": {
+   "cause": "other",
+   "verdict": "no_action",
+   "owner": "none",
+   "confidence": 55,
+   "next_step": "Leave this alert closed and re-check the account in four weeks, escalating to the distributor rep only if McCormick is still at zero after two more months.",
+   "reason": "McCormick orders here are sparse and lumpy (1.0-1.5 cases in 3 of 12 weeks, and last year only 4 of the same 12 weeks at 1.0 each), so four weeks at zero is within normal gaps; the account is still buying (9.1-18.9 cases from all suppliers in the last four weeks), and rivals in the category show no clear rise (Laird 1.0 and 1.2, USDP 1.0 and 1.0), so this is neither a stopped account nor a clear competitive loss."
+  },
+  "A036": {
+   "cause": "lost_to_competitor",
+   "verdict": "act",
+   "owner": "supplier_rep",
+   "confidence": 40,
+   "next_step": "Have the Ole Smoky rep visit Hy-Vee Fort Dodge (1192) this week to check shelf placement and inventory of Ole Smoky moonshine and whiskey and secure a reorder.",
+   "reason": "Ole Smoky has had zero cases for 8 straight weeks since 4.5 cases on 2026-09-28. Last year it ordered small amounts in 4 of those weeks (about 3.3 cases), so this is not seasonal. The store's all-supplier volume is still flowing (108.3 cases on 11-02, 22-36 a week since), so the store did not stop buying and there is no feed gap. No tracked rival is visible in its categories, so a lost placement or competitor switch is likely but unconfirmed, and the volumes are small."
+  },
+  "A028": {
+   "cause": "account_stopped_everything",
+   "verdict": "route_to_ops",
+   "owner": "platform_ops",
+   "confidence": 55,
+   "next_step": "Have ops check whether Casey's #2559 Granger's orders for 11-02 through 11-16 are missing from the state feed or whether the store paused buying, before anyone contacts McCormick.",
+   "reason": "The whole account went quiet: all-supplier cases were 0.0 for 11-02, 11-09 and 11-16 (vs 17.3, 6.8 and 23.0 last year) and only 4.9 in Thanksgiving week, and no tracked rival in American vodkas picked up McCormick's sporadic 1\u20132 case orders."
+  },
+  "A022": {
+   "cause": "seasonal_pattern",
+   "verdict": "no_action",
+   "owner": "none",
+   "confidence": 78,
+   "next_step": "Close the alert as seasonal and re-check Dallas County Gallo volume against last year after the December holiday weeks.",
+   "reason": "Last year the same weeks fell from about 15.1 to 7.3 cases a week (-52%). This year's 10.4 a week is a smaller 39% drop and still runs above last year's 7.3. All suppliers in the county and the rivals Blue Ox (about 13 a week) and McCormick held steady, so no competitor took the volume."
+  },
+  "A029": {
+   "cause": "lost_to_competitor",
+   "verdict": "act",
+   "owner": "distributor_rep",
+   "confidence": 45,
+   "next_step": "Have the distributor rep visit Uptown Liquor this week to check McCormick's vodka and cream liqueur shelf placement and pitch a reorder, asking whether Gallo's 2.2-case order replaced it.",
+   "reason": "McCormick went to 0.0 for the last 4 weeks after 6.8 cases over 7 of the prior 13 weeks. The account's total orders held steady at 29\u201336 cases a week, so the store did not stop buying. Last year it ordered McCormick in 3 of the same 4 weeks (2.2 cases), so this is not seasonal. Gallo's only order, 2.2 cases, came on 11-09 inside the gap, which points to a possible but thin competitor switch."
+  },
+  "A047": {
+   "cause": "other",
+   "verdict": "no_action",
+   "owner": "none",
+   "confidence": 50,
+   "next_step": "Leave this alert closed and recheck WAL-MART 1415 Spirit Lake in four weeks to see whether Campari America is still absent while last year's November orders resume.",
+   "reason": "Campari America's volume here is tiny and sporadic: it ordered only 1.0 and 1.2 cases in the visible weeks and 0.0 in most weeks last year too. The account is still buying from all suppliers (52.6\u2013120.3 cases a week), and rivals Blue Ox, Laird and USDP each move only about 1\u20132 cases with no clear rise, so a four-week gap is within normal noise."
+  },
+  "A015": {
+   "cause": "seasonal_pattern",
+   "verdict": "no_action",
+   "owner": "none",
+   "confidence": 50,
+   "next_step": "Leave the alert closed and recheck T-0086 in January, when last year's Gallo ordering would be expected to resume; escalate to the distributor rep only if it stays at zero then.",
+   "reason": "Gallo ordered nothing here in any week from 2026-09-28 to 2026-11-23 last year, so the current zero run matches last year; the store still bought 9.2 cases from other suppliers in the last 4 weeks, so it has not stopped everything, and no tracked rival sells Gallo's categories here to suggest a loss to a competitor."
+  },
+  "A049": {
    "cause": "account_stopped_everything",
    "verdict": "route_to_ops",
    "owner": "platform_ops",
    "confidence": 88,
-   "next_step": "Have platform ops check whether Quick Mart / Hiawatha is still open and licensed and whether its orders are reaching the feed, before anyone contacts McCormick.",
-   "reason": "All-supplier cases at the account dropped from 16.9\u201336.9 per week to 0.0 in every one of the last 4 weeks. Rivals Laird and Gallo also went to 0. Last year the same weeks ran 18.7\u201327.9, so this is an account-wide stop, not lost share or seasonality."
+   "next_step": "Have platform ops check the state license and order-feed status for C'S LIQUOR / SPENCER to confirm whether the store closed, lost its license, or dropped out of the data since 2026-11-02.",
+   "reason": "All-supplier volume at the account went from about 18-21 cases a week to 0.0 for all four weeks starting 2026-11-02, while last year held at 9.7-22.6 in those weeks. Rivals Gallo, USDP and McCormick also went to 0.0, so no competitor took the volume."
   },
-  "A053": {
+  "A038": {
+   "cause": "account_stopped_everything",
+   "verdict": "route_to_ops",
+   "owner": "platform_ops",
+   "confidence": 85,
+   "next_step": "Have platform ops check the state license and ordering status for C'S LIQUOR / SPENCER, and check whether its orders are still reaching the feed, before anyone contacts Ole Smoky.",
+   "reason": "All-supplier orders at the account fell from about 18-21 cases a week to 0.0 in every week since 2026-11-02, at the same moment Ole Smoky went from 0.5-0.8 to 0. Last year the account kept ordering (9.7-22.6) in those weeks, and no rival in Ole Smoky's categories picked up volume, so this is the account stopping, not a brand loss."
+  },
+  "A007": {
    "cause": "other",
    "verdict": "no_action",
    "owner": "none",
-   "confidence": 60,
-   "next_step": "Recheck Moet Hennessy USA's Pottawattamie weekly cases after the first two post-Thanksgiving weeks against a baseline that excludes the 2026-10-12 spike, and escalate only if they stay below roughly 5 a week.",
-   "reason": "The 9.5 baseline is inflated by a one-off 29.8-case week on 2026-10-12 (and 12.1 the week after); without it the prior weeks average about 6.6. The last 4 weeks' 5.3 is close to last year's 6.5 for the same weeks, includes a lumpy Thanksgiving week (2.0), all suppliers held near last year (about 1,561 vs 1,669), and no rival in the category gained more than a few cases."
+   "confidence": 55,
+   "next_step": "Leave this alert closed for now and re-check the account after four more weeks, escalating to the distributor rep only if Jagermeister stays at zero through December.",
+   "reason": "The visible weeks don't support the stated 8-of-13 history (only 4.6 cases across 3 orders since September). Jagermeister orders here have always been sporadic, with zero in 5 straight weeks during Sep 21\u2013Oct 5 and Oct 19 and Nov 2 this year. All suppliers at the store held steady (50\u2013107 cases/week, comparable to last year), and no rival in the category rose (Ole Smoky 0, Gallo 0, Campari 0.2), so a 4-week gap is likely ordinary lumpiness rather than a loss."
   },
-  "A006": {
+  "A031": {
+   "cause": "data_feed_gap",
+   "verdict": "route_to_ops",
+   "owner": "platform_ops",
+   "confidence": 85,
+   "next_step": "Have platform ops confirm whether the Scott County shipment data for the weeks of 11-16 and 11-23 is complete, and backfill it before anyone tells McCormick.",
+   "reason": "All-supplier volume in Scott County fell to 1,223.5 and 1,257.6 cases in the last two weeks, against 2,745-3,941 before and 2,850-2,929 in the same weeks last year. McCormick (65.0, 57.8) and every tracked rival (USDP 1.0, Gallo 10.1, Laird 1.3) collapsed in those same weeks, which points to missing data rather than lost demand."
+  },
+  "A035": {
    "cause": "lost_to_competitor",
    "verdict": "act",
    "owner": "distributor_rep",
-   "confidence": 50,
-   "next_step": "Have the distributor rep visit Uptown Liquor & Tobacco this week to check Jagermeister shelf and stock, ask why reorders stopped, and offer a holiday reorder.",
-   "reason": "Mast-Jagermeister has been at 0 cases for 6 straight weeks since 10-19, after 11.2 cases in the prior 13 weeks. The store kept buying overall, with all suppliers at 28.5-55.8 cases a week. Campari's liqueur orders rose in the same weeks (2.1 cases in the Thanksgiving week). Last year's same weeks were light (0-1.0 cases) but not zero, so seasonality explains only part of the drop."
+   "confidence": 72,
+   "next_step": "Have the distributor rep visit 7 Rayos Liquor Store this week to ask why Ole Smoky reorders stopped while Park Street Imports started in the same categories, and pitch a reorder of the core Ole Smoky SKUs.",
+   "reason": "Ole Smoky went from about 1-2.5 cases a week to 0.0 for the last 4 weeks. Last year the same weeks ran 1.3-2.8, so this is not seasonal. The store's all-supplier volume held at 51.9-64.2, so it did not stop buying. Park Street Imports went from 0.0 to 0.8-1.3 a week in the same categories in exactly those 4 weeks."
+  },
+  "A024": {
+   "cause": "other",
+   "verdict": "no_action",
+   "owner": "none",
+   "confidence": 70,
+   "next_step": "Close the alert and have the rule exclude holiday-spike weeks like Labor Day from the baseline average before the next run.",
+   "reason": "The 10.0 baseline is inflated by a one-off 30.7-case Labor Day week; without it the prior 7 weeks average about 7.1, so the recent 6.6 is ordinary noise. It is also close to last year's same four weeks at about 5.7, all suppliers held at about 550 a week, and category rivals stayed flat at 0\u20134 cases, so no competitor gained."
+  },
+  "A046": {
+   "cause": "seasonal_pattern",
+   "verdict": "no_action",
+   "owner": "none",
+   "confidence": 62,
+   "next_step": "Recheck this account after the December holiday weeks and alert only if Campari America is still at zero while last year's same weeks show an order.",
+   "reason": "The store is still ordering overall (122\u2013249 cases a week in November) and rivals did not pick up the volume (\u22640.5 cases a week). Last year it bought Campari in one big order (46.6 cases in Labor Day week) and then near zero (0\u20131.4 cases a week) through the same November weeks, so this year's 0.0 matches the usual lumpy pattern."
+  },
+  "A012": {
+   "cause": "other",
+   "verdict": "no_action",
+   "owner": "none",
+   "confidence": 65,
+   "next_step": "Leave the alert closed and recheck Cerro Gordo after two more weeks of data to confirm Mast-Jagermeister stays near its 3-5 case baseline.",
+   "reason": "The 8.5-case prior average was inflated by two spike weeks (20.4 on 10-05 and 21.1 on 10-26). The other weeks ran 1.3-6.8 cases, so the last-4 average of 4.1 matches that normal run and beats last year's 1.8-4.8 for the same weeks. All suppliers held at about 1,030-1,130, and rivals stayed flat at 0-2 cases."
+  },
+  "A025": {
+   "cause": "other",
+   "verdict": "no_action",
+   "owner": "none",
+   "confidence": 55,
+   "next_step": "Keep the Gallo Webster County alert on watch and re-check after two more weeks of data, escalating to the supplier rep only if weekly cases stay under about 6 while all-supplier volume holds.",
+   "reason": "The 28% drop mostly reflects two one-off spikes in the baseline (15.4 and 12.7 cases), and without them the prior weeks average about 7.3 against 6.4 now; all suppliers held steady at about 496 a week versus about 435 before, last year's same weeks were flat (7.7 vs 7.65), and no rival rose consistently, since Park Street's 25.0 was a single spike."
+  },
+  "A041": {
+   "cause": "data_feed_gap",
+   "verdict": "route_to_ops",
+   "owner": "platform_ops",
+   "confidence": 55,
+   "next_step": "Have platform ops check whether Johnson County shipment data for the weeks of 2026-11-16 and 11-23 is complete, then re-run the Ole Smoky comparison once those weeks are backfilled.",
+   "reason": "All-supplier volume in Johnson County fell to 1,571.9 and 1,198.5 cases in the last two weeks, against roughly 2,700\u20133,100 before and 3,381.6 and 2,230.1 last year, which points to incomplete data. Ole Smoky's own dip to 4.7 and 2.9 cases on Nov 2\u20139, while totals held near 3,000, is a possible real softness on small, noisy volumes with no rival gaining (Park Street is at about 0), so it should be re-checked after the data is fixed."
+  },
+  "A039": {
+   "cause": "other",
+   "verdict": "act",
+   "owner": "distributor_rep",
+   "confidence": 45,
+   "next_step": "Have the distributor rep visit Newton Quickstop this week to check whether Ole Smoky is still on the shelf, whether it was delisted, or whether it was swapped for an untracked flavored or Tennessee whiskey brand, and take a reorder if it was simply missed.",
+   "reason": "Ole Smoky fell from 4.5 cases in the Labor Day week to 0.5 and then 0 for 7 straight weeks, while the store kept ordering 5.2\u201313.0 cases a week from all suppliers, so it did not stop everything. No tracked rival buys these categories here and there is no last-year history (all zeros) to show a seasonal pattern, which leaves the cause unclear; the table also shows far fewer order weeks than the alert's 10 of 13."
+  },
+  "A009": {
+   "cause": "other",
+   "verdict": "act",
+   "owner": "distributor_rep",
+   "confidence": 55,
+   "next_step": "Have the distributor rep visit Okoboji Avenue Liquor this week to check Jagermeister shelf stock and whether it was delisted, then take a reorder.",
+   "reason": "The account is still buying overall (93.5 and 96.5 cases in the last two weeks), and last year it bought 0.4\u20131.3 cases of Jagermeister in these same weeks, yet it has bought none for 6 straight weeks; tracked rivals Gallo, Infinium and Park Street show no matching rise (0\u20130.5 cases), so the cause is neither the store going quiet, seasonality, nor a clear competitor win."
+  },
+  "A014": {
+   "cause": "seasonal_pattern",
+   "verdict": "no_action",
+   "owner": "none",
+   "confidence": 60,
+   "next_step": "Recheck this account in four weeks, and escalate to the distributor rep only if Gallo is still at zero once last year's comparable weeks show orders again.",
+   "reason": "Last year Gallo was also at 0.0 cases in all four of the same weeks (Nov 2\u201323), the account's total orders held at 17.0\u201345.5 cases, in line with 23.3\u201339.6 last year, and rivals Laird (1.3 once) and Revelton (0.0) took no clear volume, so the zero run matches last year's pattern on volumes too small to call a loss."
+  },
+  "A051": {
+   "cause": "data_feed_gap",
+   "verdict": "route_to_ops",
+   "owner": "platform_ops",
+   "confidence": 80,
+   "next_step": "Have platform ops confirm whether Scott County shipment data for the weeks of 2026-11-16 and 2026-11-23 is complete before anyone contacts the supplier.",
+   "reason": "All-supplier Scott County cases collapsed from about 2,700-3,900 a week to 1,223.5 and 1,257.6 in the last two weeks, against 2,849.8 and 2,928.9 last year, so this supplier's drop to 0.5 and 3.6 cases tracks a territory-wide data shortfall rather than lost demand, and its 103.0/41.7/45.4 spikes inflated the baseline."
+  },
+  "A054": {
+   "cause": "territory_decline",
+   "verdict": "act",
+   "owner": "supplier_rep",
+   "confidence": 65,
+   "next_step": "Have the supplier rep pull Dickinson County account-level Canadian whisky and spiced rum orders for October\u2013November and visit the top accounts that stopped reordering, to confirm shelf placement and holiday-season orders.",
+   "reason": "The last 4 weeks averaged 4.7 cases against 15.7 in the same weeks last year, while all suppliers held at 380\u2013692 a week. Rivals USDP, William Grant and Campari stayed near 0\u20131 cases, so no competitor took the volume. The 13.9 baseline is inflated by a September spike of 33.2 and 30.6, but October already ran 1.5\u20137.5 against 5.5\u201310.1 last year."
+  },
+  "A048": {
+   "cause": "lost_to_competitor",
+   "verdict": "act",
+   "owner": "distributor_rep",
+   "confidence": 70,
+   "next_step": "Have the distributor rep visit Todd's Shell this week to ask why the Prestige spiced rum and Canadian whisky items were dropped for USDP, and pitch a reorder with a display or pricing offer.",
+   "reason": "Prestige went from ordering most weeks (about 1.0 case a week) to 0.0 for the last 4 weeks, while the account's all-supplier volume held or rose (8.0\u201319.7 vs 8.2\u201310.6 last year) and USDP started at 1.0 case a week in exactly those 4 weeks after zero before; last year the account also had zeros, so seasonality is only a partial explanation."
   },
   "A004": {
    "cause": "account_stopped_everything",
    "verdict": "route_to_ops",
    "owner": "platform_ops",
-   "confidence": 88,
-   "next_step": "Ops should confirm whether Willys Wine & Spirits Bettendorf is still open and licensed, or whether its orders stopped reaching the state feed, before anyone contacts Mast-Jagermeister.",
-   "reason": "All-supplier volume at the account went from 187.8 to 279.2 cases a week to 0.0 for all four weeks starting 2026-11-02, and the rivals Gallo, Campari and Remy also fell to 0, so the stop is not specific to Mast-Jagermeister (which had 1.7 to 6.7 cases a week before) and is not seasonal, since last year's all-supplier volume held at 35.6 to 79.9."
+   "confidence": 85,
+   "next_step": "Ops should check the state license status and order feed for Liquor on the Corner to confirm whether it closed, lost its license, or its orders stopped reaching the data, before anyone contacts Mast-Jagermeister.",
+   "reason": "All-supplier volume at the account went from 26-43 cases a week through 2026-10-26 to 0.0 for all four weeks starting 2026-11-02, while last year held at 18-30, and no rival cordial supplier picked up volume (Campari and Remy at 0.0)."
   },
-  "A003": {
-   "cause": "other",
+  "A053": {
+   "cause": "data_feed_gap",
+   "verdict": "route_to_ops",
+   "owner": "platform_ops",
+   "confidence": 62,
+   "next_step": "Have platform ops confirm whether the distributor's Johnson County order feed for the weeks of 11/16 and 11/23 is complete before anything goes to the supplier.",
+   "reason": "All-supplier cases in Johnson County fell from about 3,000 a week to 1,571.9 and 1,198.5 in the last two weeks, against 3,381.6 and 2,230.1 last year, so the whole feed dropped together. Last year's 4-week average for this supplier was 8.5, close to this year's 10.2. The 15.3 baseline was inflated by one-off spikes of 42.7 and 22.4 cases, and no rival rose to take volume."
+  },
+  "A050": {
+   "cause": "seasonal_pattern",
    "verdict": "no_action",
    "owner": "none",
-   "confidence": 45,
-   "next_step": "Keep watching the account and re-check in four weeks, flagging Cedar Ridge Vineyards LLC to the distributor rep only if it is still absent after the holiday period.",
-   "reason": "The account is still ordering normally (all suppliers 300\u2013470 cases a week through November), and the rival brands are flat rather than rising (USDP 0\u20133.8, McCormick 2\u20134.8, Gallo about 1), so there is no store closure, data gap, or clear takeover. Cedar Ridge is a tiny, sporadic line here (0.2\u20130.7 cases most weeks), and 4 empty weeks are within its normal gaps, since it also missed weeks 09-21, 09-28 and 10-19."
+   "confidence": 80,
+   "next_step": "Close the alert and recheck Polk County after the December holiday weeks against the same weeks last year.",
+   "reason": "The last 4 weeks averaged 32.3 cases, above last year's 23.7 for the same weeks (53.5/28.6/28.2/18.8 vs 33.8/23.9/19.1/17.8), and the prior 8 weeks were inflated by a mid-September spike that also happened last year (81.7 vs 78.6); all suppliers held at about 10,000 cases a week and no rival rose."
   },
-  "A039": {
+  "A003": {
+   "cause": "seasonal_pattern",
+   "verdict": "no_action",
+   "owner": "none",
+   "confidence": 62,
+   "next_step": "Close the alert, then recheck Cedar Ridge's Linn County cases against last year after the December holiday weeks.",
+   "reason": "The recent 4 weeks averaged 47.9, above last year's 31.6 for the same weeks. Last year fell a similar 39% from its prior 8 weeks (52.1), and this year's baseline was inflated by one-off spikes of 174.5 and 112.8. All-supplier volume held at about 3,700\u20134,900, and McCormick, Blue Ox and Gallo stayed flat with no rival taking volume."
+  },
+  "A017": {
    "cause": "account_stopped_everything",
    "verdict": "route_to_ops",
    "owner": "platform_ops",
-   "confidence": 88,
-   "next_step": "Platform ops should check whether Willys Wine & Spirits Bettendorf is still open and licensed, or whether its orders stopped reaching the feed, before anyone contacts Ole Smoky.",
-   "reason": "All-supplier orders at this account fell from 187.8\u2013279.2 cases a week to 0.0 in each of the last 4 weeks, the same weeks Ole Smoky went from 2.2\u20135.8 to 0, and no rival picked up the category (Park Street 0.0), so this is the account stopping, not a brand loss."
+   "confidence": 80,
+   "next_step": "Check the state license and order feed status for McNally Market / Grinnell to confirm whether the store closed, lost its license, or stopped reporting before anyone contacts Gallo.",
+   "reason": "All-supplier orders at the account fell from 9-25 cases a week in September/early October to 0.0 for the last three weeks (11-09 through 11-23), and no rival such as McCormick, Campari or Infinium picked up volume, so the drop is not specific to Gallo (last year this account still ordered 6-13 cases a week in the same weeks)."
+  },
+  "A019": {
+   "cause": "data_feed_gap",
+   "verdict": "route_to_ops",
+   "owner": "platform_ops",
+   "confidence": 72,
+   "next_step": "Platform ops should check whether the Johnson County order feed for the weeks of 11-16 and 11-23 is complete (compare against the distributor's shipment totals) before anyone contacts Gallo.",
+   "reason": "All-supplier cases fell from about 3,000/week to 1,571.9 and 1,198.5 in the last two weeks, against 3,381.6 and 2,230.1 last year, and tracked rivals fell at the same time (Blue Ox 20.8 to 8.8 to 6.8). Gallo's drop (90.1 to 46.7 to 27.3) matches that market-wide collapse, so it points to incomplete data rather than a Gallo-specific loss, though Thanksgiving makes the final week lumpy."
+  },
+  "A013": {
+   "cause": "lost_to_competitor",
+   "verdict": "act",
+   "owner": "distributor_rep",
+   "confidence": 55,
+   "next_step": "Have the distributor rep visit Wal-Mart 4256 Ames this week to check Gallo vodka shelf placement and out-of-stocks, and to place a reorder.",
+   "reason": "Gallo went from 1.0-3.8 cases most weeks to 0 for the last 4 weeks, versus 1.6-4.0 in the same weeks last year, while the account's all-supplier volume held at 73.9-125.2 and rivals kept buying in the category (Blue Ox 1.2-2.3/wk, USDP and Laird intermittent); no single rival clearly rose, so the competitive loss is uncertain."
+  },
+  "A006": {
+   "cause": "lost_to_competitor",
+   "verdict": "act",
+   "owner": "supplier_rep",
+   "confidence": 55,
+   "next_step": "Have the Jagermeister rep visit Sam's Club 6568 in Ames this week to check shelf placement and stock of its cordials and ask why reorders stopped after the 10/26 week.",
+   "reason": "Jagermeister went from 1.3 cases in most weeks to 0 for the last 4 weeks, while the account kept ordering from all suppliers (353.7, 22.7, 58.8 cases) and Campari picked up (5.8, 1.1, 1.1) and Remy hit 6.0 in the 11/02 week; the 1.2-case Thanksgiving week is a holiday dip that also matched last year's 14.7."
+  },
+  "A034": {
+   "cause": "territory_decline",
+   "verdict": "act",
+   "owner": "supplier_rep",
+   "confidence": 78,
+   "next_step": "Have the McCormick rep pull the account-level orders for Des Moines County since late October, find which stores dropped or cut their vodka and blended whiskey reorders, and visit the top lapsed accounts this week.",
+   "reason": "McCormick fell from 10.9 to 5.5 cases a week while all suppliers held steady (about 517 a week versus about 500 before), and last year's same weeks averaged about 11.1, so there was no seasonal dip; no rival rose to take the volume, since Laird slipped from about 29 to 25, Blue Ox stayed near 5.5, and USDP fell."
+  },
+  "A021": {
+   "cause": "data_feed_gap",
+   "verdict": "route_to_ops",
+   "owner": "platform_ops",
+   "confidence": 85,
+   "next_step": "Have platform ops confirm whether the Scott County state shipment feed for the weeks of 11-16 and 11-23 is complete and backfill any missing records before the alert goes to Gallo.",
+   "reason": "All-supplier volume fell from about 2,700-3,900 a week to 1,223.5 and 1,257.6 in the last two weeks, against 2,849.8 and 2,928.9 last year, and every tracked vodka rival collapsed at the same time (USDP 21.4 to 1.0, Laird 16.8 to 1.3), so Gallo's drop to 18.5 and 31.1 reflects missing data, not lost demand."
+  },
+  "A040": {
+   "cause": "other",
+   "verdict": "no_action",
+   "owner": "none",
+   "confidence": 75,
+   "next_step": "Close the alert as a false positive caused by the one-off 119.9-case week of 2026-10-12, and consider excluding single-week outliers from the baseline average.",
+   "reason": "The 8-week baseline of 19.5 is inflated by a single 119.9-case order on 2026-10-12; without it the prior weeks average about 5.2. The last 4 weeks average 6.3, in line with or above that, and all suppliers (1,093.7\u20131,793.8) and last year's same weeks show nothing unusual."
+  },
+  "A011": {
+   "cause": "seasonal_pattern",
+   "verdict": "no_action",
+   "owner": "none",
+   "confidence": 60,
+   "next_step": "Leave the alert closed with no supplier outreach, and recheck Mast-Jagermeister's Dubuque County cases after the first two December weeks for a real downtrend.",
+   "reason": "The last 4 weeks averaged 5.8 cases, in line with 5.5 in the same weeks last year, which also fell from an 8.2 prior average; this year's 8.8 baseline was inflated by a one-off 23.1-case week (about 6.7 without it); the low 2.7 fell in Thanksgiving week; all suppliers held at 1,500-2,100 a week, and no rival rose steadily."
+  },
+  "A033": {
+   "cause": "seasonal_pattern",
+   "verdict": "no_action",
+   "owner": "none",
+   "confidence": 80,
+   "next_step": "Close the alert and recheck McCormick's Muscatine County cases against last year after the December holiday weeks.",
+   "reason": "Last year the same weeks fell from about 12.3 to 6.2 cases a week (about 50%), matching this year's drop from 11.7 to 6.0, while all-supplier volume held at 382\u2013678 a week and no rival (Blue Ox, Laird, Gallo) rose to take the volume."
   }
  }
 }
