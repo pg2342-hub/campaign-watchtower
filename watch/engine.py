@@ -61,7 +61,7 @@ class Frame:
         start = date.fromisoformat(self.elapsed[0])
         self.program = [(start + timedelta(weeks=i)).isoformat() for i in range(C.PROGRAM_WEEKS)]
         self.remaining = self.program[half:]
-        self.view = weeks[-12:]                             # weeks shown in an alert's table
+        self.view = weeks[-(C.RECENT_WEEKS + C.LAPSE_LOOKBACK):]  # weeks shown in an alert's table: every week the rules read
 
     def to_dict(self):
         return {"recent": self.recent, "prior": self.prior, "lookback": self.lookback,
@@ -183,13 +183,15 @@ def plant(panel, sw, stores, F, programs, vnames, rng):
             rivals = sorted(set(p.loc[p["category"].eq(cat) & ~p["vendor"].eq(v), "vendor"]))
             county = stores[s]["county"]
             share = cat_cases.sum() / max(1e-9, pv[pv["county"].eq(county) & pv["week"].isin(F.lookback)]["cases"].sum())
-            if rivals and share < 0.2 and cat_cases.max() >= C.LAPSE_MIN_CASES and county not in used_counties:
+            rec_cases = pv[pv["store"].eq(s) & pv["week"].isin(F.recent)]["cases"].sum()
+            if (rivals and share < 0.2 and cat_cases.max() >= C.LAPSE_MIN_CASES and rec_cases >= 2.0
+                    and county not in used_counties):
                 cands.append((s, cat, rivals))
         if cands:
             s, cat, rivals = cands[int(rng.integers(len(cands)))]
             w = rivals[int(rng.integers(len(rivals)))]
             m = p["vendor"].eq(v) & p["store"].eq(s) & p["week"].isin(F.recent)
-            moved = p[m & p["category"].eq(cat)].copy()
+            moved = p[m].copy()                      # the rival takes the whole account
             p = p[~m]
             moved["vendor"] = w
             moved["cases"] = (moved["cases"] * 0.85).round(3)
@@ -381,6 +383,12 @@ def context(alert, p, sw, stores, F, vnames):
     if cats:
         others = pc[where & ~pc["vendor"].eq(v) & pc["category"].isin(cats) & pc["week"].isin(view)]
         top = others.groupby("vendor")["cases"].sum().sort_values(ascending=False).index[:3].tolist()
+        # also the rival whose orders grew most in the last weeks, as an analyst would check
+        rec = others[others["week"].isin(F.recent)].groupby("vendor")["cases"].sum() / len(F.recent)
+        bef = others[others["week"].isin(F.lookback)].groupby("vendor")["cases"].sum() / len(F.lookback)
+        gain = rec.sub(bef, fill_value=0.0).sort_values(ascending=False)
+        if len(gain) and gain.iloc[0] > 0 and gain.index[0] not in top:
+            top.append(gain.index[0])
         lines += ["", f"Other tracked suppliers in {vnames[v]}'s main categories here ({', '.join(cats)}), weekly cases:",
                   "week | " + " | ".join(vnames.get(x, x) for x in top) if top else "none order these categories here"]
         if top:
