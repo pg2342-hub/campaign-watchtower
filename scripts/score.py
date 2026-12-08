@@ -17,6 +17,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from watch import config as C  # noqa: E402
+sys.path.insert(0, str(ROOT / "scripts"))
+import notes  # noqa: E402
 
 NUM = re.compile(r"(?<![\w.])[+-]?\d[\d,]*(?:\.\d+)?%?")
 
@@ -87,7 +89,7 @@ def main():
             cost += nr["cost_usd"]
             for v, f in nr["facts"].items():
                 held = [a for a in alerts if a["supplier"] == v and res.get(a["id"], {}).get("verdict") == "route_to_ops"]
-                held_names = sorted({a["store_name"] for a in held if a["rule"] == "lapsed_account"}
+                held_names = sorted({notes.store_label(a["store_name"]) for a in held if a["rule"] == "lapsed_account"}
                                     | {a["county"] + " County" for a in held if a["rule"] == "territory_drop"})
                 notes[v] = {**grade_note(nr["results"].get(v, {}), f, held_names), "note": nr["results"].get(v, {})}
         runs.append({"run": path.stem, "cases": cases, "passed": sum(c["pass"] for c in cases),

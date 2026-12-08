@@ -26,7 +26,8 @@ def main():
     rng = np.random.default_rng(C.SEED)
     p2, sw2, seeds = E.plant(panel, sw, stores, F, programs, vnames, rng)
     fired = E.rule_alerts(p2, sw2, stores, F, programs)
-    graded, real, conflicts = E.select(fired, seeds)
+    before = {E.alert_key(a) for a in E.rule_alerts(panel, sw, stores, F, programs)}
+    graded, real, conflicts = E.select(fired, seeds, before)
     # every per-supplier plant must have fired its alert
     missing = []
     for s in seeds:

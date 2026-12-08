@@ -17,13 +17,13 @@ sys.path.insert(0, str(ROOT))
 from watch import config as C, llm  # noqa: E402
 
 OUT = ROOT / "runs/notes"
-MAX_WORDS = 180
+MAX_WORDS = 160
 
 SYSTEM = f"""You write the weekly program note that a growth platform sends to a food and beverage supplier's VP of Sales. The supplier pays for a growth program run through its distributor and reads this note on Monday morning.
 
 Write it from the facts you are given, in plain sentences:
 1. Where the program stands against its case goal and what that projects to.
-2. Each account or territory to act on this week, with the next step. Name each one exactly as written in its "where" field (you may drop the part in parentheses). Name every one you are given and no others.
+2. Each account or territory to act on this week, with the next step in one short clause. Name each one exactly as written in its "where" field (you may drop the part in parentheses). Name every one you are given and no others. If more_places_on_dashboard is not "0", say that many more are on the dashboard.
 3. One or two sentences on how the program will prove what it added, using the test-and-learn facts.
 
 Rules:
@@ -36,6 +36,13 @@ Rules:
 def schema():
     return {"type": "object", "additionalProperties": False, "required": ["subject", "body"],
             "properties": {"subject": {"type": "string"}, "body": {"type": "string"}}}
+
+
+def store_label(name):
+    """State store names are upper case with a '/ CITY' suffix; write them the way a person would."""
+    from watch.engine import pretty
+    base = (name or "").split("/")[0].strip()
+    return pretty(base) if base else (name or "")
 
 
 def pct(x):
@@ -51,16 +58,20 @@ def facts(v, dash, lift, alerts, triage, prep):
     d, L = dash[v], lift[v]
     mine = [a for a in alerts if a["supplier"] == v]
     act, held, quiet = [], 0, 0
+    sizes = {a["id"]: i for i, a in enumerate(mine)}
     for a in mine:
         t = triage.get(a["id"], {})
         if t.get("verdict") == "act":
-            where = (f"{a['store_name']} ({a['county']} County)" if a["rule"] == "lapsed_account"
+            where = (f"{store_label(a['store_name'])} ({a['county']} County)" if a["rule"] == "lapsed_account"
                      else f"{a['county']} County")
-            act.append({"where": where, "cause": t.get("cause"), "next_step": t.get("next_step")})
+            act.append({"where": where, "cause": t.get("cause"), "next_step": t.get("next_step"), "_rank": sizes[a["id"]]})
         elif t.get("verdict") == "route_to_ops":
             held += 1
         else:
             quiet += 1
+    act.sort(key=lambda x: x.pop("_rank"))
+    more = max(0, len(act) - C.NOTE_ACT_MAX)
+    act = act[:C.NOTE_ACT_MAX]
     F = prep["frame"]
     return {
         "supplier": d["name"],
@@ -71,6 +82,7 @@ def facts(v, dash, lift, alerts, triage, prep):
                     "pace_vs_goal": pct(d["pace"]), "vs_last_year_to_date": f"{d['yoy_to_date'] * 100:+.0f}%",
                     "projected_cases_at_current_trend": f"{d['projected']:,}"},
         "act_this_week": act,
+        "more_places_on_dashboard": str(more),
         "alerts_held_for_data_check": str(held),
         "alerts_needing_no_action": str(quiet),
         "test_and_learn": {"test_counties": str(L["test_counties"]),

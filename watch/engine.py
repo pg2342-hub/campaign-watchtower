@@ -110,13 +110,17 @@ def plant(panel, sw, stores, F, programs, vnames, rng):
     used_stores, used_counties = set(), set()
     regular = {}
     county_pace = {}
+    cw = sw[sw["week"].isin(F.prior + F.recent)].groupby(["county", "week"])["cases_all"].sum().unstack(fill_value=0.0)
+    m_ratio = cw.reindex(columns=F.recent, fill_value=0.0).mean(axis=1) / \
+        cw.reindex(columns=F.prior, fill_value=0.0).mean(axis=1).replace(0, np.nan)
+    market_ok = set(m_ratio[m_ratio.between(*C.MARKET_STEADY)].index)
     for v in programs:
         pv = p[p["vendor"] == v]
         look = weekly(pv, F.lookback, ["store"])
         rec = weekly(pv, F.recent, ["store"])
         n_look = (look > 0).sum(axis=1)
         n_rec = (rec > 0).sum(axis=1).reindex(n_look.index).fillna(0)
-        regular[v] = set(n_look[(n_look >= C.LAPSE_MIN_WEEKS) & (n_rec >= 3)].index)
+        regular[v] = set(n_look[(n_look >= C.LAPSE_MIN_WEEKS) & (look.sum(axis=1) >= C.LAPSE_MIN_CASES) & (n_rec >= 3)].index)
         cp = weekly(pv, F.prior + F.recent, ["county"])
         pri = cp[F.prior].mean(axis=1)
         ratio = cp[F.recent].mean(axis=1) / pri.replace(0, np.nan)
@@ -124,7 +128,7 @@ def plant(panel, sw, stores, F, programs, vnames, rng):
         cly = weekly(pv, lyw, ["county"]).reindex(cp.index).fillna(0)
         ly_ratio = cly[lyw[-C.RECENT_WEEKS:]].mean(axis=1) / cly[lyw[:-C.RECENT_WEEKS]].mean(axis=1).replace(0, np.nan)
         steady = (pri >= C.DROP_MIN_CASES) & ratio.between(0.85, 1.3) & ly_ratio.between(0.8, 1.3)
-        county_pace[v] = sorted(steady[steady].index, key=lambda c: -pri[c])
+        county_pace[v] = sorted((c for c in steady[steady].index if c in market_ok), key=lambda c: -pri[c])
 
     def pick(cands):
         cands = sorted(cands)
@@ -179,7 +183,7 @@ def plant(panel, sw, stores, F, programs, vnames, rng):
             rivals = sorted(set(p.loc[p["category"].eq(cat) & ~p["vendor"].eq(v), "vendor"]))
             county = stores[s]["county"]
             share = cat_cases.sum() / max(1e-9, pv[pv["county"].eq(county) & pv["week"].isin(F.lookback)]["cases"].sum())
-            if rivals and share < 0.2 and county not in used_counties:
+            if rivals and share < 0.2 and cat_cases.max() >= C.LAPSE_MIN_CASES and county not in used_counties:
                 cands.append((s, cat, rivals))
         if cands:
             s, cat, rivals = cands[int(rng.integers(len(cands)))]
@@ -240,7 +244,7 @@ def rule_alerts(p, sw, stores, F, programs):
         look = weekly(pv, F.lookback, ["store"])
         rec = weekly(pv, F.recent, ["store"]).reindex(look.index).fillna(0)
         n_look = (look > 0).sum(axis=1)
-        lapsed = n_look[(n_look >= C.LAPSE_MIN_WEEKS) & (rec.sum(axis=1) == 0)]
+        lapsed = n_look[(n_look >= C.LAPSE_MIN_WEEKS) & (look.sum(axis=1) >= C.LAPSE_MIN_CASES) & (rec.sum(axis=1) == 0)]
         for s in lapsed.index:
             out.append({"rule": "lapsed_account", "supplier": v, "store": s, "county": stores.get(s, {}).get("county", ""),
                         "weeks_ordered": int(n_look[s]), "lookback_cases": round(float(look.loc[s].sum()), 1),
@@ -282,12 +286,20 @@ def label(alert, seeds):
     return None
 
 
-def select(alerts, seeds):
-    """Every planted alert, plus the largest real alerts per supplier and rule."""
+def alert_key(a):
+    return (a["rule"], a["supplier"], a.get("store") if a["rule"] == "lapsed_account" else a["county"])
+
+
+def select(alerts, seeds, fired_before=()):
+    """Every planted alert, plus the largest real alerts per supplier and rule. An alert that already fired
+    on the untouched data was not caused by the plant, so its planted label would be a guess: it is dropped."""
     graded, real, conflicts = [], [], 0
+    before = set(fired_before)
     gap = {}
     for a in sorted(alerts, key=lambda a: -a["size"]):
         lab = label(a, seeds)
+        if lab and lab != "conflict" and alert_key(a) in before:
+            lab = "conflict"
         if lab == "conflict":
             conflicts += 1
         elif lab in ("data_feed_gap", "account_stopped_everything"):

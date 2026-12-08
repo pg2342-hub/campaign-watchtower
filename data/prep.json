@@ -111,32 +111,29 @@
  "seeds": [
   {
    "type": "account_stopped_everything",
-   "store": "010593",
-   "county": "Linn",
+   "store": "010606",
+   "county": "Pottawattamie",
    "suppliers": [
-    "205",
+    "192",
     "300"
    ]
   },
   {
    "type": "account_stopped_everything",
-   "store": "010573",
-   "county": "Scott",
+   "store": "010598",
+   "county": "Clay",
    "suppliers": [
-    "192",
-    "205",
     "346",
-    "420",
-    "619"
+    "772"
    ]
   },
   {
    "type": "account_stopped_everything",
-   "store": "5496",
-   "county": "Scott",
+   "store": "5441",
+   "county": "Cherokee",
    "suppliers": [
-    "300",
-    "420"
+    "192",
+    "205"
    ]
   },
   {
@@ -171,78 +168,76 @@
   },
   {
    "type": "data_feed_gap",
-   "county": "Story",
+   "county": "Scott",
    "weeks": [
     "2026-11-16",
     "2026-11-23"
    ],
    "suppliers": [
+    "192",
     "205",
-    "300"
+    "300",
+    "346",
+    "420"
    ]
   },
   {
    "type": "lost_to_competitor",
    "supplier": "205",
-   "store": "5448",
-   "county": "Lee",
-   "category": "STRAIGHT BOURBON WHISKIES",
-   "competitor": "255",
-   "competitor_name": "Infinium Spirits"
+   "store": "4004",
+   "county": "Story",
+   "category": "AMERICAN VODKAS",
+   "competitor": "300",
+   "competitor_name": "McCormick Distilling Co"
   },
   {
    "type": "territory_decline",
-   "supplier": "205",
-   "county": "Marshall"
-  },
-  {
-   "type": "seasonal_pattern",
    "supplier": "205",
    "county": "Polk"
   },
   {
-   "type": "lost_to_competitor",
-   "supplier": "192",
-   "store": "5417",
-   "county": "Linn",
-   "category": "100% AGAVE TEQUILA",
-   "competitor": "368",
-   "competitor_name": "Park Street Imports"
-  },
-  {
-   "type": "territory_decline",
-   "supplier": "192",
-   "county": "Woodbury"
-  },
-  {
    "type": "seasonal_pattern",
-   "supplier": "192",
-   "county": "Clinton"
-  },
-  {
-   "type": "lost_to_competitor",
-   "supplier": "300",
-   "store": "010302",
-   "county": "Sioux",
-   "category": "AMERICAN VODKAS",
-   "competitor": "654",
-   "competitor_name": "Revelton Distilling Company"
-  },
-  {
-   "type": "territory_decline",
-   "supplier": "300",
+   "supplier": "205",
    "county": "Dallas"
   },
   {
+   "type": "lost_to_competitor",
+   "supplier": "192",
+   "store": "3524",
+   "county": "Story",
+   "category": "IMPORTED CORDIALS & LIQUEUR",
+   "competitor": "619",
+   "competitor_name": "Campari America"
+  },
+  {
+   "type": "territory_decline",
+   "supplier": "192",
+   "county": "Linn"
+  },
+  {
+   "type": "lost_to_competitor",
+   "supplier": "300",
+   "store": "010162",
+   "county": "Jasper",
+   "category": "AMERICAN VODKAS",
+   "competitor": "777",
+   "competitor_name": "Blue Ox Spirits, Inc"
+  },
+  {
+   "type": "territory_decline",
+   "supplier": "300",
+   "county": "Des Moines"
+  },
+  {
    "type": "seasonal_pattern",
    "supplier": "300",
-   "county": "Dubuque"
+   "county": "Muscatine"
   },
   {
    "type": "lost_to_competitor",
    "supplier": "346",
-   "store": "4275",
-   "county": "Marion",
+   "store": "3881",
+   "county": "Marshall",
    "category": "TENNESSEE WHISKIES",
    "competitor": "368",
    "competitor_name": "Park Street Imports"
@@ -250,46 +245,41 @@
   {
    "type": "lost_to_competitor",
    "supplier": "420",
-   "store": "5434",
-   "county": "Des Moines",
+   "store": "010152",
+   "county": "Pottawattamie",
    "category": "IMPORTED BRANDIES",
-   "competitor": "255",
-   "competitor_name": "Infinium Spirits"
+   "competitor": "217",
+   "competitor_name": "Misa Imports Inc"
   },
   {
    "type": "lost_to_competitor",
    "supplier": "772",
-   "store": "010199",
-   "county": "Clayton",
-   "category": "AMERICAN CORDIALS & LIQUEUR",
+   "store": "6217",
+   "county": "Lyon",
+   "category": "SPICED RUM",
    "competitor": "322",
    "competitor_name": "USDP / United States Distilled Products Co"
   },
   {
    "type": "lost_to_competitor",
    "supplier": "619",
-   "store": "3563",
-   "county": "Muscatine",
+   "store": "4201",
+   "county": "Woodbury",
    "category": "STRAIGHT BOURBON WHISKIES",
-   "competitor": "772",
-   "competitor_name": "Intercontinental Packaging Company/Prestige Beverage Group"
-  },
-  {
-   "type": "territory_decline",
-   "supplier": "619",
-   "county": "Pottawattamie"
+   "competitor": "125",
+   "competitor_name": "Cedar Ridge Vineyards LLC"
   }
  ],
  "seeds_not_fired": [],
- "alerts_fired": 172,
- "conflicts_dropped": 37,
- "graded": 32,
- "real_kept": 34,
+ "alerts_fired": 86,
+ "conflicts_dropped": 25,
+ "graded": 27,
+ "real_kept": 27,
  "max_day": "2026-11-30",
  "rows_read": 4720238,
  "fired_by_rule": {
-  "lapsed_account": 141,
-  "territory_drop": 31
+  "lapsed_account": 54,
+  "territory_drop": 32
  },
  "stores": 2418
 }

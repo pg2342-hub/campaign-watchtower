@@ -21,9 +21,12 @@ PACE_ALERT = 0.95               # alert when cases to date are under 95% of the 
 RECENT_WEEKS = 4                # "the last 4 weeks"
 LAPSE_LOOKBACK = 13             # weeks before the recent window used to call an account regular
 LAPSE_MIN_WEEKS = 6             # regular = ordered this supplier in at least 6 of those 13 weeks
+LAPSE_MIN_CASES = 6.0           # ...and at least 6 cases in them (smaller accounts order too sporadically to alert on)
+MARKET_STEADY = (0.85, 1.15)    # a county's all-supplier volume counts as steady in this band (recent vs prior)
 DROP_PRIOR_WEEKS = 8
 DROP_RATIO = 0.75               # territory alert: last 4 weeks at or under 75% of the prior 8 weeks' pace
 DROP_MIN_CASES = 8.0            # territory must average at least this many cases a week before
+NOTE_ACT_MAX = 4                # places named in a weekly note; the rest are counted
 NATURAL_PER_RULE = 3            # real (unseeded) alerts kept per supplier per rule, largest first
 
 # Seeded issues: planted in the real data so each one has a known cause.
