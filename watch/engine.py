@@ -1,5 +1,6 @@
 """The code side of the watchtower: weeks, program pacing, alert rules, planted issues,
 and the context each alert carries to the triage step. No model calls here."""
+import re
 import gzip
 import json
 from datetime import date, timedelta
@@ -25,13 +26,26 @@ def load(root):
 
 
 FIX = {"Us": "US", "Usa": "USA", "Llc": "LLC", "Ll": "LLC", "Mccormick": "McCormick", "Usdp": "USDP", "Mhw": "MHW",
-       "Ltd": "Ltd", "E": "E", "J": "J"}
+       "Ltd": "Ltd", "E": "E", "J": "J", "Iv": "IV", "Ii": "II", "Mcnally": "McNally"}
 
 
 def pretty(name):
     """State vendor names are upper case; title-case them and fix the obvious acronyms."""
-    words = name.replace("&AMP;", "&").title().split(" ")
-    return " ".join(FIX.get(w.rstrip(",."), w.rstrip(",.")) + ("," if w.endswith(",") else "") for w in words).strip()
+    def cap(w):          # capitalize each hyphen part; leave letters after an apostrophe alone (Sam's, not Sam'S)
+        return re.sub(r"[^-/]+", lambda m: m.group(0)[:1].upper() + m.group(0)[1:].lower(), w)
+    words = name.replace("&AMP;", "&").split(" ")
+    out = []
+    for i, w in enumerate(words):
+        t = cap(w)
+        core = t.rstrip(",.")
+        core = FIX.get(core, core)
+        if i and core.lower() in SMALL:
+            core = core.lower()
+        out.append(core + ("," if t.endswith(",") else ""))
+    return " ".join(out).strip()
+
+
+SMALL = {"and", "of", "the", "on", "at"}
 
 
 def complete_weeks(sw, max_day):
