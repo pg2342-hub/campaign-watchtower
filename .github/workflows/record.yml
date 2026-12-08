@@ -1,0 +1,50 @@
+name: record
+on:
+  workflow_dispatch:
+    inputs:
+      steps:
+        description: "prep, model, page, or all"
+        default: all
+      runs:
+        description: "How many triage + note runs to have on disk (reused when prompt and inputs are unchanged)"
+        default: "1"
+permissions:
+  contents: write
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt
+      - name: plant issues, fire rules, incrementality readout
+        if: inputs.steps == 'all' || inputs.steps == 'prep'
+        run: python scripts/prepare.py
+      - name: triage and weekly notes
+        if: inputs.steps == 'all' || inputs.steps == 'model'
+        run: |
+          python scripts/triage.py --runs ${{ inputs.runs }}
+          python scripts/notes.py --runs ${{ inputs.runs }}
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      - name: score
+        if: inputs.steps != 'prep'
+        run: python scripts/score.py
+      - name: demo page
+        if: (inputs.steps == 'all' || inputs.steps == 'page') && hashFiles('scripts/build_demo.py') != ''
+        run: python scripts/build_demo.py
+      - name: commit
+        if: always()
+        run: |
+          git config user.name "Pranav Gudise"
+          git config user.email "273664482+pg2342-hub@users.noreply.github.com"
+          git add data runs
+          if [ -d docs ]; then git add docs; fi
+          git commit -m "Record triage runs, notes and demo page" || echo "no change"
+          git push
+          if [ -f docs/index.html ]; then
+            c=$(git commit-tree "$(git rev-parse HEAD:docs)" $(git ls-remote --exit-code origin gh-pages >/dev/null 2>&1 && git fetch -q origin gh-pages && echo "-p FETCH_HEAD") -m "Publish the demo page")
+            git push origin "$c:refs/heads/gh-pages" --force
+          fi
