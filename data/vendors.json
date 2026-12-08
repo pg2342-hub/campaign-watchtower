@@ -1,0 +1,956 @@
+{
+ "rows_read": 4720238,
+ "duplicate_lines": 568076,
+ "max_day": "2026-11-30",
+ "files": [
+  "iowa_liquor_sales_2025_1262_rows_part_0001.csv",
+  "iowa_liquor_sales_2025_1262_rows_part_0002.csv",
+  "iowa_liquor_sales_2025_1262_rows_part_0003.csv",
+  "iowa_liquor_sales_2025_1262_rows_part_0004.csv",
+  "iowa_liquor_sales_2025_1262_rows_part_0005.csv",
+  "iowa_liquor_sales_2026_1263_rows_part_0001.csv",
+  "iowa_liquor_sales_2026_1263_rows_part_0002.csv",
+  "iowa_liquor_sales_2026_1263_rows_part_0003.csv",
+  "iowa_liquor_sales_2026_1263_rows_part_0004.csv"
+ ],
+ "tracked": [
+  "125",
+  "192",
+  "205",
+  "217",
+  "240",
+  "255",
+  "297",
+  "300",
+  "301",
+  "305",
+  "322",
+  "346",
+  "368",
+  "389",
+  "420",
+  "619",
+  "654",
+  "772",
+  "777",
+  "830"
+ ],
+ "vendors": [
+  {
+   "rank": 1,
+   "vendor": "260",
+   "name": "DIAGEO AMERICAS",
+   "dollars_2025": 86017505,
+   "cases_2025": 361109,
+   "stores_2025": 2220,
+   "categories": [
+    "SPICED RUM",
+    "CANADIAN WHISKIES",
+    "AMERICAN VODKAS",
+    "TEMPORARY & SPECIALTY PACKAGES",
+    "AMERICAN FLAVORED VODKA",
+    "100% AGAVE TEQUILA"
+   ]
+  },
+  {
+   "rank": 2,
+   "vendor": "421",
+   "name": "SAZERAC COMPANY  INC",
+   "dollars_2025": 74772266,
+   "cases_2025": 570145,
+   "stores_2025": 2221,
+   "categories": [
+    "AMERICAN VODKAS",
+    "WHISKEY LIQUEUR",
+    "IMPORTED VODKAS",
+    "COCKTAILS/RTD",
+    "CANADIAN WHISKIES",
+    "STRAIGHT BOURBON WHISKIES"
+   ]
+  },
+  {
+   "rank": 3,
+   "vendor": "065",
+   "name": "JIM BEAM BRANDS",
+   "dollars_2025": 28111354,
+   "cases_2025": 147255,
+   "stores_2025": 2181,
+   "categories": [
+    "STRAIGHT BOURBON WHISKIES",
+    "AMERICAN SCHNAPPS",
+    "BLENDED WHISKIES",
+    "CANADIAN WHISKIES",
+    "100% AGAVE TEQUILA",
+    "COCKTAILS/RTD"
+   ]
+  },
+  {
+   "rank": 4,
+   "vendor": "259",
+   "name": "HEAVEN HILL BRANDS",
+   "dollars_2025": 26098184,
+   "cases_2025": 220501,
+   "stores_2025": 2201,
+   "categories": [
+    "CANADIAN WHISKIES",
+    "SPICED RUM",
+    "STRAIGHT BOURBON WHISKIES",
+    "AMERICAN FLAVORED VODKA",
+    "AMERICAN BRANDIES",
+    "BOTTLED IN BOND BOURBON"
+   ]
+  },
+  {
+   "rank": 5,
+   "vendor": "370",
+   "name": "PERNOD RICARD USA",
+   "dollars_2025": 24992608,
+   "cases_2025": 112009,
+   "stores_2025": 2168,
+   "categories": [
+    "FLAVORED RUM",
+    "IRISH WHISKIES",
+    "IMPORTED VODKAS",
+    "IMPORTED FLAVORED VODKA",
+    "COFFEE LIQUEURS",
+    "AMERICAN DRY GINS"
+   ]
+  },
+  {
+   "rank": 6,
+   "vendor": "085",
+   "name": "BROWN FORMAN CORP.",
+   "dollars_2025": 19530695,
+   "cases_2025": 59931,
+   "stores_2025": 2184,
+   "categories": [
+    "TENNESSEE WHISKIES",
+    "STRAIGHT BOURBON WHISKIES",
+    "100% AGAVE TEQUILA",
+    "TEMPORARY & SPECIALTY PACKAGES",
+    "AMERICAN BRANDIES",
+    "IMPORTED CORDIALS & LIQUEUR"
+   ]
+  },
+  {
+   "rank": 7,
+   "vendor": "982",
+   "name": "FIFTH GENERATION DISTILLED SPIRITS, INC.",
+   "dollars_2025": 18824621,
+   "cases_2025": 107942,
+   "stores_2025": 2132,
+   "categories": [
+    "AMERICAN VODKAS"
+   ]
+  },
+  {
+   "rank": 8,
+   "vendor": "035",
+   "name": "BACARDI USA INC",
+   "dollars_2025": 18517132,
+   "cases_2025": 75073,
+   "stores_2025": 2118,
+   "categories": [
+    "WHITE RUM",
+    "100% AGAVE TEQUILA",
+    "IMPORTED VODKAS",
+    "FLAVORED RUM",
+    "IMPORTED DRY GINS",
+    "GOLD RUM"
+   ]
+  },
+  {
+   "rank": 9,
+   "vendor": "395",
+   "name": "PROXIMO",
+   "dollars_2025": 14704518,
+   "cases_2025": 83507,
+   "stores_2025": 2130,
+   "categories": [
+    "COCKTAILS/RTD",
+    "MIXTO TEQUILA",
+    "100% AGAVE TEQUILA",
+    "CANADIAN WHISKIES",
+    "SPICED RUM",
+    "IMPORTED FLAVORED VODKA"
+   ]
+  },
+  {
+   "rank": 10,
+   "vendor": "434",
+   "name": "LUXCO INC",
+   "dollars_2025": 14314918,
+   "cases_2025": 172082,
+   "stores_2025": 2157,
+   "categories": [
+    "AMERICAN VODKAS",
+    "TRIPLE SEC",
+    "WHITE RUM",
+    "MIXTO TEQUILA",
+    "AMERICAN SCHNAPPS",
+    "AMERICAN BRANDIES"
+   ]
+  },
+  {
+   "rank": 11,
+   "vendor": "301",
+   "name": "FIFTH GENERATION INC",
+   "dollars_2025": 12215034,
+   "cases_2025": 71153,
+   "stores_2025": 2033,
+   "categories": [
+    "AMERICAN VODKAS"
+   ]
+  },
+  {
+   "rank": 12,
+   "vendor": "205",
+   "name": "E & J GALLO WINERY",
+   "dollars_2025": 8060065,
+   "cases_2025": 45331,
+   "stores_2025": 2090,
+   "categories": [
+    "AMERICAN FLAVORED VODKA",
+    "AMERICAN VODKAS",
+    "AMERICAN BRANDIES",
+    "CREAM LIQUEURS",
+    "AMERICAN DRY GINS",
+    "IMPORTED DISTILLED SPIRIT SPECIALTY"
+   ]
+  },
+  {
+   "rank": 13,
+   "vendor": "420",
+   "name": "MOET HENNESSY USA",
+   "dollars_2025": 6318580,
+   "cases_2025": 14483,
+   "stores_2025": 1616,
+   "categories": [
+    "IMPORTED BRANDIES",
+    "IMPORTED VODKAS",
+    "SINGLE MALT SCOTCH",
+    "TEMPORARY & SPECIALTY PACKAGES",
+    "SCOTCH WHISKIES",
+    "100% AGAVE TEQUILA"
+   ]
+  },
+  {
+   "rank": 14,
+   "vendor": "619",
+   "name": "CAMPARI AMERICA",
+   "dollars_2025": 6063214,
+   "cases_2025": 21931,
+   "stores_2025": 1358,
+   "categories": [
+    "100% AGAVE TEQUILA",
+    "STRAIGHT BOURBON WHISKIES",
+    "IMPORTED CORDIALS & LIQUEUR",
+    "IMPORTED CORDIALS & LIQUEURS",
+    "AMERICAN VODKAS",
+    "AMERICAN CORDIALS & LIQUEURS"
+   ]
+  },
+  {
+   "rank": 15,
+   "vendor": "368",
+   "name": "PARK STREET IMPORTS",
+   "dollars_2025": 5800705,
+   "cases_2025": 42544,
+   "stores_2025": 1122,
+   "categories": [
+    "AMERICAN VODKAS",
+    "AMERICAN FLAVORED VODKA",
+    "COCKTAILS/RTD",
+    "IMPORTED CORDIALS & LIQUEUR",
+    "IMPORTED CORDIALS & LIQUEURS",
+    "CREAM LIQUEURS"
+   ]
+  },
+  {
+   "rank": 16,
+   "vendor": "192",
+   "name": "MAST-JAGERMEISTER US, INC",
+   "dollars_2025": 5128707,
+   "cases_2025": 18174,
+   "stores_2025": 1906,
+   "categories": [
+    "100% AGAVE TEQUILA",
+    "IMPORTED CORDIALS & LIQUEUR",
+    "IMPORTED CORDIALS & LIQUEURS",
+    "TEMPORARY & SPECIALTY PACKAGES"
+   ]
+  },
+  {
+   "rank": 17,
+   "vendor": "346",
+   "name": "OLE SMOKY DISTILLERY LLC",
+   "dollars_2025": 4578898,
+   "cases_2025": 17394,
+   "stores_2025": 1768,
+   "categories": [
+    "NEUTRAL GRAIN SPIRITS FLAVORED",
+    "TENNESSEE WHISKIES",
+    "TEMPORARY & SPECIALTY PACKAGES",
+    "NEUTRAL GRAIN SPIRITS",
+    "100% AGAVE TEQUILA",
+    "CORN WHISKIES"
+   ]
+  },
+  {
+   "rank": 18,
+   "vendor": "300",
+   "name": "MCCORMICK DISTILLING CO.",
+   "dollars_2025": 4221962,
+   "cases_2025": 52679,
+   "stores_2025": 1834,
+   "categories": [
+    "AMERICAN VODKAS",
+    "CREAM LIQUEURS",
+    "AMERICAN FLAVORED VODKA",
+    "BLENDED WHISKIES",
+    "IMPORTED DRY GINS",
+    "TEMPORARY & SPECIALTY PACKAGES"
+   ]
+  },
+  {
+   "rank": 19,
+   "vendor": "240",
+   "name": "WILLIAM GRANT & SONS INC",
+   "dollars_2025": 3548982,
+   "cases_2025": 11280,
+   "stores_2025": 968,
+   "categories": [
+    "100% AGAVE TEQUILA",
+    "IMPORTED DRY GINS",
+    "SPICED RUM",
+    "SCOTCH WHISKIES",
+    "IMPORTED VODKAS",
+    "SINGLE MALT SCOTCH"
+   ]
+  },
+  {
+   "rank": 20,
+   "vendor": "125",
+   "name": "CEDAR RIDGE VINEYARDS LL",
+   "dollars_2025": 3243905,
+   "cases_2025": 8798,
+   "stores_2025": 1249,
+   "categories": [
+    "STRAIGHT BOURBON WHISKIES",
+    "AMERICAN VODKAS",
+    "TEMPORARY & SPECIALTY PACKAGES",
+    "BLENDED WHISKIES",
+    "STRAIGHT RYE WHISKIES",
+    "SINGLE MALT SCOTCH"
+   ]
+  },
+  {
+   "rank": 21,
+   "vendor": "389",
+   "name": "REMY COINTREAU USA INC",
+   "dollars_2025": 2790081,
+   "cases_2025": 6312,
+   "stores_2025": 830,
+   "categories": [
+    "IMPORTED BRANDIES",
+    "IMPORTED CORDIALS & LIQUEUR",
+    "IMPORTED CORDIALS & LIQUEURS",
+    "IMPORTED DRY GINS",
+    "GOLD RUM",
+    "SCOTCH WHISKIES"
+   ]
+  },
+  {
+   "rank": 22,
+   "vendor": "322",
+   "name": "USDP / UNITED STATES DISTILLED PRODUCTS CO",
+   "dollars_2025": 2745045,
+   "cases_2025": 27475,
+   "stores_2025": 1129,
+   "categories": [
+    "AMERICAN VODKAS",
+    "AMERICAN FLAVORED VODKA",
+    "AMERICAN SCHNAPPS",
+    "SPICED RUM",
+    "FLAVORED RUM",
+    "COFFEE LIQUEURS"
+   ]
+  },
+  {
+   "rank": 23,
+   "vendor": "297",
+   "name": "LAIRD & COMPANY",
+   "dollars_2025": 2486589,
+   "cases_2025": 37334,
+   "stores_2025": 1118,
+   "categories": [
+    "AMERICAN VODKAS",
+    "BLENDED WHISKIES",
+    "AMERICAN DRY GINS",
+    "STRAIGHT BOURBON WHISKIES",
+    "SPECIAL ORDER ITEMS",
+    "IMPORTED CORDIALS & LIQUEUR"
+   ]
+  },
+  {
+   "rank": 24,
+   "vendor": "772",
+   "name": "INTERCONTINENTAL PACKAGING COMPANY/PRESTIGE BEVERAGE GROUP",
+   "dollars_2025": 2253368,
+   "cases_2025": 16413,
+   "stores_2025": 1459,
+   "categories": [
+    "CANADIAN WHISKIES",
+    "AMERICAN FLAVORED VODKA",
+    "SPICED RUM",
+    "IMPORTED CORDIALS & LIQUEUR",
+    "IMPORTED CORDIALS & LIQUEURS",
+    "AMERICAN CORDIALS & LIQUEURS"
+   ]
+  },
+  {
+   "rank": 25,
+   "vendor": "830",
+   "name": "KIRIN BEER & SPIRITS OF AMERICA INC / FOUR ROSES DISTILLERY",
+   "dollars_2025": 2165032,
+   "cases_2025": 6635,
+   "stores_2025": 882,
+   "categories": [
+    "STRAIGHT BOURBON WHISKIES",
+    "SINGLE BARREL BOURBON WHISKIES",
+    "TEMPORARY & SPECIALTY PACKAGES"
+   ]
+  },
+  {
+   "rank": 26,
+   "vendor": "777",
+   "name": "BLUE OX SPIRITS, INC.",
+   "dollars_2025": 1896353,
+   "cases_2025": 29713,
+   "stores_2025": 945,
+   "categories": [
+    "AMERICAN VODKAS",
+    "WHITE RUM",
+    "AMERICAN DRY GINS"
+   ]
+  },
+  {
+   "rank": 27,
+   "vendor": "255",
+   "name": "INFINIUM SPIRITS",
+   "dollars_2025": 1853711,
+   "cases_2025": 8025,
+   "stores_2025": 1092,
+   "categories": [
+    "AMERICAN VODKAS",
+    "STRAIGHT RYE WHISKIES",
+    "100% AGAVE TEQUILA",
+    "STRAIGHT BOURBON WHISKIES",
+    "TEMPORARY & SPECIALTY PACKAGES",
+    "BLENDED WHISKIES"
+   ]
+  },
+  {
+   "rank": 28,
+   "vendor": "654",
+   "name": "REVELTON DISTILLING COMPANY",
+   "dollars_2025": 1704906,
+   "cases_2025": 5552,
+   "stores_2025": 552,
+   "categories": [
+    "FLAVORED GIN",
+    "BLENDED WHISKIES",
+    "CREAM LIQUEURS",
+    "SINGLE BARREL BOURBON WHISKIES",
+    "AMERICAN VODKAS",
+    "AMERICAN DRY GINS"
+   ]
+  },
+  {
+   "rank": 29,
+   "vendor": "305",
+   "name": "MHW LTD",
+   "dollars_2025": 1283259,
+   "cases_2025": 3794,
+   "stores_2025": 771,
+   "categories": [
+    "IMPORTED VODKAS",
+    "FLAVORED RUM",
+    "COCKTAILS/RTD",
+    "IMPORTED DRY GINS",
+    "100% AGAVE TEQUILA",
+    "IMPORTED CORDIALS & LIQUEUR"
+   ]
+  },
+  {
+   "rank": 30,
+   "vendor": "217",
+   "name": "MISA IMPORTS INC",
+   "dollars_2025": 1115331,
+   "cases_2025": 9108,
+   "stores_2025": 9,
+   "categories": [
+    "IMPORTED VODKAS",
+    "CREAM LIQUEURS",
+    "SCOTCH WHISKIES",
+    "IRISH WHISKIES",
+    "AGED DARK RUM",
+    "WHISKEY LIQUEUR"
+   ]
+  },
+  {
+   "rank": 31,
+   "vendor": "380",
+   "name": "PHILLIPS BEVERAGE",
+   "dollars_2025": 819912,
+   "cases_2025": 8134,
+   "stores_2025": 931,
+   "categories": [
+    "AMERICAN VODKAS",
+    "AMERICAN FLAVORED VODKA",
+    "AMERICAN SCHNAPPS",
+    "SPICED RUM",
+    "CANADIAN WHISKIES",
+    "COFFEE LIQUEURS"
+   ]
+  },
+  {
+   "rank": 32,
+   "vendor": "620",
+   "name": "MPL BRANDS NV INC/ PATCO BRANDS",
+   "dollars_2025": 770005,
+   "cases_2025": 3776,
+   "stores_2025": 184,
+   "categories": [
+    "100% AGAVE TEQUILA",
+    "WHISKEY LIQUEUR",
+    "AMERICAN DISTILLED SPIRIT SPECIALTY",
+    "AMERICAN DISTILLED SPIRITS SPECIALTY"
+   ]
+  },
+  {
+   "rank": 33,
+   "vendor": "422",
+   "name": "MACH FLYNT INC.",
+   "dollars_2025": 682220,
+   "cases_2025": 5191,
+   "stores_2025": 4,
+   "categories": [
+    "COCKTAILS/RTD",
+    "AMERICAN DRY GINS",
+    "SPICED RUM",
+    "TENNESSEE WHISKIES",
+    "AGED DARK RUM"
+   ]
+  },
+  {
+   "rank": 34,
+   "vendor": "492",
+   "name": "WESTERN SPIRITS BEVERAGE",
+   "dollars_2025": 653379,
+   "cases_2025": 2388,
+   "stores_2025": 660,
+   "categories": [
+    "BLENDED WHISKIES",
+    "BOTTLED IN BOND BOURBON",
+    "STRAIGHT BOURBON WHISKIES",
+    "IMPORTED CORDIALS & LIQUEURS",
+    "TEMPORARY & SPECIALTY PACKAGES"
+   ]
+  },
+  {
+   "rank": 35,
+   "vendor": "472",
+   "name": "TEQUILAS PREMIUM, INC",
+   "dollars_2025": 648949,
+   "cases_2025": 315,
+   "stores_2025": 395,
+   "categories": [
+    "100% AGAVE TEQUILA",
+    "TEMPORARY & SPECIALTY PACKAGES",
+    "MEZCAL",
+    "MIXTO TEQUILA"
+   ]
+  },
+  {
+   "rank": 36,
+   "vendor": "266",
+   "name": "EDRINGTON GROUP USA LLC",
+   "dollars_2025": 645633,
+   "cases_2025": 706,
+   "stores_2025": 468,
+   "categories": [
+    "SINGLE MALT SCOTCH",
+    "SCOTCH WHISKIES",
+    "GOLD RUM",
+    "STRAIGHT BOURBON WHISKIES",
+    "TEMPORARY & SPECIALTY PACKAGES",
+    "AGED DARK RUM"
+   ]
+  },
+  {
+   "rank": 37,
+   "vendor": "154",
+   "name": "DUNKEL CORPORATION / IOWA DISTILLING",
+   "dollars_2025": 644979,
+   "cases_2025": 3439,
+   "stores_2025": 640,
+   "categories": [
+    "BLENDED WHISKIES",
+    "AMERICAN DISTILLED SPIRIT SPECIALTY",
+    "AMERICAN DISTILLED SPIRITS SPECIALTY",
+    "AMERICAN VODKAS",
+    "NEUTRAL GRAIN SPIRITS",
+    "STRAIGHT BOURBON WHISKIES"
+   ]
+  },
+  {
+   "rank": 38,
+   "vendor": "214",
+   "name": "GOAMERICAGO BEVERAGES LLC / WHISTLEPIG",
+   "dollars_2025": 643959,
+   "cases_2025": 751,
+   "stores_2025": 507,
+   "categories": [
+    "STRAIGHT RYE WHISKIES",
+    "STRAIGHT BOURBON WHISKIES",
+    "TEMPORARY & SPECIALTY PACKAGES",
+    "BLENDED WHISKIES",
+    "SINGLE BARREL BOURBON WHISKIES"
+   ]
+  },
+  {
+   "rank": 39,
+   "vendor": "306",
+   "name": "MISSISSIPPI RIVER DISTILLING COMPANY LLC",
+   "dollars_2025": 623683,
+   "cases_2025": 2516,
+   "stores_2025": 425,
+   "categories": [
+    "CREAM LIQUEURS",
+    "STRAIGHT BOURBON WHISKIES",
+    "AMERICAN VODKAS",
+    "COCKTAILS/RTD",
+    "BLENDED WHISKIES",
+    "AMERICAN DRY GINS"
+   ]
+  },
+  {
+   "rank": 40,
+   "vendor": "130",
+   "name": "DISARONNO INTERNATIONAL",
+   "dollars_2025": 599307,
+   "cases_2025": 2085,
+   "stores_2025": 642,
+   "categories": [
+    "IMPORTED CORDIALS & LIQUEUR",
+    "IMPORTED CORDIALS & LIQUEURS",
+    "FLAVORED GIN",
+    "SPECIAL ORDER ITEMS",
+    "CREAM LIQUEURS",
+    "TEMPORARY & SPECIALTY PACKAGES"
+   ]
+  },
+  {
+   "rank": 41,
+   "vendor": "229",
+   "name": "DEHNER DISTILLERY",
+   "dollars_2025": 577320,
+   "cases_2025": 9421,
+   "stores_2025": 208,
+   "categories": [
+    "AMERICAN VODKAS",
+    "WHITE RUM",
+    "AMERICAN DRY GINS",
+    "BLENDED WHISKIES",
+    "AMERICAN FLAVORED VODKA",
+    "STRAIGHT BOURBON WHISKIES"
+   ]
+  },
+  {
+   "rank": 42,
+   "vendor": "115",
+   "name": "CONSTELLATION BRANDS INC",
+   "dollars_2025": 490553,
+   "cases_2025": 1373,
+   "stores_2025": 463,
+   "categories": [
+    "100% AGAVE TEQUILA",
+    "STRAIGHT BOURBON WHISKIES",
+    "TEMPORARY & SPECIALTY PACKAGES",
+    "STRAIGHT RYE WHISKIES",
+    "IMPORTED DISTILLED SPIRITS SPECIALTY",
+    "BLENDED WHISKIES"
+   ]
+  },
+  {
+   "rank": 43,
+   "vendor": "277",
+   "name": "STOLI GROUP",
+   "dollars_2025": 460206,
+   "cases_2025": 2137,
+   "stores_2025": 311,
+   "categories": [
+    "IMPORTED FLAVORED VODKA",
+    "IMPORTED VODKAS",
+    "SPICED RUM",
+    "WHITE RUM",
+    "BLENDED WHISKIES",
+    "GOLD RUM"
+   ]
+  },
+  {
+   "rank": 44,
+   "vendor": "100",
+   "name": "AIKO IMPORTERS INC",
+   "dollars_2025": 457103,
+   "cases_2025": 1482,
+   "stores_2025": 490,
+   "categories": [
+    "IMPORTED DISTILLED SPIRITS SPECIALTY",
+    "IMPORTED DISTILLED SPIRIT SPECIALTY",
+    "BLENDED WHISKIES",
+    "TEMPORARY & SPECIALTY PACKAGES",
+    "STRAIGHT BOURBON WHISKIES",
+    "BOTTLED IN BOND BOURBON"
+   ]
+  },
+  {
+   "rank": 45,
+   "vendor": "287",
+   "name": "CHATHAM IMPORTS INC",
+   "dollars_2025": 414053,
+   "cases_2025": 1006,
+   "stores_2025": 661,
+   "categories": [
+    "STRAIGHT BOURBON WHISKIES",
+    "WHISKEY LIQUEUR",
+    "STRAIGHT RYE WHISKIES",
+    "BLENDED WHISKIES",
+    "AMERICAN FLAVORED VODKA"
+   ]
+  },
+  {
+   "rank": 46,
+   "vendor": "566",
+   "name": "FOUNDRY DISTILLING COMPANY, LLC",
+   "dollars_2025": 375401,
+   "cases_2025": 1895,
+   "stores_2025": 349,
+   "categories": [
+    "BLENDED WHISKIES",
+    "AMERICAN VODKAS",
+    "TEMPORARY & SPECIALTY PACKAGES",
+    "SCOTCH WHISKIES",
+    "AMERICAN DISTILLED SPIRITS SPECIALTY",
+    "STRAIGHT BOURBON WHISKIES"
+   ]
+  },
+  {
+   "rank": 47,
+   "vendor": "969",
+   "name": "THE BARDSTOWN BOURBON COMPANY LLC",
+   "dollars_2025": 357690,
+   "cases_2025": 711,
+   "stores_2025": 290,
+   "categories": [
+    "STRAIGHT BOURBON WHISKIES",
+    "BOTTLED IN BOND BOURBON",
+    "STRAIGHT RYE WHISKIES",
+    "BLENDED WHISKIES",
+    "TEMPORARY & SPECIALTY PACKAGES"
+   ]
+  },
+  {
+   "rank": 48,
+   "vendor": "942",
+   "name": "LALO SPIRITS LLC",
+   "dollars_2025": 350251,
+   "cases_2025": 793,
+   "stores_2025": 288,
+   "categories": [
+    "100% AGAVE TEQUILA"
+   ]
+  },
+  {
+   "rank": 49,
+   "vendor": "342",
+   "name": "DV SPIRITS LLC",
+   "dollars_2025": 326816,
+   "cases_2025": 1653,
+   "stores_2025": 393,
+   "categories": [
+    "COCKTAILS/RTD",
+    "FLAVORED GIN",
+    "100% AGAVE TEQUILA",
+    "BLENDED WHISKIES",
+    "IMPORTED CORDIALS & LIQUEURS",
+    "IMPORTED CORDIALS & LIQUEUR"
+   ]
+  },
+  {
+   "rank": 50,
+   "vendor": "482",
+   "name": "SOVEREIGN BRANDS, LLC",
+   "dollars_2025": 288740,
+   "cases_2025": 844,
+   "stores_2025": 444,
+   "categories": [
+    "AGED DARK RUM",
+    "AMERICAN DRY GINS",
+    "CREAM LIQUEURS",
+    "SCOTCH WHISKIES",
+    "TEMPORARY & SPECIALTY PACKAGES",
+    "IMPORTED CORDIALS & LIQUEURS"
+   ]
+  },
+  {
+   "rank": 51,
+   "vendor": "978",
+   "name": "W J DEUTSCH & SONS LTD",
+   "dollars_2025": 284711,
+   "cases_2025": 774,
+   "stores_2025": 481,
+   "categories": [
+    "BLENDED WHISKIES",
+    "AMERICAN DRY GINS",
+    "STRAIGHT BOURBON WHISKIES",
+    "IMPORTED VODKAS",
+    "TENNESSEE WHISKIES",
+    "TEMPORARY & SPECIALTY PACKAGES"
+   ]
+  },
+  {
+   "rank": 52,
+   "vendor": "911",
+   "name": "FIELD OF DREAMS BEVERAGE COMPANY LLC",
+   "dollars_2025": 283834,
+   "cases_2025": 487,
+   "stores_2025": 322,
+   "categories": [
+    "BLENDED WHISKIES",
+    "TEMPORARY & SPECIALTY PACKAGES"
+   ]
+  },
+  {
+   "rank": 53,
+   "vendor": "578",
+   "name": "S&B FARMS DISTILLERY",
+   "dollars_2025": 273309,
+   "cases_2025": 1119,
+   "stores_2025": 247,
+   "categories": [
+    "AMERICAN DISTILLED SPIRIT SPECIALTY",
+    "AMERICAN DISTILLED SPIRITS SPECIALTY",
+    "AMERICAN VODKAS",
+    "STRAIGHT BOURBON WHISKIES",
+    "SINGLE BARREL BOURBON WHISKIES"
+   ]
+  },
+  {
+   "rank": 54,
+   "vendor": "460",
+   "name": "SHAW-ROSS INTERNATIONAL",
+   "dollars_2025": 259161,
+   "cases_2025": 650,
+   "stores_2025": 489,
+   "categories": [
+    "SCOTCH WHISKIES",
+    "AGED DARK RUM",
+    "STRAIGHT BOURBON WHISKIES",
+    "TEMPORARY & SPECIALTY PACKAGES",
+    "IMPORTED VODKAS",
+    "IMPORTED BRANDIES"
+   ]
+  },
+  {
+   "rank": 55,
+   "vendor": "521",
+   "name": "JEM BEVERAGE COMPANY / WESTERN SON",
+   "dollars_2025": 213520,
+   "cases_2025": 1316,
+   "stores_2025": 206,
+   "categories": [
+    "AMERICAN FLAVORED VODKA",
+    "AMERICAN VODKAS"
+   ]
+  },
+  {
+   "rank": 56,
+   "vendor": "325",
+   "name": "LONELY OAK DISTILLERY",
+   "dollars_2025": 205863,
+   "cases_2025": 594,
+   "stores_2025": 178,
+   "categories": [
+    "AMERICAN FLAVORED VODKA",
+    "STRAIGHT BOURBON WHISKIES",
+    "SINGLE BARREL BOURBON WHISKIES",
+    "STRAIGHT RYE WHISKIES",
+    "AMERICAN VODKAS",
+    "AMERICAN DISTILLED SPIRIT SPECIALTY"
+   ]
+  },
+  {
+   "rank": 57,
+   "vendor": "899",
+   "name": "KENTUCKY PEERLESS DISTILLING COMPANY, LLC",
+   "dollars_2025": 180133,
+   "cases_2025": 176,
+   "stores_2025": 214,
+   "categories": [
+    "TEMPORARY & SPECIALTY PACKAGES",
+    "STRAIGHT BOURBON WHISKIES",
+    "STRAIGHT RYE WHISKIES",
+    "SINGLE BARREL BOURBON WHISKIES"
+   ]
+  },
+  {
+   "rank": 58,
+   "vendor": "353",
+   "name": "JOHN ERNEST DISTILLERY, INC.",
+   "dollars_2025": 175840,
+   "cases_2025": 2122,
+   "stores_2025": 69,
+   "categories": [
+    "IMPORTED DISTILLED SPIRIT SPECIALTY",
+    "IMPORTED DISTILLED SPIRITS SPECIALTY",
+    "COCKTAILS/RTD",
+    "AMERICAN DISTILLED SPIRITS SPECIALTY",
+    "AMERICAN DISTILLED SPIRIT SPECIALTY",
+    "100% AGAVE TEQUILA"
+   ]
+  },
+  {
+   "rank": 59,
+   "vendor": "874",
+   "name": "NEW RIFF DISTILLING",
+   "dollars_2025": 171528,
+   "cases_2025": 378,
+   "stores_2025": 235,
+   "categories": [
+    "BOTTLED IN BOND BOURBON",
+    "STRAIGHT RYE WHISKIES",
+    "SINGLE BARREL BOURBON WHISKIES",
+    "AMERICAN DRY GINS",
+    "TEMPORARY & SPECIALTY PACKAGES"
+   ]
+  },
+  {
+   "rank": 60,
+   "vendor": "963",
+   "name": "HUBER ORCHARDS, INC.",
+   "dollars_2025": 160849,
+   "cases_2025": 390,
+   "stores_2025": 171,
+   "categories": [
+    "BLENDED WHISKIES",
+    "AMERICAN DISTILLED SPIRITS SPECIALTY",
+    "SINGLE BARREL BOURBON WHISKIES",
+    "STRAIGHT BOURBON WHISKIES",
+    "STRAIGHT RYE WHISKIES",
+    "TEMPORARY & SPECIALTY PACKAGES"
+   ]
+  }
+ ]
+}

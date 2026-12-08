@@ -15,6 +15,7 @@ Writes:
 """
 import csv
 import gzip
+import hashlib
 import json
 import sys
 from collections import defaultdict
@@ -26,11 +27,17 @@ sys.path.insert(0, str(ROOT))
 from watch import config as C  # noqa: E402
 
 START = date.fromisoformat(C.START[:10])
-OVERLAP = (date(2025, 12, 20), date(2026, 1, 10))
 
 
 def monday(d):
     return d - timedelta(days=d.weekday())
+
+
+def line_key(r):
+    """Every field but invoice_id. From Sep 2025 the invoice_id names a whole invoice, not one line, and the
+    Oct to Dec 2025 export repeats lines under a second invoice. Lines identical on every other field are rare
+    in clean months (about 450 a month), so this drops the repeats and very little else."""
+    return hashlib.blake2b("\x1f".join(v or "" for k, v in r.items() if k != "invoice_id").encode(), digest_size=12).digest()
 
 
 def num(x):
@@ -60,12 +67,11 @@ def main(paths):
     n = dup = 0
     for r in rows(paths):
         d = date.fromisoformat((r.get("ordered_on") or "")[:10])
-        if OVERLAP[0] <= d <= OVERLAP[1]:  # the yearly tables can share the turn of the year
-            inv = r.get("invoice_id")
-            if inv in seen:
-                dup += 1
-                continue
-            seen.add(inv)
+        k = line_key(r)  # late 2025 lines appear twice under new invoice numbers; count each line once
+        if k in seen:
+            dup += 1
+            continue
+        seen.add(k)
         n += 1
         max_day = d if max_day is None or d > max_day else max_day
         liters = num(r.get("sales_liters"))
@@ -101,11 +107,10 @@ def main(paths):
         if vn not in tracked:
             continue
         d = date.fromisoformat((r.get("ordered_on") or "")[:10])
-        if OVERLAP[0] <= d <= OVERLAP[1]:
-            inv = r.get("invoice_id")
-            if inv in seen:
-                continue
-            seen.add(inv)
+        k = line_key(r)
+        if k in seen:
+            continue
+        seen.add(k)
         if d < START:
             continue
         key = (monday(d).isoformat(), vn, (r.get("store_no") or "").strip(), (r.get("category_name") or "").strip())

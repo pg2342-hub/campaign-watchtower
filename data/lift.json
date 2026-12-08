@@ -1,0 +1,162 @@
+{
+ "205": {
+  "counties": 43,
+  "test_counties": 10,
+  "trials": 200,
+  "market_yoy": 0.13,
+  "naive_false_claims": 0.92,
+  "did_false_claims": 0.145,
+  "naive_caught": 1.0,
+  "did_caught": 0.82,
+  "naive_spread": [
+   0.033,
+   0.125,
+   0.195
+  ],
+  "did_spread": [
+   -0.108,
+   -0.007,
+   0.081
+  ]
+ },
+ "192": {
+  "counties": 23,
+  "test_counties": 7,
+  "trials": 200,
+  "market_yoy": -0.013,
+  "naive_false_claims": 0.125,
+  "did_false_claims": 0.22,
+  "naive_caught": 0.65,
+  "did_caught": 0.65,
+  "naive_spread": [
+   -0.133,
+   -0.024,
+   0.081
+  ],
+  "did_spread": [
+   -0.161,
+   -0.015,
+   0.127
+  ]
+ },
+ "300": {
+  "counties": 64,
+  "test_counties": 10,
+  "trials": 200,
+  "market_yoy": -0.018,
+  "naive_false_claims": 0.01,
+  "did_false_claims": 0.125,
+  "naive_caught": 0.695,
+  "did_caught": 0.755,
+  "naive_spread": [
+   -0.121,
+   -0.027,
+   0.037
+  ],
+  "did_spread": [
+   -0.108,
+   -0.012,
+   0.069
+  ]
+ },
+ "346": {
+  "counties": 33,
+  "test_counties": 10,
+  "trials": 200,
+  "market_yoy": -0.015,
+  "naive_false_claims": 0.26,
+  "did_false_claims": 0.36,
+  "naive_caught": 0.585,
+  "did_caught": 0.585,
+  "naive_spread": [
+   -0.143,
+   -0.014,
+   0.198
+  ],
+  "did_spread": [
+   -0.192,
+   0.003,
+   0.283
+  ]
+ },
+ "420": {
+  "counties": 17,
+  "test_counties": 5,
+  "trials": 200,
+  "market_yoy": 0.09,
+  "naive_false_claims": 0.73,
+  "did_false_claims": 0.2,
+  "naive_caught": 0.93,
+  "did_caught": 0.745,
+  "naive_spread": [
+   -0.062,
+   0.092,
+   0.158
+  ],
+  "did_spread": [
+   -0.18,
+   0.003,
+   0.09
+  ]
+ },
+ "772": {
+  "counties": 32,
+  "test_counties": 10,
+  "trials": 200,
+  "market_yoy": 0.114,
+  "naive_false_claims": 0.81,
+  "did_false_claims": 0.3,
+  "naive_caught": 0.99,
+  "did_caught": 0.7,
+  "naive_spread": [
+   0.003,
+   0.112,
+   0.213
+  ],
+  "did_spread": [
+   -0.145,
+   -0.003,
+   0.153
+  ]
+ },
+ "619": {
+  "counties": 24,
+  "test_counties": 8,
+  "trials": 200,
+  "market_yoy": 0.077,
+  "naive_false_claims": 0.71,
+  "did_false_claims": 0.4,
+  "naive_caught": 0.91,
+  "did_caught": 0.73,
+  "naive_spread": [
+   -0.08,
+   0.089,
+   0.205
+  ],
+  "did_spread": [
+   -0.202,
+   0.018,
+   0.172
+  ]
+ },
+ "125": {
+  "counties": 8,
+  "test_counties": 2,
+  "trials": 200,
+  "market_yoy": 0.114,
+  "naive_false_claims": 0.71,
+  "did_false_claims": 0.43,
+  "naive_caught": 0.805,
+  "did_caught": 0.66,
+  "naive_spread": [
+   -0.372,
+   0.11,
+   0.27
+  ],
+  "did_spread": [
+   -0.531,
+   -0.008,
+   0.246
+  ]
+ }
+}

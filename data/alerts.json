@@ -1,0 +1,662 @@
+[
+ {
+  "id": "A001",
+  "supplier": "125",
+  "supplier_name": "Cedar Ridge Vineyards LLC",
+  "rule": "lapsed_account",
+  "store": "2648",
+  "county": "Polk",
+  "store_name": "HY-VEE #4 / WDM",
+  "brief": "Alert: account went quiet. HY-VEE #4 / WDM, West Des Moines (Polk County) ordered Cedar Ridge Vineyards LLC in 6 of the 13 weeks before the last 4 weeks (23.0 cases), and has not ordered it since.\n\nWeekly cases, this account (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | Cedar Ridge Vineyards LLC | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 1.0 | 0.0 | 74.3 | 70.9 | Labor Day\n2026-09-14 | 0.0 | 1.0 | 130.8 | 83.8 | \n2026-09-21 | 0.0 | 0.0 | 85.2 | 64.3 | \n2026-09-28 | 0.5 | 5.0 | 270.0 | 285.5 | \n2026-10-05 | 0.5 | 0.5 | 196.6 | 359.8 | \n2026-10-12 | 0.0 | 0.0 | 266.8 | 103.7 | \n2026-10-19 | 0.0 | 0.5 | 102.3 | 143.1 | \n2026-10-26 | 5.0 | 0.0 | 289.9 | 151.6 | \n2026-11-02 | 0.0 | 0.4 | 134.2 | 253.7 | \n2026-11-09 | 0.0 | 0.0 | 194.3 | 98.8 | \n2026-11-16 | 0.0 | 0.0 | 150.1 | 310.1 | \n2026-11-23 | 0.0 | 0.0 | 120.7 | 191.9 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in Cedar Ridge Vineyards LLC's main categories here (STRAIGHT BOURBON WHISKIES, AMERICAN VODKAS), weekly cases:\nweek | E & J Gallo Winery | Blue Ox Spirits, Inc | McCormick Distilling Co\n2026-09-07 | 1.6 | 1.0 | 1.2\n2026-09-14 | 0.1 | 1.2 | 0.0\n2026-09-21 | 0.7 | 1.2 | 2.2\n2026-09-28 | 11.8 | 3.2 | 0.0\n2026-10-05 | 0.5 | 0.0 | 2.2\n2026-10-12 | 2.7 | 2.2 | 0.0\n2026-10-19 | 0.2 | 2.2 | 0.0\n2026-10-26 | 0.6 | 1.2 | 1.0\n2026-11-02 | 0.5 | 1.2 | 0.0\n2026-11-09 | 0.1 | 1.2 | 1.2\n2026-11-16 | 0.0 | 3.3 | 0.0\n2026-11-23 | 0.8 | 0.0 | 1.0"
+ },
+ {
+  "id": "A002",
+  "supplier": "125",
+  "supplier_name": "Cedar Ridge Vineyards LLC",
+  "rule": "lapsed_account",
+  "store": "2587",
+  "county": "Polk",
+  "store_name": "HY-VEE FOOD STORE / JOHNSTON",
+  "brief": "Alert: account went quiet. HY-VEE FOOD STORE / JOHNSTON, Johnston (Polk County) ordered Cedar Ridge Vineyards LLC in 8 of the 13 weeks before the last 4 weeks (17.5 cases), and has not ordered it since.\n\nWeekly cases, this account (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | Cedar Ridge Vineyards LLC | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 0.0 | 0.0 | 66.4 | 38.9 | Labor Day\n2026-09-14 | 5.0 | 0.0 | 84.2 | 31.7 | \n2026-09-21 | 0.5 | 0.0 | 71.0 | 188.1 | \n2026-09-28 | 0.0 | 0.0 | 161.3 | 164.9 | \n2026-10-05 | 0.5 | 5.0 | 55.3 | 242.0 | \n2026-10-12 | 0.5 | 0.0 | 81.7 | 22.7 | \n2026-10-19 | 0.0 | 0.0 | 115.4 | 35.0 | \n2026-10-26 | 5.0 | 0.5 | 85.0 | 162.0 | \n2026-11-02 | 0.0 | 0.0 | 93.9 | 58.0 | \n2026-11-09 | 0.0 | 5.4 | 56.1 | 72.8 | \n2026-11-16 | 0.0 | 0.0 | 202.4 | 153.1 | \n2026-11-23 | 0.0 | 0.4 | 0.2 | 87.3 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in Cedar Ridge Vineyards LLC's main categories here (STRAIGHT BOURBON WHISKIES, AMERICAN VODKAS), weekly cases:\nweek | Blue Ox Spirits, Inc | E & J Gallo Winery | McCormick Distilling Co\n2026-09-07 | 4.3 | 0.6 | 0.0\n2026-09-14 | 0.0 | 1.0 | 0.0\n2026-09-21 | 4.3 | 1.5 | 1.0\n2026-09-28 | 2.2 | 0.0 | 0.0\n2026-10-05 | 1.2 | 4.7 | 0.0\n2026-10-12 | 3.2 | 1.0 | 1.2\n2026-10-19 | 4.2 | 1.1 | 0.0\n2026-10-26 | 0.0 | 0.0 | 2.0\n2026-11-02 | 4.7 | 0.5 | 0.0\n2026-11-09 | 3.2 | 0.5 | 2.2\n2026-11-16 | 3.2 | 0.8 | 0.0\n2026-11-23 | 0.0 | 0.0 | 0.1"
+ },
+ {
+  "id": "A003",
+  "supplier": "125",
+  "supplier_name": "Cedar Ridge Vineyards LLC",
+  "rule": "lapsed_account",
+  "store": "2614",
+  "county": "Scott",
+  "store_name": "HY-VEE #3 FOOD & DRUGSTORE / DAVENPORT",
+  "brief": "Alert: account went quiet. HY-VEE #3 FOOD & DRUGSTORE / DAVENPORT, Davenport (Scott County) ordered Cedar Ridge Vineyards LLC in 8 of the 13 weeks before the last 4 weeks (10.5 cases), and has not ordered it since.\n\nWeekly cases, this account (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | Cedar Ridge Vineyards LLC | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 2.5 | 0.8 | 270.2 | 271.5 | Labor Day\n2026-09-14 | 0.7 | 0.5 | 276.6 | 258.0 | \n2026-09-21 | 0.0 | 0.0 | 320.8 | 410.7 | \n2026-09-28 | 0.0 | 5.0 | 1,004.8 | 773.4 | \n2026-10-05 | 0.2 | 0.0 | 865.8 | 602.4 | \n2026-10-12 | 0.5 | 0.0 | 382.0 | 473.1 | \n2026-10-19 | 0.0 | 0.0 | 182.9 | 670.8 | \n2026-10-26 | 0.5 | 0.5 | 387.1 | 199.6 | \n2026-11-02 | 0.0 | 0.4 | 324.6 | 365.3 | \n2026-11-09 | 0.0 | 0.9 | 300.5 | 366.8 | \n2026-11-16 | 0.0 | 1.8 | 302.1 | 394.9 | \n2026-11-23 | 0.0 | 0.0 | 469.8 | 409.4 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in Cedar Ridge Vineyards LLC's main categories here (STRAIGHT BOURBON WHISKIES, AMERICAN VODKAS), weekly cases:\nweek | USDP / United States Distilled Products Co | McCormick Distilling Co | E & J Gallo Winery\n2026-09-07 | 6.3 | 3.6 | 1.7\n2026-09-14 | 0.0 | 0.0 | 2.9\n2026-09-21 | 4.7 | 4.6 | 2.3\n2026-09-28 | 7.2 | 2.3 | 1.3\n2026-10-05 | 4.7 | 4.3 | 1.5\n2026-10-12 | 2.3 | 0.4 | 2.9\n2026-10-19 | 0.0 | 0.3 | 0.0\n2026-10-26 | 3.7 | 5.3 | 3.1\n2026-11-02 | 3.7 | 3.9 | 2.0\n2026-11-09 | 2.0 | 2.0 | 0.8\n2026-11-16 | 3.8 | 4.8 | 1.4\n2026-11-23 | 0.0 | 2.0 | 1.0"
+ },
+ {
+  "id": "A004",
+  "supplier": "192",
+  "supplier_name": "Mast-Jagermeister US, Inc",
+  "rule": "lapsed_account",
+  "store": "010573",
+  "county": "Scott",
+  "store_name": "WILLYS WINE & SPIRITS / BETTENDORF",
+  "brief": "Alert: account went quiet. WILLYS WINE & SPIRITS / BETTENDORF, Bettendorf (Scott County) ordered Mast-Jagermeister US, Inc in 13 of the 13 weeks before the last 4 weeks (46.7 cases), and has not ordered it since.\n\nWeekly cases, this account (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | Mast-Jagermeister US, Inc | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 1.7 | 0.5 | 231.3 | 65.7 | Labor Day\n2026-09-14 | 3.6 | 0.0 | 223.7 | 53.7 | \n2026-09-21 | 3.0 | 3.5 | 226.1 | 96.4 | \n2026-09-28 | 6.7 | 0.1 | 187.8 | 64.6 | \n2026-10-05 | 2.1 | 1.3 | 262.5 | 55.6 | \n2026-10-12 | 5.6 | 0.0 | 209.5 | 101.0 | \n2026-10-19 | 3.9 | 0.0 | 219.7 | 58.2 | \n2026-10-26 | 2.7 | 7.2 | 279.2 | 88.3 | \n2026-11-02 | 0.0 | 0.4 | 0.0 | 48.7 | \n2026-11-09 | 0.0 | 0.0 | 0.0 | 35.6 | \n2026-11-16 | 0.0 | 0.4 | 0.0 | 79.9 | \n2026-11-23 | 0.0 | 1.3 | 0.0 | 77.6 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in Mast-Jagermeister US, Inc's main categories here (IMPORTED CORDIALS & LIQUEUR, 100% AGAVE TEQUILA), weekly cases:\nweek | E & J Gallo Winery | Campari America | Remy Cointreau USA Inc\n2026-09-07 | 2.6 | 1.2 | 1.0\n2026-09-14 | 0.4 | 2.4 | 1.0\n2026-09-21 | 1.4 | 0.8 | 0.3\n2026-09-28 | 1.3 | 0.1 | 1.0\n2026-10-05 | 1.6 | 0.9 | 0.2\n2026-10-12 | 1.2 | 1.0 | 1.0\n2026-10-19 | 1.8 | 0.5 | 0.3\n2026-10-26 | 2.0 | 0.7 | 0.0\n2026-11-02 | 0.0 | 0.0 | 0.0\n2026-11-09 | 0.0 | 0.0 | 0.0\n2026-11-16 | 0.0 | 0.0 | 0.0\n2026-11-23 | 0.0 | 0.0 | 0.0"
+ },
+ {
+  "id": "A005",
+  "supplier": "192",
+  "supplier_name": "Mast-Jagermeister US, Inc",
+  "rule": "lapsed_account",
+  "store": "5678",
+  "county": "Scott",
+  "store_name": "SAVE MORE / DAVENPORT",
+  "brief": "Alert: account went quiet. SAVE MORE / DAVENPORT, Davenport (Scott County) ordered Mast-Jagermeister US, Inc in 11 of the 13 weeks before the last 4 weeks (11.9 cases), and has not ordered it since.\n\nWeekly cases, this account (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | Mast-Jagermeister US, Inc | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 0.5 | 0.5 | 34.3 | 54.9 | Labor Day\n2026-09-14 | 2.1 | 1.0 | 45.3 | 26.9 | \n2026-09-21 | 0.5 | 1.7 | 45.4 | 59.4 | \n2026-09-28 | 0.5 | 1.2 | 22.0 | 51.5 | \n2026-10-05 | 0.0 | 0.0 | 49.6 | 47.1 | \n2026-10-12 | 0.5 | 0.5 | 44.9 | 49.2 | \n2026-10-19 | 1.5 | 0.0 | 52.2 | 0.0 | \n2026-10-26 | 3.0 | 0.0 | 58.4 | 89.7 | \n2026-11-02 | 0.0 | 0.0 | 66.5 | 22.1 | \n2026-11-09 | 0.0 | 0.0 | 0.0 | 59.4 | \n2026-11-16 | 0.0 | 0.4 | 79.4 | 60.9 | \n2026-11-23 | 0.0 | 2.4 | 46.1 | 72.7 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in Mast-Jagermeister US, Inc's main categories here (100% AGAVE TEQUILA, IMPORTED CORDIALS & LIQUEUR), weekly cases:\nweek | William Grant & Sons Inc | Campari America | Remy Cointreau USA Inc\n2026-09-07 | 0.0 | 0.0 | 0.5\n2026-09-14 | 0.0 | 0.5 | 0.0\n2026-09-21 | 2.1 | 0.5 | 0.0\n2026-09-28 | 1.5 | 0.0 | 0.0\n2026-10-05 | 2.0 | 0.5 | 0.2\n2026-10-12 | 0.0 | 0.0 | 0.0\n2026-10-19 | 1.5 | 0.0 | 0.0\n2026-10-26 | 2.0 | 0.0 | 0.0\n2026-11-02 | 1.0 | 0.5 | 0.0\n2026-11-09 | 0.0 | 0.0 | 0.0\n2026-11-16 | 0.5 | 0.0 | 0.0\n2026-11-23 | 0.0 | 1.5 | 0.0"
+ },
+ {
+  "id": "A006",
+  "supplier": "192",
+  "supplier_name": "Mast-Jagermeister US, Inc",
+  "rule": "lapsed_account",
+  "store": "010523",
+  "county": "Linn",
+  "store_name": "UPTOWN LIQUOR & TOBACCO / CEDAR RAPIDS",
+  "brief": "Alert: account went quiet. UPTOWN LIQUOR & TOBACCO / CEDAR RAPIDS, Cedar Rapids (Linn County) ordered Mast-Jagermeister US, Inc in 8 of the 13 weeks before the last 4 weeks (11.2 cases), and has not ordered it since.\n\nWeekly cases, this account (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | Mast-Jagermeister US, Inc | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 0.5 | 1.5 | 41.8 | 30.1 | Labor Day\n2026-09-14 | 1.5 | 1.0 | 39.4 | 41.2 | \n2026-09-21 | 0.0 | 1.5 | 48.0 | 36.3 | \n2026-09-28 | 0.0 | 1.0 | 36.5 | 36.5 | \n2026-10-05 | 1.0 | 1.6 | 43.1 | 39.5 | \n2026-10-12 | 2.5 | 1.0 | 42.6 | 41.6 | \n2026-10-19 | 0.0 | 1.0 | 46.2 | 35.7 | \n2026-10-26 | 0.0 | 1.5 | 36.0 | 53.5 | \n2026-11-02 | 0.0 | 0.0 | 46.5 | 33.4 | \n2026-11-09 | 0.0 | 0.4 | 28.5 | 39.3 | \n2026-11-16 | 0.0 | 0.4 | 55.8 | 32.3 | \n2026-11-23 | 0.0 | 1.0 | 40.4 | 61.4 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in Mast-Jagermeister US, Inc's main categories here (100% AGAVE TEQUILA, IMPORTED CORDIALS & LIQUEUR), weekly cases:\nweek | Campari America | William Grant & Sons Inc | Infinium Spirits\n2026-09-07 | 0.0 | 0.5 | 0.0\n2026-09-14 | 0.0 | 0.0 | 0.0\n2026-09-21 | 0.0 | 0.0 | 0.0\n2026-09-28 | 0.5 | 0.0 | 0.0\n2026-10-05 | 1.2 | 0.5 | 0.0\n2026-10-12 | 1.0 | 0.0 | 0.0\n2026-10-19 | 0.0 | 1.7 | 0.4\n2026-10-26 | 0.2 | 0.0 | 0.0\n2026-11-02 | 1.0 | 0.0 | 0.0\n2026-11-09 | 0.2 | 1.0 | 0.0\n2026-11-16 | 0.5 | 0.0 | 0.0\n2026-11-23 | 2.1 | 0.0 | 0.0"
+ },
+ {
+  "id": "A007",
+  "supplier": "192",
+  "supplier_name": "Mast-Jagermeister US, Inc",
+  "rule": "lapsed_account",
+  "store": "2518",
+  "county": "Montgomery",
+  "store_name": "HY-VEE WINE AND SPIRITS (1544) / RED OAK",
+  "brief": "Alert: account went quiet. HY-VEE WINE AND SPIRITS (1544) / RED OAK, Red Oak (Montgomery County) ordered Mast-Jagermeister US, Inc in 8 of the 13 weeks before the last 4 weeks (10.2 cases), and has not ordered it since.\n\nWeekly cases, this account (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | Mast-Jagermeister US, Inc | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 0.0 | 0.0 | 0.0 | 130.0 | Labor Day\n2026-09-14 | 1.2 | 0.0 | 98.6 | 57.1 | \n2026-09-21 | 0.0 | 0.0 | 114.7 | 49.0 | \n2026-09-28 | 0.0 | 0.5 | 55.4 | 52.6 | \n2026-10-05 | 0.0 | 0.0 | 58.5 | 53.7 | \n2026-10-12 | 2.2 | 1.5 | 49.1 | 52.2 | \n2026-10-19 | 0.0 | 0.0 | 98.3 | 114.7 | \n2026-10-26 | 1.2 | 0.0 | 104.0 | 58.7 | \n2026-11-02 | 0.0 | 0.0 | 51.1 | 72.4 | \n2026-11-09 | 0.0 | 0.4 | 50.1 | 55.8 | \n2026-11-16 | 0.0 | 2.6 | 80.6 | 103.0 | \n2026-11-23 | 0.0 | 1.0 | 107.0 | 118.4 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in Mast-Jagermeister US, Inc's main categories here (IMPORTED CORDIALS & LIQUEUR, TEMPORARY & SPECIALTY PACKAGES), weekly cases:\nweek | Ole Smoky Distillery LLC | E & J Gallo Winery | Campari America\n2026-09-07 | 0.0 | 0.0 | 0.0\n2026-09-14 | 0.5 | 0.0 | 0.0\n2026-09-21 | 0.5 | 0.0 | 0.0\n2026-09-28 | 0.0 | 0.0 | 0.0\n2026-10-05 | 0.5 | 0.0 | 0.5\n2026-10-12 | 0.0 | 1.0 | 0.0\n2026-10-19 | 0.0 | 0.0 | 0.0\n2026-10-26 | 0.0 | 0.0 | 0.0\n2026-11-02 | 0.0 | 0.0 | 0.1\n2026-11-09 | 0.0 | 0.0 | 0.0\n2026-11-16 | 0.0 | 0.0 | 0.2\n2026-11-23 | 0.0 | 0.0 | 0.2"
+ },
+ {
+  "id": "A008",
+  "supplier": "192",
+  "supplier_name": "Mast-Jagermeister US, Inc",
+  "rule": "lapsed_account",
+  "store": "5417",
+  "county": "Linn",
+  "store_name": "CASEY'S GENERAL STORE # 2792/CEDAR RAPIDS",
+  "brief": "Alert: account went quiet. CASEY'S GENERAL STORE # 2792/CEDAR RAPIDS, Cedar Rapids (Linn County) ordered Mast-Jagermeister US, Inc in 9 of the 13 weeks before the last 4 weeks (7.8 cases), and has not ordered it since.\n\nWeekly cases, this account (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | Mast-Jagermeister US, Inc | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 0.5 | 0.5 | 15.4 | 8.9 | Labor Day\n2026-09-14 | 1.0 | 0.0 | 12.8 | 10.6 | \n2026-09-21 | 0.5 | 0.0 | 9.8 | 11.3 | \n2026-09-28 | 1.3 | 0.0 | 13.8 | 0.0 | \n2026-10-05 | 0.5 | 1.0 | 12.9 | 18.2 | \n2026-10-12 | 0.7 | 0.0 | 16.5 | 4.6 | \n2026-10-19 | 0.0 | 0.5 | 12.9 | 10.8 | \n2026-10-26 | 1.3 | 0.0 | 17.1 | 10.9 | \n2026-11-02 | 0.0 | 0.2 | 11.8 | 15.9 | \n2026-11-09 | 0.0 | 0.0 | 7.6 | 12.2 | \n2026-11-16 | 0.0 | 1.1 | 24.2 | 14.8 | \n2026-11-23 | 0.0 | 0.9 | 18.7 | 22.6 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in Mast-Jagermeister US, Inc's main categories here (100% AGAVE TEQUILA, IMPORTED CORDIALS & LIQUEUR), weekly cases:\nweek | Park Street Imports\n2026-09-07 | 0.0\n2026-09-14 | 0.0\n2026-09-21 | 0.0\n2026-09-28 | 0.0\n2026-10-05 | 0.0\n2026-10-12 | 0.0\n2026-10-19 | 0.0\n2026-10-26 | 0.0\n2026-11-02 | 0.0\n2026-11-09 | 0.4\n2026-11-16 | 0.4\n2026-11-23 | 1.7"
+ },
+ {
+  "id": "A009",
+  "supplier": "192",
+  "supplier_name": "Mast-Jagermeister US, Inc",
+  "rule": "lapsed_account",
+  "store": "5496",
+  "county": "Scott",
+  "store_name": "DHAKALS LLC",
+  "brief": "Alert: account went quiet. DHAKALS LLC, Davenport (Scott County) ordered Mast-Jagermeister US, Inc in 9 of the 13 weeks before the last 4 weeks (5.0 cases), and has not ordered it since.\n\nWeekly cases, this account (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | Mast-Jagermeister US, Inc | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 0.5 | 0.0 | 15.9 | 12.6 | Labor Day\n2026-09-14 | 0.5 | 0.0 | 18.8 | 17.7 | \n2026-09-21 | 0.0 | 0.0 | 23.5 | 16.2 | \n2026-09-28 | 0.5 | 0.5 | 14.2 | 23.0 | \n2026-10-05 | 0.0 | 0.0 | 25.2 | 22.1 | \n2026-10-12 | 0.5 | 0.5 | 19.4 | 14.7 | \n2026-10-19 | 0.5 | 0.5 | 13.0 | 16.6 | \n2026-10-26 | 0.5 | 0.0 | 19.3 | 19.8 | \n2026-11-02 | 0.0 | 0.4 | 0.0 | 14.9 | \n2026-11-09 | 0.0 | 0.0 | 0.0 | 19.9 | \n2026-11-16 | 0.0 | 0.9 | 0.0 | 15.3 | \n2026-11-23 | 0.0 | 0.0 | 0.0 | 14.6 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in Mast-Jagermeister US, Inc's main categories here (100% AGAVE TEQUILA, IMPORTED CORDIALS & LIQUEUR), weekly cases:\nweek | William Grant & Sons Inc\n2026-09-07 | 0.5\n2026-09-14 | 0.0\n2026-09-21 | 0.5\n2026-09-28 | 1.0\n2026-10-05 | 0.5\n2026-10-12 | 0.0\n2026-10-19 | 0.0\n2026-10-26 | 1.0\n2026-11-02 | 0.0\n2026-11-09 | 0.0\n2026-11-16 | 0.0\n2026-11-23 | 0.0"
+ },
+ {
+  "id": "A010",
+  "supplier": "192",
+  "supplier_name": "Mast-Jagermeister US, Inc",
+  "rule": "territory_drop",
+  "store": null,
+  "county": "Pottawattamie",
+  "store_name": null,
+  "brief": "Alert: territory drop. Mast-Jagermeister US, Inc cases in Pottawattamie County averaged 10.9 a week over the last 4 weeks, 43% under the 19.2 a week of the 8 weeks before.\n\nWeekly cases, Pottawattamie County (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | Mast-Jagermeister US, Inc | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 7.9 | 10.8 | 1,087.7 | 1,203.3 | Labor Day\n2026-09-14 | 14.0 | 25.1 | 1,848.8 | 1,568.5 | \n2026-09-21 | 22.8 | 5.5 | 1,342.0 | 1,582.4 | \n2026-09-28 | 23.6 | 7.8 | 1,273.5 | 1,695.0 | \n2026-10-05 | 13.8 | 10.0 | 1,686.5 | 1,694.2 | \n2026-10-12 | 11.6 | 7.7 | 1,930.9 | 1,321.5 | \n2026-10-19 | 32.3 | 24.5 | 1,996.8 | 1,320.7 | \n2026-10-26 | 27.5 | 15.0 | 1,450.7 | 1,956.2 | \n2026-11-02 | 6.6 | 5.3 | 2,182.1 | 2,088.1 | \n2026-11-09 | 11.1 | 7.8 | 1,352.2 | 1,840.4 | \n2026-11-16 | 6.5 | 41.7 | 1,607.1 | 1,585.4 | \n2026-11-23 | 19.5 | 3.9 | 1,101.2 | 1,163.1 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in Mast-Jagermeister US, Inc's main categories here (IMPORTED CORDIALS & LIQUEUR, 100% AGAVE TEQUILA), weekly cases:\nweek | Campari America | Infinium Spirits | William Grant & Sons Inc\n2026-09-07 | 0.8 | 3.0 | 0.0\n2026-09-14 | 9.7 | 4.0 | 2.0\n2026-09-21 | 9.0 | 1.0 | 0.8\n2026-09-28 | 9.7 | 0.0 | 0.0\n2026-10-05 | 4.6 | 1.2 | 0.5\n2026-10-12 | 2.3 | 0.5 | 1.0\n2026-10-19 | 22.8 | 3.5 | 0.0\n2026-10-26 | 13.8 | 1.0 | 3.2\n2026-11-02 | 8.7 | 3.0 | 1.5\n2026-11-09 | 0.8 | 0.5 | 1.5\n2026-11-16 | 1.2 | 0.0 | 0.0\n2026-11-23 | 0.1 | 0.5 | 2.5"
+ },
+ {
+  "id": "A011",
+  "supplier": "192",
+  "supplier_name": "Mast-Jagermeister US, Inc",
+  "rule": "territory_drop",
+  "store": null,
+  "county": "Clinton",
+  "store_name": null,
+  "brief": "Alert: territory drop. Mast-Jagermeister US, Inc cases in Clinton County averaged 7.1 a week over the last 4 weeks, 46% under the 13.0 a week of the 8 weeks before.\n\nWeekly cases, Clinton County (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | Mast-Jagermeister US, Inc | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 11.0 | 7.3 | 1,169.0 | 1,227.2 | Labor Day\n2026-09-14 | 11.3 | 11.8 | 937.5 | 1,267.1 | \n2026-09-21 | 11.7 | 10.8 | 1,161.3 | 1,177.1 | \n2026-09-28 | 14.5 | 10.8 | 1,228.2 | 1,146.4 | \n2026-10-05 | 18.2 | 20.0 | 1,263.4 | 971.3 | \n2026-10-12 | 10.6 | 7.4 | 1,004.6 | 1,327.7 | \n2026-10-19 | 13.0 | 8.1 | 1,086.9 | 1,288.1 | \n2026-10-26 | 13.7 | 11.4 | 1,219.2 | 1,010.5 | \n2026-11-02 | 4.7 | 4.0 | 1,326.0 | 1,228.9 | \n2026-11-09 | 4.3 | 7.9 | 1,433.3 | 1,081.7 | \n2026-11-16 | 11.1 | 7.9 | 1,243.1 | 1,296.1 | \n2026-11-23 | 8.1 | 5.6 | 1,434.4 | 1,248.1 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in Mast-Jagermeister US, Inc's main categories here (IMPORTED CORDIALS & LIQUEUR, 100% AGAVE TEQUILA), weekly cases:\nweek | Campari America | William Grant & Sons Inc | E & J Gallo Winery\n2026-09-07 | 0.5 | 2.0 | 1.0\n2026-09-14 | 16.1 | 0.4 | 0.0\n2026-09-21 | 7.2 | 1.0 | 2.5\n2026-09-28 | 1.7 | 2.9 | 1.0\n2026-10-05 | 4.7 | 0.2 | 2.0\n2026-10-12 | 0.9 | 2.5 | 1.0\n2026-10-19 | 3.1 | 0.0 | 2.0\n2026-10-26 | 2.7 | 2.5 | 1.0\n2026-11-02 | 3.3 | 5.2 | 1.0\n2026-11-09 | 17.9 | 0.0 | 2.0\n2026-11-16 | 0.2 | 2.0 | 3.0\n2026-11-23 | 4.8 | 1.0 | 2.0"
+ },
+ {
+  "id": "A012",
+  "supplier": "192",
+  "supplier_name": "Mast-Jagermeister US, Inc",
+  "rule": "territory_drop",
+  "store": null,
+  "county": "Story",
+  "store_name": null,
+  "brief": "Alert: territory drop. Mast-Jagermeister US, Inc cases in Story County averaged 6.0 a week over the last 4 weeks, 52% under the 12.4 a week of the 8 weeks before.\n\nWeekly cases, Story County (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | Mast-Jagermeister US, Inc | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 12.6 | 7.7 | 1,296.3 | 1,588.2 | Labor Day\n2026-09-14 | 4.9 | 7.7 | 1,255.5 | 1,319.4 | \n2026-09-21 | 10.7 | 4.1 | 1,651.3 | 1,559.5 | \n2026-09-28 | 11.4 | 9.0 | 1,332.4 | 1,773.3 | \n2026-10-05 | 34.3 | 7.4 | 1,724.7 | 1,551.9 | \n2026-10-12 | 5.1 | 8.4 | 1,481.6 | 1,214.9 | \n2026-10-19 | 9.9 | 6.0 | 1,951.0 | 1,384.1 | \n2026-10-26 | 10.3 | 21.3 | 1,277.1 | 1,389.1 | \n2026-11-02 | 11.5 | 7.0 | 1,793.8 | 1,470.6 | \n2026-11-09 | 7.9 | 4.9 | 1,398.5 | 1,491.7 | \n2026-11-16 | 4.2 | 11.9 | 380.7 | 1,409.7 | \n2026-11-23 | 0.2 | 8.7 | 241.7 | 1,008.2 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in Mast-Jagermeister US, Inc's main categories here (IMPORTED CORDIALS & LIQUEUR, 100% AGAVE TEQUILA), weekly cases:\nweek | Campari America | Remy Cointreau USA Inc | Infinium Spirits\n2026-09-07 | 7.7 | 0.1 | 3.0\n2026-09-14 | 5.4 | 1.2 | 0.0\n2026-09-21 | 3.1 | 0.0 | 0.2\n2026-09-28 | 3.8 | 0.6 | 0.0\n2026-10-05 | 3.1 | 1.0 | 0.3\n2026-10-12 | 9.9 | 1.0 | 3.0\n2026-10-19 | 1.9 | 0.2 | 0.5\n2026-10-26 | 6.0 | 2.4 | 3.0\n2026-11-02 | 14.3 | 6.0 | 0.0\n2026-11-09 | 1.8 | 0.6 | 0.0\n2026-11-16 | 1.1 | 1.0 | 0.0\n2026-11-23 | 0.7 | 0.0 | 0.0"
+ },
+ {
+  "id": "A013",
+  "supplier": "192",
+  "supplier_name": "Mast-Jagermeister US, Inc",
+  "rule": "territory_drop",
+  "store": null,
+  "county": "Woodbury",
+  "store_name": null,
+  "brief": "Alert: territory drop. Mast-Jagermeister US, Inc cases in Woodbury County averaged 5.9 a week over the last 4 weeks, 41% under the 9.9 a week of the 8 weeks before.\n\nWeekly cases, Woodbury County (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | Mast-Jagermeister US, Inc | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 6.6 | 8.2 | 1,452.0 | 1,237.5 | Labor Day\n2026-09-14 | 9.7 | 12.0 | 1,390.5 | 1,602.6 | \n2026-09-21 | 7.9 | 3.8 | 1,238.9 | 1,342.3 | \n2026-09-28 | 14.8 | 13.4 | 1,383.3 | 2,101.7 | \n2026-10-05 | 9.4 | 13.2 | 1,528.9 | 1,849.9 | \n2026-10-12 | 9.9 | 12.5 | 1,758.0 | 1,294.9 | \n2026-10-19 | 11.5 | 7.7 | 2,136.5 | 1,421.1 | \n2026-10-26 | 9.6 | 7.8 | 1,316.8 | 1,907.8 | \n2026-11-02 | 6.8 | 7.8 | 2,021.0 | 2,190.0 | \n2026-11-09 | 5.5 | 11.3 | 1,755.4 | 1,537.1 | \n2026-11-16 | 7.2 | 14.0 | 2,080.1 | 1,587.0 | \n2026-11-23 | 4.0 | 15.4 | 1,374.1 | 1,695.0 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in Mast-Jagermeister US, Inc's main categories here (IMPORTED CORDIALS & LIQUEUR, 100% AGAVE TEQUILA), weekly cases:\nweek | Campari America | Remy Cointreau USA Inc | Infinium Spirits\n2026-09-07 | 36.7 | 2.2 | 5.0\n2026-09-14 | 12.7 | 0.2 | 0.5\n2026-09-21 | 8.2 | 3.2 | 0.0\n2026-09-28 | 15.6 | 3.2 | 0.0\n2026-10-05 | 11.6 | 1.0 | 0.0\n2026-10-12 | 9.2 | 1.0 | 0.0\n2026-10-19 | 21.6 | 1.0 | 0.5\n2026-10-26 | 9.9 | 3.1 | 0.5\n2026-11-02 | 11.7 | 8.5 | 4.0\n2026-11-09 | 13.3 | 2.0 | 0.0\n2026-11-16 | 16.0 | 2.5 | 0.0\n2026-11-23 | 5.6 | 1.0 | 0.0"
+ },
+ {
+  "id": "A014",
+  "supplier": "192",
+  "supplier_name": "Mast-Jagermeister US, Inc",
+  "rule": "territory_drop",
+  "store": null,
+  "county": "Dubuque",
+  "store_name": null,
+  "brief": "Alert: territory drop. Mast-Jagermeister US, Inc cases in Dubuque County averaged 5.8 a week over the last 4 weeks, 34% under the 8.8 a week of the 8 weeks before.\n\nWeekly cases, Dubuque County (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | Mast-Jagermeister US, Inc | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 4.7 | 14.8 | 2,172.1 | 2,366.2 | Labor Day\n2026-09-14 | 8.1 | 5.9 | 1,222.5 | 1,511.6 | \n2026-09-21 | 4.1 | 4.2 | 1,379.8 | 1,274.3 | \n2026-09-28 | 6.9 | 21.5 | 1,354.2 | 1,788.5 | \n2026-10-05 | 9.6 | 4.3 | 1,703.3 | 1,704.2 | \n2026-10-12 | 4.1 | 3.1 | 1,784.8 | 1,207.8 | \n2026-10-19 | 23.1 | 8.1 | 1,959.9 | 1,246.0 | \n2026-10-26 | 9.5 | 3.6 | 1,328.3 | 1,459.0 | \n2026-11-02 | 6.5 | 4.8 | 2,123.7 | 2,516.3 | \n2026-11-09 | 5.8 | 6.4 | 1,849.1 | 1,416.2 | \n2026-11-16 | 8.3 | 4.3 | 1,505.5 | 1,213.1 | \n2026-11-23 | 2.7 | 6.3 | 1,706.8 | 1,554.0 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in Mast-Jagermeister US, Inc's main categories here (IMPORTED CORDIALS & LIQUEUR, 100% AGAVE TEQUILA), weekly cases:\nweek | Campari America | William Grant & Sons Inc | Remy Cointreau USA Inc\n2026-09-07 | 6.0 | 3.2 | 0.3\n2026-09-14 | 5.4 | 3.1 | 0.2\n2026-09-21 | 9.9 | 3.9 | 0.3\n2026-09-28 | 3.3 | 2.3 | 1.6\n2026-10-05 | 6.6 | 1.8 | 2.7\n2026-10-12 | 5.2 | 2.2 | 2.2\n2026-10-19 | 6.0 | 0.8 | 1.0\n2026-10-26 | 6.9 | 1.7 | 0.0\n2026-11-02 | 19.5 | 1.9 | 7.0\n2026-11-09 | 8.4 | 3.2 | 0.0\n2026-11-16 | 4.0 | 4.8 | 1.4\n2026-11-23 | 6.9 | 1.8 | 0.8"
+ },
+ {
+  "id": "A015",
+  "supplier": "192",
+  "supplier_name": "Mast-Jagermeister US, Inc",
+  "rule": "territory_drop",
+  "store": null,
+  "county": "Cerro Gordo",
+  "store_name": null,
+  "brief": "Alert: territory drop. Mast-Jagermeister US, Inc cases in Cerro Gordo County averaged 4.1 a week over the last 4 weeks, 52% under the 8.5 a week of the 8 weeks before.\n\nWeekly cases, Cerro Gordo County (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | Mast-Jagermeister US, Inc | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 5.1 | 20.5 | 693.6 | 879.7 | Labor Day\n2026-09-14 | 3.4 | 2.7 | 642.0 | 1,112.7 | \n2026-09-21 | 5.1 | 3.6 | 776.3 | 1,035.5 | \n2026-09-28 | 6.1 | 3.8 | 1,355.3 | 1,358.6 | \n2026-10-05 | 20.4 | 2.6 | 1,072.7 | 983.7 | \n2026-10-12 | 5.7 | 3.4 | 1,428.0 | 1,116.8 | \n2026-10-19 | 1.3 | 3.5 | 830.5 | 768.0 | \n2026-10-26 | 21.1 | 4.5 | 1,166.2 | 847.1 | \n2026-11-02 | 6.8 | 4.8 | 1,013.3 | 1,251.6 | \n2026-11-09 | 2.2 | 3.8 | 1,105.9 | 1,008.9 | \n2026-11-16 | 2.8 | 1.8 | 1,129.3 | 1,572.4 | \n2026-11-23 | 4.5 | 2.0 | 1,032.9 | 1,126.8 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in Mast-Jagermeister US, Inc's main categories here (IMPORTED CORDIALS & LIQUEUR, 100% AGAVE TEQUILA), weekly cases:\nweek | Campari America | Remy Cointreau USA Inc | MHW Ltd\n2026-09-07 | 3.4 | 2.5 | 0.0\n2026-09-14 | 1.6 | 0.2 | 0.2\n2026-09-21 | 0.9 | 0.0 | 0.0\n2026-09-28 | 2.0 | 0.2 | 0.0\n2026-10-05 | 0.8 | 1.5 | 0.1\n2026-10-12 | 7.8 | 3.9 | 0.2\n2026-10-19 | 1.4 | 0.9 | 0.1\n2026-10-26 | 1.5 | 0.0 | 1.0\n2026-11-02 | 0.6 | 0.0 | 0.0\n2026-11-09 | 1.8 | 0.9 | 1.1\n2026-11-16 | 1.8 | 2.0 | 0.1\n2026-11-23 | 2.0 | 1.3 | 0.6"
+ },
+ {
+  "id": "A016",
+  "supplier": "205",
+  "supplier_name": "E & J Gallo Winery",
+  "rule": "lapsed_account",
+  "store": "010573",
+  "county": "Scott",
+  "store_name": "WILLYS WINE & SPIRITS / BETTENDORF",
+  "brief": "Alert: account went quiet. WILLYS WINE & SPIRITS / BETTENDORF, Bettendorf (Scott County) ordered E & J Gallo Winery in 13 of the 13 weeks before the last 4 weeks (58.1 cases), and has not ordered it since.\n\nWeekly cases, this account (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | E & J Gallo Winery | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 4.6 | 1.0 | 231.3 | 65.7 | Labor Day\n2026-09-14 | 3.2 | 1.3 | 223.7 | 53.7 | \n2026-09-21 | 3.3 | 3.7 | 226.1 | 96.4 | \n2026-09-28 | 5.1 | 1.2 | 187.8 | 64.6 | \n2026-10-05 | 5.2 | 1.1 | 262.5 | 55.6 | \n2026-10-12 | 4.6 | 2.3 | 209.5 | 101.0 | \n2026-10-19 | 6.1 | 1.3 | 219.7 | 58.2 | \n2026-10-26 | 7.1 | 1.1 | 279.2 | 88.3 | \n2026-11-02 | 0.0 | 1.8 | 0.0 | 48.7 | \n2026-11-09 | 0.0 | 2.2 | 0.0 | 35.6 | \n2026-11-16 | 0.0 | 2.4 | 0.0 | 79.9 | \n2026-11-23 | 0.0 | 4.3 | 0.0 | 77.6 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in E & J Gallo Winery's main categories here (100% AGAVE TEQUILA, AMERICAN FLAVORED VODKA), weekly cases:\nweek | Park Street Imports | USDP / United States Distilled Products Co | Mast-Jagermeister US, Inc\n2026-09-07 | 2.0 | 2.6 | 0.3\n2026-09-14 | 2.2 | 0.2 | 1.0\n2026-09-21 | 3.0 | 1.6 | 0.2\n2026-09-28 | 4.0 | 0.7 | 0.0\n2026-10-05 | 3.0 | 0.6 | 0.3\n2026-10-12 | 3.1 | 2.0 | 4.2\n2026-10-19 | 1.0 | 0.0 | 0.2\n2026-10-26 | 4.0 | 1.6 | 0.0\n2026-11-02 | 0.0 | 0.0 | 0.0\n2026-11-09 | 0.0 | 0.0 | 0.0\n2026-11-16 | 0.0 | 0.0 | 0.0\n2026-11-23 | 0.0 | 0.0 | 0.0"
+ },
+ {
+  "id": "A017",
+  "supplier": "205",
+  "supplier_name": "E & J Gallo Winery",
+  "rule": "lapsed_account",
+  "store": "5555",
+  "county": "Scott",
+  "store_name": "SUB EXPRESS & GAS",
+  "brief": "Alert: account went quiet. SUB EXPRESS & GAS, Davenport (Scott County) ordered E & J Gallo Winery in 7 of the 13 weeks before the last 4 weeks (13.0 cases), and has not ordered it since.\n\nWeekly cases, this account (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | E & J Gallo Winery | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 3.0 | 0.0 | 10.7 | 11.4 | Labor Day\n2026-09-14 | 0.1 | 1.7 | 18.5 | 13.1 | \n2026-09-21 | 2.1 | 3.0 | 13.9 | 10.5 | \n2026-09-28 | 0.0 | 4.5 | 7.6 | 13.9 | \n2026-10-05 | 0.0 | 0.0 | 16.9 | 10.2 | \n2026-10-12 | 0.0 | 1.5 | 20.4 | 11.8 | \n2026-10-19 | 0.0 | 1.1 | 13.3 | 11.6 | \n2026-10-26 | 1.0 | 1.1 | 17.3 | 16.6 | \n2026-11-02 | 0.0 | 0.4 | 18.1 | 17.6 | \n2026-11-09 | 0.0 | 1.3 | 23.3 | 12.8 | \n2026-11-16 | 0.0 | 0.4 | 12.2 | 21.4 | \n2026-11-23 | 0.0 | 1.0 | 12.7 | 10.9 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in E & J Gallo Winery's main categories here (AMERICAN FLAVORED VODKA, AMERICAN VODKAS), weekly cases:\nweek | McCormick Distilling Co | Laird & Company | Park Street Imports\n2026-09-07 | 3.1 | 0.0 | 1.0\n2026-09-14 | 3.2 | 0.0 | 0.0\n2026-09-21 | 5.1 | 0.0 | 0.0\n2026-09-28 | 1.0 | 1.2 | 0.0\n2026-10-05 | 4.1 | 0.0 | 0.0\n2026-10-12 | 3.1 | 0.0 | 0.0\n2026-10-19 | 1.1 | 1.0 | 0.0\n2026-10-26 | 2.0 | 0.0 | 0.0\n2026-11-02 | 1.0 | 1.2 | 0.0\n2026-11-09 | 5.4 | 0.0 | 0.0\n2026-11-16 | 2.0 | 0.0 | 0.0\n2026-11-23 | 3.2 | 1.2 | 0.0"
+ },
+ {
+  "id": "A018",
+  "supplier": "205",
+  "supplier_name": "E & J Gallo Winery",
+  "rule": "lapsed_account",
+  "store": "5293",
+  "county": "Dickinson",
+  "store_name": "THE BOONEDOCKS",
+  "brief": "Alert: account went quiet. THE BOONEDOCKS, Arnolds Park (Dickinson County) ordered E & J Gallo Winery in 11 of the 13 weeks before the last 4 weeks (11.6 cases), and has not ordered it since.\n\nWeekly cases, this account (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | E & J Gallo Winery | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 0.5 | 0.2 | 32.7 | 20.6 | Labor Day\n2026-09-14 | 0.8 | 0.1 | 37.4 | 39.8 | \n2026-09-21 | 0.1 | 0.0 | 30.2 | 46.7 | \n2026-09-28 | 0.2 | 0.1 | 49.0 | 43.3 | \n2026-10-05 | 0.0 | 0.7 | 34.8 | 41.9 | \n2026-10-12 | 0.7 | 0.0 | 21.3 | 21.6 | \n2026-10-19 | 0.0 | 0.3 | 29.6 | 39.2 | \n2026-10-26 | 2.0 | 0.0 | 51.9 | 44.3 | \n2026-11-02 | 0.0 | 0.0 | 26.6 | 23.3 | \n2026-11-09 | 0.0 | 0.0 | 17.0 | 29.8 | \n2026-11-16 | 0.0 | 0.0 | 38.1 | 39.6 | \n2026-11-23 | 0.0 | 0.0 | 45.5 | 35.7 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in E & J Gallo Winery's main categories here (CREAM LIQUEURS, AMERICAN DRY GINS), weekly cases:\nweek | Laird & Company | Revelton Distilling Company\n2026-09-07 | 0.0 | 0.0\n2026-09-14 | 0.0 | 0.0\n2026-09-21 | 0.0 | 0.0\n2026-09-28 | 0.0 | 0.3\n2026-10-05 | 0.0 | 0.0\n2026-10-12 | 0.0 | 0.0\n2026-10-19 | 0.0 | 0.0\n2026-10-26 | 0.0 | 0.0\n2026-11-02 | 1.3 | 0.0\n2026-11-09 | 0.0 | 0.0\n2026-11-16 | 0.0 | 0.0\n2026-11-23 | 0.0 | 0.0"
+ },
+ {
+  "id": "A019",
+  "supplier": "205",
+  "supplier_name": "E & J Gallo Winery",
+  "rule": "lapsed_account",
+  "store": "3872",
+  "county": "Dubuque",
+  "store_name": "TARGET STORE T-0086 / DUBUQUE",
+  "brief": "Alert: account went quiet. TARGET STORE T-0086 / DUBUQUE, Dubuque (Dubuque County) ordered E & J Gallo Winery in 7 of the 13 weeks before the last 4 weeks (10.7 cases), and has not ordered it since.\n\nWeekly cases, this account (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | E & J Gallo Winery | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 0.0 | 4.2 | 0.0 | 13.2 | Labor Day\n2026-09-14 | 0.0 | 0.0 | 0.0 | 0.0 | \n2026-09-21 | 0.0 | 2.0 | 0.0 | 47.0 | \n2026-09-28 | 0.0 | 0.0 | 0.0 | 12.0 | \n2026-10-05 | 0.5 | 0.0 | 21.5 | 5.5 | \n2026-10-12 | 0.0 | 0.0 | 3.8 | 4.2 | \n2026-10-19 | 0.8 | 0.0 | 6.3 | 11.3 | \n2026-10-26 | 0.0 | 0.0 | 10.2 | 0.0 | \n2026-11-02 | 0.0 | 0.0 | 0.0 | 0.0 | \n2026-11-09 | 0.0 | 0.0 | 6.0 | 0.0 | \n2026-11-16 | 0.0 | 0.0 | 3.2 | 0.0 | \n2026-11-23 | 0.0 | 0.0 | 0.0 | 5.0 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in E & J Gallo Winery's main categories here (IMPORTED DISTILLED SPIRIT SPECIALTY, AMERICAN VODKAS), weekly cases:\nnone order these categories here"
+ },
+ {
+  "id": "A020",
+  "supplier": "205",
+  "supplier_name": "E & J Gallo Winery",
+  "rule": "lapsed_account",
+  "store": "010593",
+  "county": "Linn",
+  "store_name": "QUICK MART / HIAWATHA",
+  "brief": "Alert: account went quiet. QUICK MART / HIAWATHA, Hiawatha (Linn County) ordered E & J Gallo Winery in 8 of the 13 weeks before the last 4 weeks (9.0 cases), and has not ordered it since.\n\nWeekly cases, this account (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | E & J Gallo Winery | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 2.0 | 2.0 | 36.9 | 19.0 | Labor Day\n2026-09-14 | 0.0 | 0.0 | 21.2 | 21.9 | \n2026-09-21 | 3.1 | 0.0 | 31.2 | 17.3 | \n2026-09-28 | 0.0 | 0.0 | 17.9 | 9.4 | \n2026-10-05 | 0.0 | 0.0 | 16.9 | 14.3 | \n2026-10-12 | 0.5 | 0.6 | 24.4 | 17.0 | \n2026-10-19 | 1.5 | 0.0 | 24.9 | 21.6 | \n2026-10-26 | 0.1 | 0.0 | 22.2 | 16.1 | \n2026-11-02 | 0.0 | 1.0 | 0.0 | 27.9 | \n2026-11-09 | 0.0 | 0.0 | 0.0 | 20.0 | \n2026-11-16 | 0.0 | 0.0 | 0.0 | 20.1 | \n2026-11-23 | 0.0 | 2.0 | 0.0 | 18.7 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in E & J Gallo Winery's main categories here (AMERICAN FLAVORED VODKA, AMERICAN VODKAS), weekly cases:\nweek | McCormick Distilling Co | Laird & Company\n2026-09-07 | 2.2 | 0.0\n2026-09-14 | 6.4 | 1.0\n2026-09-21 | 3.5 | 1.0\n2026-09-28 | 4.4 | 0.0\n2026-10-05 | 2.3 | 1.0\n2026-10-12 | 4.4 | 0.0\n2026-10-19 | 4.3 | 2.0\n2026-10-26 | 3.3 | 1.2\n2026-11-02 | 0.0 | 0.0\n2026-11-09 | 0.0 | 0.0\n2026-11-16 | 0.0 | 0.0\n2026-11-23 | 0.0 | 0.0"
+ },
+ {
+  "id": "A021",
+  "supplier": "205",
+  "supplier_name": "E & J Gallo Winery",
+  "rule": "lapsed_account",
+  "store": "5448",
+  "county": "Lee",
+  "store_name": "FAREWAY STORES #177/ FORT MADISON",
+  "brief": "Alert: account went quiet. FAREWAY STORES #177/ FORT MADISON, Fort Madison (Lee County) ordered E & J Gallo Winery in 9 of the 13 weeks before the last 4 weeks (3.0 cases), and has not ordered it since.\n\nWeekly cases, this account (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | E & J Gallo Winery | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 0.1 | 0.0 | 11.5 | 19.3 | Labor Day\n2026-09-14 | 0.2 | 0.0 | 18.9 | 20.6 | \n2026-09-21 | 0.2 | 0.0 | 6.5 | 17.4 | \n2026-09-28 | 0.5 | 0.0 | 19.3 | 13.5 | \n2026-10-05 | 0.0 | 0.1 | 16.3 | 17.5 | \n2026-10-12 | 0.2 | 0.3 | 8.6 | 13.4 | \n2026-10-19 | 0.0 | 0.0 | 7.6 | 24.2 | \n2026-10-26 | 0.2 | 0.2 | 20.4 | 18.5 | \n2026-11-02 | 0.0 | 0.3 | 160.7 | 150.1 | \n2026-11-09 | 0.0 | 0.0 | 14.3 | 68.3 | \n2026-11-16 | 0.0 | 0.1 | 23.3 | 16.6 | \n2026-11-23 | 0.0 | 0.0 | 11.0 | 9.1 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in E & J Gallo Winery's main categories here (STRAIGHT BOURBON WHISKIES, AMERICAN DRY GINS), weekly cases:\nweek | Campari America | Infinium Spirits | Cedar Ridge Vineyards LLC\n2026-09-07 | 0.0 | 0.0 | 0.2\n2026-09-14 | 0.0 | 0.0 | 0.0\n2026-09-21 | 0.0 | 0.0 | 0.0\n2026-09-28 | 0.2 | 0.0 | 0.0\n2026-10-05 | 0.0 | 0.0 | 0.0\n2026-10-12 | 0.0 | 0.0 | 0.0\n2026-10-19 | 1.0 | 0.0 | 0.0\n2026-10-26 | 0.0 | 0.0 | 0.0\n2026-11-02 | 0.0 | 0.1 | 0.0\n2026-11-09 | 0.0 | 0.0 | 0.0\n2026-11-16 | 0.0 | 0.4 | 0.2\n2026-11-23 | 0.0 | 0.0 | 0.0"
+ },
+ {
+  "id": "A022",
+  "supplier": "205",
+  "supplier_name": "E & J Gallo Winery",
+  "rule": "territory_drop",
+  "store": null,
+  "county": "Polk",
+  "store_name": null,
+  "brief": "Alert: territory drop. E & J Gallo Winery cases in Polk County averaged 118.1 a week over the last 4 weeks, 52% under the 247.8 a week of the 8 weeks before.\n\nWeekly cases, Polk County (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | E & J Gallo Winery | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 178.6 | 224.5 | 8,834.3 | 8,104.4 | Labor Day\n2026-09-14 | 198.7 | 209.7 | 10,172.6 | 9,278.4 | \n2026-09-21 | 270.1 | 205.3 | 9,977.9 | 11,531.2 | \n2026-09-28 | 270.2 | 261.0 | 11,713.7 | 10,285.7 | \n2026-10-05 | 273.7 | 261.5 | 11,528.4 | 13,971.5 | \n2026-10-12 | 282.5 | 191.8 | 10,682.9 | 10,006.9 | \n2026-10-19 | 258.4 | 223.1 | 11,605.7 | 8,910.4 | \n2026-10-26 | 250.4 | 181.8 | 10,808.5 | 10,886.5 | \n2026-11-02 | 129.2 | 106.1 | 10,640.4 | 11,274.3 | \n2026-11-09 | 111.0 | 119.5 | 8,854.2 | 8,515.9 | \n2026-11-16 | 141.5 | 114.8 | 10,912.3 | 10,788.3 | \n2026-11-23 | 90.7 | 92.4 | 9,668.5 | 8,342.0 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in E & J Gallo Winery's main categories here (AMERICAN FLAVORED VODKA, AMERICAN VODKAS), weekly cases:\nweek | Blue Ox Spirits, Inc | McCormick Distilling Co | USDP / United States Distilled Products Co\n2026-09-07 | 206.9 | 129.7 | 96.0\n2026-09-14 | 224.8 | 186.6 | 73.6\n2026-09-21 | 221.4 | 203.3 | 65.7\n2026-09-28 | 260.2 | 150.8 | 86.3\n2026-10-05 | 180.4 | 145.8 | 73.9\n2026-10-12 | 213.7 | 233.5 | 59.3\n2026-10-19 | 194.0 | 152.5 | 68.9\n2026-10-26 | 190.3 | 256.9 | 86.3\n2026-11-02 | 184.1 | 134.4 | 68.3\n2026-11-09 | 214.7 | 221.8 | 81.1\n2026-11-16 | 227.2 | 229.4 | 84.5\n2026-11-23 | 159.9 | 167.6 | 52.3"
+ },
+ {
+  "id": "A023",
+  "supplier": "205",
+  "supplier_name": "E & J Gallo Winery",
+  "rule": "territory_drop",
+  "store": null,
+  "county": "Johnson",
+  "store_name": null,
+  "brief": "Alert: territory drop. E & J Gallo Winery cases in Johnson County averaged 66.5 a week over the last 4 weeks, 27% under the 90.5 a week of the 8 weeks before.\n\nWeekly cases, Johnson County (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | E & J Gallo Winery | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 75.1 | 59.0 | 3,853.2 | 2,537.9 | Labor Day\n2026-09-14 | 98.4 | 57.3 | 3,381.0 | 2,670.9 | \n2026-09-21 | 56.7 | 51.9 | 2,176.6 | 2,540.8 | \n2026-09-28 | 173.3 | 106.3 | 2,524.0 | 2,443.5 | \n2026-10-05 | 81.3 | 63.9 | 3,368.8 | 2,873.2 | \n2026-10-12 | 61.6 | 62.0 | 2,768.1 | 2,885.8 | \n2026-10-19 | 117.0 | 66.5 | 3,119.0 | 2,678.1 | \n2026-10-26 | 60.7 | 114.9 | 3,054.4 | 3,235.2 | \n2026-11-02 | 101.7 | 86.7 | 3,066.5 | 3,689.8 | \n2026-11-09 | 90.1 | 58.8 | 2,674.7 | 2,205.2 | \n2026-11-16 | 46.7 | 52.1 | 1,571.9 | 3,381.6 | \n2026-11-23 | 27.3 | 43.8 | 1,198.5 | 2,230.1 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in E & J Gallo Winery's main categories here (AMERICAN FLAVORED VODKA, AMERICAN VODKAS), weekly cases:\nweek | McCormick Distilling Co | USDP / United States Distilled Products Co | Blue Ox Spirits, Inc\n2026-09-07 | 17.6 | 42.3 | 22.3\n2026-09-14 | 33.4 | 42.0 | 27.0\n2026-09-21 | 54.7 | 15.7 | 17.7\n2026-09-28 | 6.7 | 65.2 | 23.6\n2026-10-05 | 18.2 | 30.8 | 21.5\n2026-10-12 | 52.1 | 9.4 | 29.1\n2026-10-19 | 19.7 | 25.2 | 28.1\n2026-10-26 | 48.7 | 20.0 | 20.2\n2026-11-02 | 27.8 | 21.0 | 23.4\n2026-11-09 | 34.7 | 17.8 | 20.8\n2026-11-16 | 15.4 | 20.6 | 8.8\n2026-11-23 | 12.3 | 9.5 | 6.8"
+ },
+ {
+  "id": "A024",
+  "supplier": "205",
+  "supplier_name": "E & J Gallo Winery",
+  "rule": "territory_drop",
+  "store": null,
+  "county": "Black Hawk",
+  "store_name": null,
+  "brief": "Alert: territory drop. E & J Gallo Winery cases in Black Hawk County averaged 51.5 a week over the last 4 weeks, 31% under the 74.9 a week of the 8 weeks before.\n\nWeekly cases, Black Hawk County (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | E & J Gallo Winery | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 58.2 | 112.0 | 1,994.1 | 2,072.6 | Labor Day\n2026-09-14 | 70.2 | 51.5 | 2,092.3 | 1,926.4 | \n2026-09-21 | 62.9 | 65.0 | 2,029.2 | 2,077.5 | \n2026-09-28 | 78.6 | 46.9 | 1,807.2 | 2,680.2 | \n2026-10-05 | 106.2 | 60.8 | 4,138.6 | 2,590.3 | \n2026-10-12 | 81.5 | 59.8 | 3,201.7 | 1,864.3 | \n2026-10-19 | 65.8 | 55.4 | 3,031.6 | 1,907.0 | \n2026-10-26 | 75.7 | 70.1 | 2,357.1 | 2,037.1 | \n2026-11-02 | 81.2 | 62.5 | 3,082.9 | 2,368.9 | \n2026-11-09 | 69.9 | 54.4 | 2,296.9 | 2,113.0 | \n2026-11-16 | 29.1 | 64.4 | 1,165.5 | 2,308.1 | \n2026-11-23 | 26.0 | 60.7 | 1,028.7 | 1,702.7 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in E & J Gallo Winery's main categories here (AMERICAN BRANDIES, AMERICAN FLAVORED VODKA), weekly cases:\nweek | Park Street Imports | USDP / United States Distilled Products Co | Intercontinental Packaging Company/Prestige Beverage Group\n2026-09-07 | 11.7 | 5.3 | 1.3\n2026-09-14 | 10.3 | 17.5 | 1.7\n2026-09-21 | 11.0 | 16.1 | 7.0\n2026-09-28 | 17.4 | 3.9 | 2.4\n2026-10-05 | 20.1 | 20.0 | 10.3\n2026-10-12 | 8.8 | 11.3 | 0.3\n2026-10-19 | 11.0 | 10.9 | 6.2\n2026-10-26 | 8.1 | 4.3 | 2.2\n2026-11-02 | 60.7 | 27.7 | 4.9\n2026-11-09 | 31.2 | 4.5 | 3.8\n2026-11-16 | 5.1 | 2.4 | 0.2\n2026-11-23 | 2.0 | 8.0 | 0.8"
+ },
+ {
+  "id": "A025",
+  "supplier": "205",
+  "supplier_name": "E & J Gallo Winery",
+  "rule": "territory_drop",
+  "store": null,
+  "county": "Story",
+  "store_name": null,
+  "brief": "Alert: territory drop. E & J Gallo Winery cases in Story County averaged 23.4 a week over the last 4 weeks, 40% under the 38.9 a week of the 8 weeks before.\n\nWeekly cases, Story County (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | E & J Gallo Winery | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 26.2 | 41.0 | 1,296.3 | 1,588.2 | Labor Day\n2026-09-14 | 43.3 | 30.4 | 1,255.5 | 1,319.4 | \n2026-09-21 | 37.3 | 40.0 | 1,651.3 | 1,559.5 | \n2026-09-28 | 33.9 | 27.7 | 1,332.4 | 1,773.3 | \n2026-10-05 | 42.5 | 33.7 | 1,724.7 | 1,551.9 | \n2026-10-12 | 53.0 | 26.3 | 1,481.6 | 1,214.9 | \n2026-10-19 | 47.5 | 50.5 | 1,951.0 | 1,384.1 | \n2026-10-26 | 27.3 | 60.4 | 1,277.1 | 1,389.1 | \n2026-11-02 | 43.4 | 46.7 | 1,793.8 | 1,470.6 | \n2026-11-09 | 32.3 | 32.7 | 1,398.5 | 1,491.7 | \n2026-11-16 | 13.5 | 27.7 | 380.7 | 1,409.7 | \n2026-11-23 | 4.4 | 19.4 | 241.7 | 1,008.2 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in E & J Gallo Winery's main categories here (AMERICAN FLAVORED VODKA, AMERICAN VODKAS), weekly cases:\nweek | Blue Ox Spirits, Inc | USDP / United States Distilled Products Co | McCormick Distilling Co\n2026-09-07 | 11.3 | 12.8 | 5.8\n2026-09-14 | 13.0 | 10.5 | 8.6\n2026-09-21 | 21.3 | 4.3 | 21.8\n2026-09-28 | 17.7 | 7.5 | 3.4\n2026-10-05 | 20.3 | 12.1 | 8.5\n2026-10-12 | 19.3 | 13.4 | 16.6\n2026-10-19 | 15.3 | 8.9 | 7.9\n2026-10-26 | 17.7 | 29.6 | 16.9\n2026-11-02 | 19.2 | 14.3 | 4.5\n2026-11-09 | 19.1 | 9.4 | 25.1\n2026-11-16 | 5.5 | 1.2 | 2.1\n2026-11-23 | 1.2 | 3.5 | 4.0"
+ },
+ {
+  "id": "A026",
+  "supplier": "205",
+  "supplier_name": "E & J Gallo Winery",
+  "rule": "territory_drop",
+  "store": null,
+  "county": "Marshall",
+  "store_name": null,
+  "brief": "Alert: territory drop. E & J Gallo Winery cases in Marshall County averaged 6.4 a week over the last 4 weeks, 36% under the 10.1 a week of the 8 weeks before.\n\nWeekly cases, Marshall County (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | E & J Gallo Winery | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 7.0 | 6.8 | 669.4 | 447.1 | Labor Day\n2026-09-14 | 9.1 | 6.0 | 921.6 | 872.3 | \n2026-09-21 | 10.8 | 11.0 | 717.8 | 682.5 | \n2026-09-28 | 9.5 | 6.7 | 846.4 | 678.7 | \n2026-10-05 | 10.5 | 10.3 | 615.6 | 879.3 | \n2026-10-12 | 8.7 | 6.0 | 534.0 | 681.5 | \n2026-10-19 | 7.6 | 7.9 | 506.2 | 676.8 | \n2026-10-26 | 17.3 | 8.2 | 535.9 | 532.4 | \n2026-11-02 | 7.8 | 13.0 | 883.1 | 1,006.2 | \n2026-11-09 | 8.2 | 8.4 | 422.3 | 745.1 | \n2026-11-16 | 6.0 | 2.3 | 418.6 | 869.3 | \n2026-11-23 | 3.8 | 9.3 | 507.0 | 481.7 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in E & J Gallo Winery's main categories here (AMERICAN BRANDIES, AMERICAN FLAVORED VODKA), weekly cases:\nweek | Park Street Imports | USDP / United States Distilled Products Co | Intercontinental Packaging Company/Prestige Beverage Group\n2026-09-07 | 3.3 | 2.7 | 4.0\n2026-09-14 | 5.4 | 4.2 | 0.0\n2026-09-21 | 6.0 | 2.9 | 0.0\n2026-09-28 | 9.0 | 1.3 | 0.5\n2026-10-05 | 4.8 | 2.1 | 0.5\n2026-10-12 | 4.8 | 2.4 | 0.0\n2026-10-19 | 3.7 | 3.1 | 0.0\n2026-10-26 | 1.0 | 0.1 | 0.0\n2026-11-02 | 5.1 | 2.7 | 0.2\n2026-11-09 | 3.5 | 1.1 | 0.1\n2026-11-16 | 2.1 | 2.6 | 0.7\n2026-11-23 | 2.0 | 3.8 | 0.5"
+ },
+ {
+  "id": "A027",
+  "supplier": "205",
+  "supplier_name": "E & J Gallo Winery",
+  "rule": "territory_drop",
+  "store": null,
+  "county": "Warren",
+  "store_name": null,
+  "brief": "Alert: territory drop. E & J Gallo Winery cases in Warren County averaged 5.0 a week over the last 4 weeks, 50% under the 10.0 a week of the 8 weeks before.\n\nWeekly cases, Warren County (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | E & J Gallo Winery | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 22.7 | 8.8 | 791.7 | 308.3 | Labor Day\n2026-09-14 | 11.2 | 6.6 | 544.8 | 478.3 | \n2026-09-21 | 3.7 | 5.7 | 358.1 | 465.4 | \n2026-09-28 | 6.9 | 5.8 | 342.2 | 292.8 | \n2026-10-05 | 8.8 | 6.7 | 443.7 | 616.5 | \n2026-10-12 | 12.8 | 3.2 | 536.4 | 498.7 | \n2026-10-19 | 4.2 | 10.9 | 495.8 | 371.8 | \n2026-10-26 | 9.7 | 36.7 | 458.6 | 567.6 | \n2026-11-02 | 8.0 | 8.2 | 437.6 | 822.4 | \n2026-11-09 | 6.1 | 9.2 | 560.3 | 428.6 | \n2026-11-16 | 3.6 | 4.8 | 538.7 | 659.9 | \n2026-11-23 | 2.4 | 5.4 | 447.3 | 458.2 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in E & J Gallo Winery's main categories here (AMERICAN FLAVORED VODKA, AMERICAN VODKAS), weekly cases:\nweek | Blue Ox Spirits, Inc | McCormick Distilling Co | USDP / United States Distilled Products Co\n2026-09-07 | 11.5 | 6.5 | 16.6\n2026-09-14 | 12.2 | 3.1 | 0.0\n2026-09-21 | 8.8 | 10.7 | 2.3\n2026-09-28 | 16.3 | 6.0 | 23.5\n2026-10-05 | 12.2 | 6.2 | 2.3\n2026-10-12 | 14.2 | 12.4 | 0.0\n2026-10-19 | 10.5 | 7.7 | 3.5\n2026-10-26 | 11.8 | 10.1 | 3.5\n2026-11-02 | 9.8 | 8.7 | 4.7\n2026-11-09 | 12.5 | 7.8 | 1.0\n2026-11-16 | 16.0 | 13.2 | 1.3\n2026-11-23 | 12.7 | 10.0 | 2.2"
+ },
+ {
+  "id": "A028",
+  "supplier": "205",
+  "supplier_name": "E & J Gallo Winery",
+  "rule": "territory_drop",
+  "store": null,
+  "county": "Dickinson",
+  "store_name": null,
+  "brief": "Alert: territory drop. E & J Gallo Winery cases in Dickinson County averaged 6.6 a week over the last 4 weeks, 34% under the 10.0 a week of the 8 weeks before.\n\nWeekly cases, Dickinson County (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | E & J Gallo Winery | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 30.7 | 6.4 | 586.6 | 620.9 | Labor Day\n2026-09-14 | 3.6 | 3.4 | 633.9 | 401.2 | \n2026-09-21 | 3.4 | 10.5 | 502.9 | 475.2 | \n2026-09-28 | 5.6 | 6.7 | 456.6 | 471.6 | \n2026-10-05 | 8.5 | 7.1 | 444.0 | 652.2 | \n2026-10-12 | 12.0 | 4.2 | 477.4 | 358.6 | \n2026-10-19 | 10.9 | 6.0 | 580.2 | 330.9 | \n2026-10-26 | 5.1 | 4.9 | 350.1 | 574.7 | \n2026-11-02 | 8.2 | 7.7 | 557.2 | 641.7 | \n2026-11-09 | 3.0 | 2.6 | 569.1 | 637.0 | \n2026-11-16 | 12.4 | 3.9 | 692.3 | 489.2 | \n2026-11-23 | 2.8 | 8.7 | 380.3 | 379.6 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in E & J Gallo Winery's main categories here (AMERICAN FLAVORED VODKA, CREAM LIQUEURS), weekly cases:\nweek | Park Street Imports | USDP / United States Distilled Products Co | McCormick Distilling Co\n2026-09-07 | 4.0 | 2.7 | 0.3\n2026-09-14 | 3.8 | 2.5 | 0.3\n2026-09-21 | 2.1 | 0.0 | 0.0\n2026-09-28 | 1.3 | 1.8 | 0.2\n2026-10-05 | 0.4 | 2.9 | 0.0\n2026-10-12 | 2.6 | 1.4 | 0.3\n2026-10-19 | 1.2 | 2.7 | 0.2\n2026-10-26 | 1.8 | 1.2 | 0.2\n2026-11-02 | 1.1 | 1.5 | 0.0\n2026-11-09 | 0.3 | 0.6 | 0.0\n2026-11-16 | 3.3 | 1.2 | 0.0\n2026-11-23 | 1.0 | 1.0 | 1.2"
+ },
+ {
+  "id": "A029",
+  "supplier": "205",
+  "supplier_name": "E & J Gallo Winery",
+  "rule": "territory_drop",
+  "store": null,
+  "county": "Webster",
+  "store_name": null,
+  "brief": "Alert: territory drop. E & J Gallo Winery cases in Webster County averaged 6.4 a week over the last 4 weeks, 28% under the 9.0 a week of the 8 weeks before.\n\nWeekly cases, Webster County (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | E & J Gallo Winery | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 7.4 | 10.1 | 354.9 | 413.5 | Labor Day\n2026-09-14 | 6.9 | 3.3 | 489.4 | 354.9 | \n2026-09-21 | 8.8 | 11.9 | 421.0 | 448.0 | \n2026-09-28 | 15.4 | 8.0 | 457.3 | 385.6 | \n2026-10-05 | 9.0 | 7.3 | 592.3 | 588.8 | \n2026-10-12 | 5.6 | 2.2 | 421.0 | 391.4 | \n2026-10-19 | 6.0 | 13.0 | 358.2 | 657.1 | \n2026-10-26 | 12.7 | 5.4 | 406.5 | 333.6 | \n2026-11-02 | 7.3 | 9.0 | 490.8 | 687.3 | \n2026-11-09 | 5.2 | 7.1 | 515.2 | 332.1 | \n2026-11-16 | 6.0 | 9.8 | 636.4 | 601.2 | \n2026-11-23 | 7.1 | 4.9 | 344.2 | 447.0 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in E & J Gallo Winery's main categories here (AMERICAN BRANDIES, AMERICAN FLAVORED VODKA), weekly cases:\nweek | Park Street Imports | Intercontinental Packaging Company/Prestige Beverage Group | USDP / United States Distilled Products Co\n2026-09-07 | 1.5 | 2.2 | 2.8\n2026-09-14 | 1.8 | 1.8 | 7.0\n2026-09-21 | 1.7 | 1.0 | 0.4\n2026-09-28 | 10.0 | 0.2 | 0.2\n2026-10-05 | 2.8 | 0.8 | 0.6\n2026-10-12 | 0.2 | 5.0 | 3.2\n2026-10-19 | 3.0 | 1.2 | 1.4\n2026-10-26 | 0.5 | 1.5 | 0.0\n2026-11-02 | 2.1 | 1.2 | 0.0\n2026-11-09 | 25.0 | 1.0 | 0.0\n2026-11-16 | 0.0 | 1.5 | 1.6\n2026-11-23 | 0.5 | 0.5 | 0.5"
+ },
+ {
+  "id": "A030",
+  "supplier": "300",
+  "supplier_name": "McCormick Distilling Co",
+  "rule": "lapsed_account",
+  "store": "5496",
+  "county": "Scott",
+  "store_name": "DHAKALS LLC",
+  "brief": "Alert: account went quiet. DHAKALS LLC, Davenport (Scott County) ordered McCormick Distilling Co in 13 of the 13 weeks before the last 4 weeks (52.4 cases), and has not ordered it since.\n\nWeekly cases, this account (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | McCormick Distilling Co | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 3.2 | 3.1 | 15.9 | 12.6 | Labor Day\n2026-09-14 | 3.6 | 5.4 | 18.8 | 17.7 | \n2026-09-21 | 5.0 | 1.1 | 23.5 | 16.2 | \n2026-09-28 | 2.2 | 5.5 | 14.2 | 23.0 | \n2026-10-05 | 8.5 | 5.2 | 25.2 | 22.1 | \n2026-10-12 | 4.4 | 2.1 | 19.4 | 14.7 | \n2026-10-19 | 1.2 | 2.0 | 13.0 | 16.6 | \n2026-10-26 | 6.3 | 3.2 | 19.3 | 19.8 | \n2026-11-02 | 0.0 | 3.0 | 0.0 | 14.9 | \n2026-11-09 | 0.0 | 5.1 | 0.0 | 19.9 | \n2026-11-16 | 0.0 | 3.0 | 0.0 | 15.3 | \n2026-11-23 | 0.0 | 1.0 | 0.0 | 14.6 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in McCormick Distilling Co's main categories here (AMERICAN VODKAS, AMERICAN FLAVORED VODKA), weekly cases:\nweek | Laird & Company | E & J Gallo Winery | Infinium Spirits\n2026-09-07 | 2.3 | 0.0 | 0.0\n2026-09-14 | 0.0 | 0.0 | 0.0\n2026-09-21 | 1.0 | 0.0 | 0.0\n2026-09-28 | 1.2 | 0.0 | 1.0\n2026-10-05 | 0.0 | 1.1 | 0.0\n2026-10-12 | 1.2 | 1.0 | 0.0\n2026-10-19 | 0.0 | 0.0 | 0.0\n2026-10-26 | 0.0 | 0.0 | 1.0\n2026-11-02 | 0.0 | 0.0 | 0.0\n2026-11-09 | 0.0 | 0.0 | 0.0\n2026-11-16 | 0.0 | 0.0 | 0.0\n2026-11-23 | 0.0 | 0.0 | 0.0"
+ },
+ {
+  "id": "A031",
+  "supplier": "300",
+  "supplier_name": "McCormick Distilling Co",
+  "rule": "lapsed_account",
+  "store": "010593",
+  "county": "Linn",
+  "store_name": "QUICK MART / HIAWATHA",
+  "brief": "Alert: account went quiet. QUICK MART / HIAWATHA, Hiawatha (Linn County) ordered McCormick Distilling Co in 13 of the 13 weeks before the last 4 weeks (46.7 cases), and has not ordered it since.\n\nWeekly cases, this account (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | McCormick Distilling Co | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 2.2 | 3.0 | 36.9 | 19.0 | Labor Day\n2026-09-14 | 6.4 | 3.1 | 21.2 | 21.9 | \n2026-09-21 | 3.5 | 4.7 | 31.2 | 17.3 | \n2026-09-28 | 4.4 | 5.1 | 17.9 | 9.4 | \n2026-10-05 | 2.3 | 2.0 | 16.9 | 14.3 | \n2026-10-12 | 4.4 | 3.3 | 24.4 | 17.0 | \n2026-10-19 | 4.3 | 3.3 | 24.9 | 21.6 | \n2026-10-26 | 3.3 | 5.4 | 22.2 | 16.1 | \n2026-11-02 | 0.0 | 4.3 | 0.0 | 27.9 | \n2026-11-09 | 0.0 | 4.3 | 0.0 | 20.0 | \n2026-11-16 | 0.0 | 2.0 | 0.0 | 20.1 | \n2026-11-23 | 0.0 | 6.4 | 0.0 | 18.7 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in McCormick Distilling Co's main categories here (AMERICAN VODKAS), weekly cases:\nweek | Laird & Company | E & J Gallo Winery\n2026-09-07 | 0.0 | 1.0\n2026-09-14 | 1.0 | 0.0\n2026-09-21 | 1.0 | 1.0\n2026-09-28 | 0.0 | 0.0\n2026-10-05 | 1.0 | 0.0\n2026-10-12 | 0.0 | 0.0\n2026-10-19 | 2.0 | 0.5\n2026-10-26 | 1.2 | 0.1\n2026-11-02 | 0.0 | 0.0\n2026-11-09 | 0.0 | 0.0\n2026-11-16 | 0.0 | 0.0\n2026-11-23 | 0.0 | 0.0"
+ },
+ {
+  "id": "A032",
+  "supplier": "300",
+  "supplier_name": "McCormick Distilling Co",
+  "rule": "lapsed_account",
+  "store": "010302",
+  "county": "Sioux",
+  "store_name": "SIOUX-PER CENTER / SIOUX CENTER",
+  "brief": "Alert: account went quiet. SIOUX-PER CENTER / SIOUX CENTER, Sioux Center (Sioux County) ordered McCormick Distilling Co in 6 of the 13 weeks before the last 4 weeks (9.0 cases), and has not ordered it since.\n\nWeekly cases, this account (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | McCormick Distilling Co | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 0.0 | 0.0 | 3.9 | 3.4 | Labor Day\n2026-09-14 | 0.0 | 0.0 | 3.1 | 8.7 | \n2026-09-21 | 0.0 | 1.0 | 4.8 | 11.3 | \n2026-09-28 | 0.0 | 0.0 | 6.8 | 0.0 | \n2026-10-05 | 1.0 | 1.0 | 5.8 | 10.1 | \n2026-10-12 | 2.0 | 0.0 | 12.0 | 6.9 | \n2026-10-19 | 0.0 | 0.0 | 11.0 | 5.7 | \n2026-10-26 | 3.0 | 0.0 | 9.0 | 5.8 | \n2026-11-02 | 0.0 | 0.0 | 20.4 | 11.3 | \n2026-11-09 | 0.0 | 0.0 | 10.2 | 7.7 | \n2026-11-16 | 0.0 | 1.0 | 13.4 | 5.9 | \n2026-11-23 | 0.0 | 1.0 | 3.9 | 8.0 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in McCormick Distilling Co's main categories here (AMERICAN VODKAS), weekly cases:\nweek | Laird & Company | Blue Ox Spirits, Inc | Revelton Distilling Company\n2026-09-07 | 0.0 | 0.0 | 0.0\n2026-09-14 | 0.0 | 0.0 | 0.0\n2026-09-21 | 0.0 | 0.0 | 0.0\n2026-09-28 | 0.0 | 0.0 | 0.0\n2026-10-05 | 1.0 | 0.0 | 0.0\n2026-10-12 | 1.0 | 0.0 | 0.0\n2026-10-19 | 1.0 | 0.0 | 0.0\n2026-10-26 | 1.0 | 0.0 | 0.0\n2026-11-02 | 0.0 | 0.0 | 0.0\n2026-11-09 | 1.0 | 0.0 | 1.7\n2026-11-16 | 0.0 | 2.0 | 0.0\n2026-11-23 | 0.0 | 0.0 | 0.0"
+ },
+ {
+  "id": "A033",
+  "supplier": "300",
+  "supplier_name": "McCormick Distilling Co",
+  "rule": "lapsed_account",
+  "store": "4794",
+  "county": "Des Moines",
+  "store_name": "SMOKIN' JOE'S #17 TOBACCO AND LIQUOR OUTLET",
+  "brief": "Alert: account went quiet. SMOKIN' JOE'S #17 TOBACCO AND LIQUOR OUTLET, Burlington (Des Moines County) ordered McCormick Distilling Co in 6 of the 13 weeks before the last 4 weeks (8.3 cases), and has not ordered it since.\n\nWeekly cases, this account (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | McCormick Distilling Co | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 0.0 | 0.1 | 40.9 | 22.4 | Labor Day\n2026-09-14 | 0.0 | 0.2 | 26.7 | 28.6 | \n2026-09-21 | 0.0 | 1.1 | 43.3 | 85.1 | \n2026-09-28 | 2.1 | 2.0 | 38.8 | 32.2 | \n2026-10-05 | 1.0 | 0.1 | 24.7 | 25.7 | \n2026-10-12 | 0.0 | 0.2 | 27.9 | 24.9 | \n2026-10-19 | 0.0 | 1.0 | 32.6 | 27.4 | \n2026-10-26 | 2.2 | 0.0 | 23.0 | 22.0 | \n2026-11-02 | 0.0 | 0.0 | 40.0 | 13.7 | \n2026-11-09 | 0.0 | 0.0 | 28.9 | 22.6 | \n2026-11-16 | 0.0 | 1.1 | 81.2 | 24.2 | \n2026-11-23 | 0.0 | 0.0 | 22.8 | 0.0 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in McCormick Distilling Co's main categories here (AMERICAN VODKAS, CREAM LIQUEURS), weekly cases:\nweek | E & J Gallo Winery | Infinium Spirits | USDP / United States Distilled Products Co\n2026-09-07 | 2.2 | 1.0 | 1.2\n2026-09-14 | 0.1 | 0.0 | 0.1\n2026-09-21 | 0.6 | 0.0 | 0.1\n2026-09-28 | 0.0 | 1.2 | 1.0\n2026-10-05 | 0.0 | 0.0 | 0.0\n2026-10-12 | 1.2 | 0.5 | 0.0\n2026-10-19 | 0.5 | 0.0 | 0.0\n2026-10-26 | 0.1 | 0.0 | 0.0\n2026-11-02 | 0.0 | 0.0 | 1.2\n2026-11-09 | 0.5 | 1.2 | 0.0\n2026-11-16 | 0.0 | 0.0 | 0.0\n2026-11-23 | 0.5 | 0.0 | 0.0"
+ },
+ {
+  "id": "A034",
+  "supplier": "300",
+  "supplier_name": "McCormick Distilling Co",
+  "rule": "lapsed_account",
+  "store": "4073",
+  "county": "Winnebago",
+  "store_name": "UPTOWN LIQUOR, LLC",
+  "brief": "Alert: account went quiet. UPTOWN LIQUOR, LLC, Forest City (Winnebago County) ordered McCormick Distilling Co in 7 of the 13 weeks before the last 4 weeks (6.8 cases), and has not ordered it since.\n\nWeekly cases, this account (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | McCormick Distilling Co | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 0.0 | 0.0 | 27.3 | 37.4 | Labor Day\n2026-09-14 | 1.2 | 0.0 | 36.3 | 30.8 | \n2026-09-21 | 0.4 | 0.0 | 30.5 | 30.2 | \n2026-09-28 | 0.4 | 1.2 | 24.8 | 42.3 | \n2026-10-05 | 0.0 | 0.0 | 27.9 | 29.8 | \n2026-10-12 | 0.3 | 0.0 | 24.6 | 30.3 | \n2026-10-19 | 0.0 | 1.2 | 25.8 | 30.1 | \n2026-10-26 | 2.2 | 0.0 | 28.8 | 28.9 | \n2026-11-02 | 0.0 | 0.1 | 30.9 | 23.3 | \n2026-11-09 | 0.0 | 1.1 | 29.1 | 31.2 | \n2026-11-16 | 0.0 | 1.0 | 36.1 | 36.3 | \n2026-11-23 | 0.0 | 0.0 | 31.1 | 33.4 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in McCormick Distilling Co's main categories here (AMERICAN VODKAS, CREAM LIQUEURS), weekly cases:\nweek | E & J Gallo Winery | Laird & Company\n2026-09-07 | 0.0 | 0.0\n2026-09-14 | 0.0 | 1.2\n2026-09-21 | 0.0 | 0.0\n2026-09-28 | 0.0 | 0.0\n2026-10-05 | 0.0 | 0.0\n2026-10-12 | 0.0 | 0.0\n2026-10-19 | 0.0 | 0.0\n2026-10-26 | 0.0 | 0.0\n2026-11-02 | 0.0 | 0.0\n2026-11-09 | 2.2 | 0.0\n2026-11-16 | 0.0 | 0.0\n2026-11-23 | 0.0 | 0.4"
+ },
+ {
+  "id": "A035",
+  "supplier": "300",
+  "supplier_name": "McCormick Distilling Co",
+  "rule": "lapsed_account",
+  "store": "010004",
+  "county": "Cedar",
+  "store_name": "JACK & JILL STORE / WEST BRANCH",
+  "brief": "Alert: account went quiet. JACK & JILL STORE / WEST BRANCH, West Branch (Cedar County) ordered McCormick Distilling Co in 6 of the 13 weeks before the last 4 weeks (6.5 cases), and has not ordered it since.\n\nWeekly cases, this account (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | McCormick Distilling Co | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 0.0 | 1.0 | 0.2 | 9.4 | Labor Day\n2026-09-14 | 0.0 | 0.0 | 21.6 | 5.8 | \n2026-09-21 | 1.0 | 0.0 | 16.1 | 5.2 | \n2026-09-28 | 0.0 | 1.0 | 19.8 | 7.4 | \n2026-10-05 | 0.0 | 0.0 | 9.5 | 10.7 | \n2026-10-12 | 1.5 | 0.0 | 15.8 | 6.3 | \n2026-10-19 | 0.0 | 0.0 | 7.2 | 9.8 | \n2026-10-26 | 1.0 | 1.0 | 8.3 | 9.7 | \n2026-11-02 | 0.0 | 0.0 | 14.8 | 8.0 | \n2026-11-09 | 0.0 | 1.0 | 10.2 | 11.1 | \n2026-11-16 | 0.0 | 0.0 | 9.1 | 7.0 | \n2026-11-23 | 0.0 | 0.0 | 18.9 | 7.4 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in McCormick Distilling Co's main categories here (AMERICAN VODKAS, TEMPORARY & SPECIALTY PACKAGES), weekly cases:\nweek | Laird & Company | USDP / United States Distilled Products Co | E & J Gallo Winery\n2026-09-07 | 0.0 | 0.0 | 0.0\n2026-09-14 | 0.0 | 1.0 | 0.0\n2026-09-21 | 0.0 | 0.0 | 0.0\n2026-09-28 | 1.2 | 0.0 | 0.0\n2026-10-05 | 0.0 | 0.0 | 1.0\n2026-10-12 | 1.0 | 1.0 | 0.0\n2026-10-19 | 0.0 | 0.0 | 0.0\n2026-10-26 | 0.0 | 0.0 | 0.0\n2026-11-02 | 1.0 | 1.0 | 0.0\n2026-11-09 | 0.0 | 1.0 | 0.0\n2026-11-16 | 0.0 | 0.0 | 0.0\n2026-11-23 | 1.2 | 0.0 | 0.0"
+ },
+ {
+  "id": "A036",
+  "supplier": "300",
+  "supplier_name": "McCormick Distilling Co",
+  "rule": "territory_drop",
+  "store": null,
+  "county": "Black Hawk",
+  "store_name": null,
+  "brief": "Alert: territory drop. McCormick Distilling Co cases in Black Hawk County averaged 34.8 a week over the last 4 weeks, 34% under the 53.1 a week of the 8 weeks before.\n\nWeekly cases, Black Hawk County (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | McCormick Distilling Co | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 34.4 | 51.7 | 1,994.1 | 2,072.6 | Labor Day\n2026-09-14 | 56.1 | 46.9 | 2,092.3 | 1,926.4 | \n2026-09-21 | 90.0 | 37.8 | 2,029.2 | 2,077.5 | \n2026-09-28 | 22.6 | 57.9 | 1,807.2 | 2,680.2 | \n2026-10-05 | 30.9 | 43.1 | 4,138.6 | 2,590.3 | \n2026-10-12 | 89.8 | 43.2 | 3,201.7 | 1,864.3 | \n2026-10-19 | 31.3 | 54.8 | 3,031.6 | 1,907.0 | \n2026-10-26 | 69.7 | 33.9 | 2,357.1 | 2,037.1 | \n2026-11-02 | 40.7 | 61.3 | 3,082.9 | 2,368.9 | \n2026-11-09 | 60.7 | 44.3 | 2,296.9 | 2,113.0 | \n2026-11-16 | 20.9 | 62.4 | 1,165.5 | 2,308.1 | \n2026-11-23 | 17.1 | 46.0 | 1,028.7 | 1,702.7 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in McCormick Distilling Co's main categories here (AMERICAN VODKAS, CREAM LIQUEURS), weekly cases:\nweek | Laird & Company | E & J Gallo Winery | Blue Ox Spirits, Inc\n2026-09-07 | 43.0 | 17.7 | 18.3\n2026-09-14 | 49.2 | 30.9 | 14.1\n2026-09-21 | 48.4 | 15.1 | 20.9\n2026-09-28 | 55.6 | 21.8 | 26.0\n2026-10-05 | 51.8 | 61.9 | 19.8\n2026-10-12 | 40.0 | 23.5 | 18.0\n2026-10-19 | 57.4 | 16.8 | 25.3\n2026-10-26 | 33.8 | 22.7 | 17.9\n2026-11-02 | 50.6 | 20.4 | 17.1\n2026-11-09 | 39.3 | 21.6 | 16.5\n2026-11-16 | 23.8 | 9.9 | 12.8\n2026-11-23 | 20.2 | 9.8 | 8.5"
+ },
+ {
+  "id": "A037",
+  "supplier": "300",
+  "supplier_name": "McCormick Distilling Co",
+  "rule": "territory_drop",
+  "store": null,
+  "county": "Dubuque",
+  "store_name": null,
+  "brief": "Alert: territory drop. McCormick Distilling Co cases in Dubuque County averaged 12.8 a week over the last 4 weeks, 45% under the 23.3 a week of the 8 weeks before.\n\nWeekly cases, Dubuque County (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | McCormick Distilling Co | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 28.5 | 24.3 | 2,172.1 | 2,366.2 | Labor Day\n2026-09-14 | 17.1 | 28.8 | 1,222.5 | 1,511.6 | \n2026-09-21 | 31.4 | 22.2 | 1,379.8 | 1,274.3 | \n2026-09-28 | 10.1 | 15.3 | 1,354.2 | 1,788.5 | \n2026-10-05 | 29.4 | 24.3 | 1,703.3 | 1,704.2 | \n2026-10-12 | 24.0 | 34.8 | 1,784.8 | 1,207.8 | \n2026-10-19 | 15.4 | 43.3 | 1,959.9 | 1,246.0 | \n2026-10-26 | 30.3 | 20.6 | 1,328.3 | 1,459.0 | \n2026-11-02 | 17.6 | 14.2 | 2,123.7 | 2,516.3 | \n2026-11-09 | 11.1 | 12.4 | 1,849.1 | 1,416.2 | \n2026-11-16 | 13.1 | 9.7 | 1,505.5 | 1,213.1 | \n2026-11-23 | 9.5 | 12.3 | 1,706.8 | 1,554.0 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in McCormick Distilling Co's main categories here (AMERICAN VODKAS, CREAM LIQUEURS), weekly cases:\nweek | E & J Gallo Winery | USDP / United States Distilled Products Co | Laird & Company\n2026-09-07 | 1.8 | 4.7 | 6.2\n2026-09-14 | 6.1 | 4.5 | 12.9\n2026-09-21 | 4.8 | 11.8 | 6.3\n2026-09-28 | 10.5 | 7.9 | 2.0\n2026-10-05 | 14.2 | 7.9 | 8.3\n2026-10-12 | 10.3 | 8.0 | 10.0\n2026-10-19 | 7.9 | 5.5 | 4.9\n2026-10-26 | 12.6 | 8.7 | 7.7\n2026-11-02 | 9.9 | 26.2 | 8.2\n2026-11-09 | 10.0 | 9.4 | 5.1\n2026-11-16 | 21.8 | 12.1 | 6.8\n2026-11-23 | 6.2 | 3.6 | 9.9"
+ },
+ {
+  "id": "A038",
+  "supplier": "300",
+  "supplier_name": "McCormick Distilling Co",
+  "rule": "territory_drop",
+  "store": null,
+  "county": "Dallas",
+  "store_name": null,
+  "brief": "Alert: territory drop. McCormick Distilling Co cases in Dallas County averaged 4.4 a week over the last 4 weeks, 51% under the 8.9 a week of the 8 weeks before.\n\nWeekly cases, Dallas County (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | McCormick Distilling Co | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 3.3 | 9.2 | 1,096.0 | 1,284.1 | Labor Day\n2026-09-14 | 7.1 | 6.7 | 611.6 | 975.5 | \n2026-09-21 | 11.0 | 17.1 | 1,398.0 | 2,057.1 | \n2026-09-28 | 8.2 | 9.8 | 805.3 | 1,301.0 | \n2026-10-05 | 7.1 | 11.5 | 1,203.4 | 1,508.3 | \n2026-10-12 | 10.6 | 9.6 | 1,185.7 | 1,339.8 | \n2026-10-19 | 5.5 | 12.4 | 1,443.8 | 1,732.2 | \n2026-10-26 | 18.6 | 9.6 | 899.4 | 1,159.9 | \n2026-11-02 | 2.7 | 11.2 | 1,129.1 | 1,063.6 | \n2026-11-09 | 3.0 | 11.1 | 665.8 | 1,395.1 | \n2026-11-16 | 8.5 | 10.7 | 1,472.3 | 1,172.6 | \n2026-11-23 | 3.3 | 8.4 | 975.8 | 1,580.9 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in McCormick Distilling Co's main categories here (AMERICAN VODKAS, AMERICAN FLAVORED VODKA), weekly cases:\nweek | Blue Ox Spirits, Inc | E & J Gallo Winery | USDP / United States Distilled Products Co\n2026-09-07 | 14.1 | 3.5 | 1.4\n2026-09-14 | 19.2 | 4.0 | 1.4\n2026-09-21 | 17.0 | 16.9 | 6.8\n2026-09-28 | 9.1 | 5.6 | 4.6\n2026-10-05 | 13.7 | 5.4 | 24.9\n2026-10-12 | 14.0 | 4.7 | 1.8\n2026-10-19 | 12.6 | 7.8 | 3.6\n2026-10-26 | 16.0 | 5.3 | 4.7\n2026-11-02 | 15.7 | 10.3 | 6.2\n2026-11-09 | 13.2 | 9.5 | 2.5\n2026-11-16 | 14.8 | 4.7 | 1.7\n2026-11-23 | 12.5 | 8.7 | 4.4"
+ },
+ {
+  "id": "A039",
+  "supplier": "346",
+  "supplier_name": "Ole Smoky Distillery LLC",
+  "rule": "lapsed_account",
+  "store": "010573",
+  "county": "Scott",
+  "store_name": "WILLYS WINE & SPIRITS / BETTENDORF",
+  "brief": "Alert: account went quiet. WILLYS WINE & SPIRITS / BETTENDORF, Bettendorf (Scott County) ordered Ole Smoky Distillery LLC in 13 of the 13 weeks before the last 4 weeks (53.9 cases), and has not ordered it since.\n\nWeekly cases, this account (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | Ole Smoky Distillery LLC | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 5.8 | 12.5 | 231.3 | 65.7 | Labor Day\n2026-09-14 | 3.0 | 0.0 | 223.7 | 53.7 | \n2026-09-21 | 5.5 | 0.5 | 226.1 | 96.4 | \n2026-09-28 | 3.0 | 0.0 | 187.8 | 64.6 | \n2026-10-05 | 3.5 | 7.5 | 262.5 | 55.6 | \n2026-10-12 | 2.2 | 0.0 | 209.5 | 101.0 | \n2026-10-19 | 4.5 | 0.5 | 219.7 | 58.2 | \n2026-10-26 | 5.0 | 1.5 | 279.2 | 88.3 | \n2026-11-02 | 0.0 | 3.3 | 0.0 | 48.7 | \n2026-11-09 | 0.0 | 1.3 | 0.0 | 35.6 | \n2026-11-16 | 0.0 | 2.2 | 0.0 | 79.9 | \n2026-11-23 | 0.0 | 2.4 | 0.0 | 77.6 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in Ole Smoky Distillery LLC's main categories here (TENNESSEE WHISKIES, NEUTRAL GRAIN SPIRITS FLAVORED), weekly cases:\nweek | Park Street Imports\n2026-09-07 | 0.0\n2026-09-14 | 0.0\n2026-09-21 | 1.0\n2026-09-28 | 0.0\n2026-10-05 | 0.0\n2026-10-12 | 0.0\n2026-10-19 | 0.0\n2026-10-26 | 0.0\n2026-11-02 | 0.0\n2026-11-09 | 0.0\n2026-11-16 | 0.0\n2026-11-23 | 0.0"
+ },
+ {
+  "id": "A040",
+  "supplier": "346",
+  "supplier_name": "Ole Smoky Distillery LLC",
+  "rule": "lapsed_account",
+  "store": "2562",
+  "county": "Webster",
+  "store_name": "HY-VEE FOOD STORE (1192) / FORT DODGE",
+  "brief": "Alert: account went quiet. HY-VEE FOOD STORE (1192) / FORT DODGE, Fort Dodge (Webster County) ordered Ole Smoky Distillery LLC in 6 of the 13 weeks before the last 4 weeks (8.0 cases), and has not ordered it since.\n\nWeekly cases, this account (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | Ole Smoky Distillery LLC | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 1.0 | 1.0 | 81.7 | 31.9 | Labor Day\n2026-09-14 | 0.0 | 0.0 | 105.4 | 21.2 | \n2026-09-21 | 0.5 | 0.5 | 22.5 | 23.9 | \n2026-09-28 | 4.5 | 0.5 | 110.0 | 115.3 | \n2026-10-05 | 0.0 | 1.5 | 36.6 | 67.5 | \n2026-10-12 | 0.0 | 0.0 | 27.5 | 21.5 | \n2026-10-19 | 0.0 | 0.5 | 16.8 | 26.5 | \n2026-10-26 | 0.0 | 0.0 | 21.8 | 22.5 | \n2026-11-02 | 0.0 | 0.9 | 108.3 | 43.0 | \n2026-11-09 | 0.0 | 0.0 | 24.4 | 40.2 | \n2026-11-16 | 0.0 | 0.4 | 36.1 | 29.1 | \n2026-11-23 | 0.0 | 0.0 | 22.5 | 41.1 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in Ole Smoky Distillery LLC's main categories here (TENNESSEE WHISKIES, NEUTRAL GRAIN SPIRITS FLAVORED), weekly cases:\nnone order these categories here"
+ },
+ {
+  "id": "A041",
+  "supplier": "346",
+  "supplier_name": "Ole Smoky Distillery LLC",
+  "rule": "lapsed_account",
+  "store": "2579",
+  "county": "Poweshiek",
+  "store_name": "HY-VEE FOOD STORE / GRINNELL",
+  "brief": "Alert: account went quiet. HY-VEE FOOD STORE / GRINNELL, Grinnell (Poweshiek County) ordered Ole Smoky Distillery LLC in 7 of the 13 weeks before the last 4 weeks (8.0 cases), and has not ordered it since.\n\nWeekly cases, this account (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | Ole Smoky Distillery LLC | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 0.5 | 0.0 | 3.9 | 25.3 | Labor Day\n2026-09-14 | 0.5 | 0.0 | 29.3 | 28.8 | \n2026-09-21 | 0.5 | 0.5 | 129.8 | 23.1 | \n2026-09-28 | 0.0 | 0.0 | 106.9 | 29.2 | \n2026-10-05 | 0.0 | 0.0 | 15.8 | 24.6 | \n2026-10-12 | 0.0 | 0.0 | 20.7 | 85.8 | \n2026-10-19 | 0.5 | 0.5 | 41.4 | 18.4 | \n2026-10-26 | 5.0 | 0.0 | 45.7 | 101.0 | \n2026-11-02 | 0.0 | 0.0 | 21.7 | 84.3 | \n2026-11-09 | 0.0 | 0.0 | 17.7 | 23.8 | \n2026-11-16 | 0.0 | 0.9 | 58.5 | 29.6 | \n2026-11-23 | 0.0 | 0.0 | 25.1 | 36.2 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in Ole Smoky Distillery LLC's main categories here (TENNESSEE WHISKIES, TEMPORARY & SPECIALTY PACKAGES), weekly cases:\nnone order these categories here"
+ },
+ {
+  "id": "A042",
+  "supplier": "346",
+  "supplier_name": "Ole Smoky Distillery LLC",
+  "rule": "lapsed_account",
+  "store": "010833",
+  "county": "Jasper",
+  "store_name": "NEWTON QUICKSTOP / NEWTON",
+  "brief": "Alert: account went quiet. NEWTON QUICKSTOP / NEWTON, Newton (Jasper County) ordered Ole Smoky Distillery LLC in 10 of the 13 weeks before the last 4 weeks (6.4 cases), and has not ordered it since.\n\nWeekly cases, this account (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | Ole Smoky Distillery LLC | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 4.5 | 0.0 | 18.0 | 0.0 | Labor Day\n2026-09-14 | 0.5 | 0.0 | 8.1 | 0.0 | \n2026-09-21 | 0.0 | 0.0 | 17.8 | 0.0 | \n2026-09-28 | 0.0 | 0.0 | 15.4 | 0.0 | \n2026-10-05 | 0.5 | 0.0 | 9.7 | 0.0 | \n2026-10-12 | 0.0 | 0.0 | 6.2 | 0.0 | \n2026-10-19 | 0.0 | 0.0 | 7.9 | 0.0 | \n2026-10-26 | 0.0 | 0.0 | 13.0 | 0.0 | \n2026-11-02 | 0.0 | 0.0 | 5.3 | 0.0 | \n2026-11-09 | 0.0 | 0.0 | 12.8 | 0.0 | \n2026-11-16 | 0.0 | 0.0 | 5.2 | 0.0 | \n2026-11-23 | 0.0 | 0.0 | 7.7 | 0.0 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in Ole Smoky Distillery LLC's main categories here (NEUTRAL GRAIN SPIRITS FLAVORED, TENNESSEE WHISKIES), weekly cases:\nnone order these categories here"
+ },
+ {
+  "id": "A043",
+  "supplier": "346",
+  "supplier_name": "Ole Smoky Distillery LLC",
+  "rule": "lapsed_account",
+  "store": "4275",
+  "county": "Marion",
+  "store_name": "FAREWAY STORES #980 / KNOXVILLE",
+  "brief": "Alert: account went quiet. FAREWAY STORES #980 / KNOXVILLE, Knoxville (Marion County) ordered Ole Smoky Distillery LLC in 6 of the 13 weeks before the last 4 weeks (3.5 cases), and has not ordered it since.\n\nWeekly cases, this account (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | Ole Smoky Distillery LLC | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 0.0 | 0.0 | 14.2 | 63.2 | Labor Day\n2026-09-14 | 0.0 | 0.0 | 11.0 | 15.3 | \n2026-09-21 | 0.5 | 0.5 | 10.0 | 11.9 | \n2026-09-28 | 0.5 | 0.0 | 29.3 | 7.0 | \n2026-10-05 | 0.0 | 0.0 | 66.2 | 40.9 | \n2026-10-12 | 0.0 | 0.0 | 9.9 | 45.8 | \n2026-10-19 | 0.5 | 0.0 | 24.7 | 7.2 | \n2026-10-26 | 0.0 | 0.0 | 4.2 | 8.1 | \n2026-11-02 | 0.0 | 0.0 | 11.2 | 60.3 | \n2026-11-09 | 0.0 | 0.0 | 153.3 | 162.4 | \n2026-11-16 | 0.0 | 0.9 | 36.8 | 12.6 | \n2026-11-23 | 0.0 | 0.0 | 7.9 | 0.0 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in Ole Smoky Distillery LLC's main categories here (TENNESSEE WHISKIES, NEUTRAL GRAIN SPIRITS FLAVORED), weekly cases:\nweek | Park Street Imports\n2026-09-07 | 0.0\n2026-09-14 | 0.0\n2026-09-21 | 0.0\n2026-09-28 | 0.0\n2026-10-05 | 0.0\n2026-10-12 | 0.0\n2026-10-19 | 0.0\n2026-10-26 | 0.0\n2026-11-02 | 0.2\n2026-11-09 | 0.0\n2026-11-16 | 4.7\n2026-11-23 | 0.0"
+ },
+ {
+  "id": "A044",
+  "supplier": "346",
+  "supplier_name": "Ole Smoky Distillery LLC",
+  "rule": "territory_drop",
+  "store": null,
+  "county": "Black Hawk",
+  "store_name": null,
+  "brief": "Alert: territory drop. Ole Smoky Distillery LLC cases in Black Hawk County averaged 17.7 a week over the last 4 weeks, 49% under the 34.6 a week of the 8 weeks before.\n\nWeekly cases, Black Hawk County (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | Ole Smoky Distillery LLC | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 13.9 | 24.7 | 1,994.1 | 2,072.6 | Labor Day\n2026-09-14 | 26.6 | 12.0 | 2,092.3 | 1,926.4 | \n2026-09-21 | 16.2 | 6.8 | 2,029.2 | 2,077.5 | \n2026-09-28 | 23.2 | 17.9 | 1,807.2 | 2,680.2 | \n2026-10-05 | 22.5 | 11.4 | 4,138.6 | 2,590.3 | \n2026-10-12 | 137.7 | 16.2 | 3,201.7 | 1,864.3 | \n2026-10-19 | 19.3 | 22.3 | 3,031.6 | 1,907.0 | \n2026-10-26 | 17.4 | 20.7 | 2,357.1 | 2,037.1 | \n2026-11-02 | 36.4 | 10.3 | 3,082.9 | 2,368.9 | \n2026-11-09 | 15.3 | 69.5 | 2,296.9 | 2,113.0 | \n2026-11-16 | 9.8 | 10.9 | 1,165.5 | 2,308.1 | \n2026-11-23 | 9.4 | 6.0 | 1,028.7 | 1,702.7 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in Ole Smoky Distillery LLC's main categories here (TENNESSEE WHISKIES, NEUTRAL GRAIN SPIRITS FLAVORED), weekly cases:\nweek | Park Street Imports\n2026-09-07 | 0.0\n2026-09-14 | 0.0\n2026-09-21 | 0.0\n2026-09-28 | 0.0\n2026-10-05 | 0.0\n2026-10-12 | 0.5\n2026-10-19 | 0.0\n2026-10-26 | 0.0\n2026-11-02 | 0.2\n2026-11-09 | 0.0\n2026-11-16 | 0.0\n2026-11-23 | 0.0"
+ },
+ {
+  "id": "A045",
+  "supplier": "346",
+  "supplier_name": "Ole Smoky Distillery LLC",
+  "rule": "territory_drop",
+  "store": null,
+  "county": "Story",
+  "store_name": null,
+  "brief": "Alert: territory drop. Ole Smoky Distillery LLC cases in Story County averaged 4.1 a week over the last 4 weeks, 79% under the 19.5 a week of the 8 weeks before.\n\nWeekly cases, Story County (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | Ole Smoky Distillery LLC | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 4.3 | 8.1 | 1,296.3 | 1,588.2 | Labor Day\n2026-09-14 | 6.4 | 2.0 | 1,255.5 | 1,319.4 | \n2026-09-21 | 3.3 | 2.4 | 1,651.3 | 1,559.5 | \n2026-09-28 | 8.9 | 14.9 | 1,332.4 | 1,773.3 | \n2026-10-05 | 3.0 | 12.0 | 1,724.7 | 1,551.9 | \n2026-10-12 | 119.9 | 1.9 | 1,481.6 | 1,214.9 | \n2026-10-19 | 4.8 | 4.7 | 1,951.0 | 1,384.1 | \n2026-10-26 | 5.5 | 2.4 | 1,277.1 | 1,389.1 | \n2026-11-02 | 7.1 | 4.0 | 1,793.8 | 1,470.6 | \n2026-11-09 | 4.7 | 5.6 | 1,398.5 | 1,491.7 | \n2026-11-16 | 3.3 | 30.7 | 380.7 | 1,409.7 | \n2026-11-23 | 1.5 | 3.7 | 241.7 | 1,008.2 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in Ole Smoky Distillery LLC's main categories here (NEUTRAL GRAIN SPIRITS FLAVORED, TENNESSEE WHISKIES), weekly cases:\nnone order these categories here"
+ },
+ {
+  "id": "A046",
+  "supplier": "346",
+  "supplier_name": "Ole Smoky Distillery LLC",
+  "rule": "territory_drop",
+  "store": null,
+  "county": "Johnson",
+  "store_name": null,
+  "brief": "Alert: territory drop. Ole Smoky Distillery LLC cases in Johnson County averaged 4.6 a week over the last 4 weeks, 52% under the 9.6 a week of the 8 weeks before.\n\nWeekly cases, Johnson County (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | Ole Smoky Distillery LLC | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 11.7 | 9.6 | 3,853.2 | 2,537.9 | Labor Day\n2026-09-14 | 7.7 | 1.7 | 3,381.0 | 2,670.9 | \n2026-09-21 | 9.3 | 7.5 | 2,176.6 | 2,540.8 | \n2026-09-28 | 10.9 | 4.6 | 2,524.0 | 2,443.5 | \n2026-10-05 | 7.8 | 7.1 | 3,368.8 | 2,873.2 | \n2026-10-12 | 7.4 | 5.4 | 2,768.1 | 2,885.8 | \n2026-10-19 | 14.4 | 9.5 | 3,119.0 | 2,678.1 | \n2026-10-26 | 7.6 | 7.8 | 3,054.4 | 3,235.2 | \n2026-11-02 | 4.7 | 7.6 | 3,066.5 | 3,689.8 | \n2026-11-09 | 2.9 | 8.2 | 2,674.7 | 2,205.2 | \n2026-11-16 | 4.2 | 6.9 | 1,571.9 | 3,381.6 | \n2026-11-23 | 6.5 | 6.3 | 1,198.5 | 2,230.1 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in Ole Smoky Distillery LLC's main categories here (NEUTRAL GRAIN SPIRITS FLAVORED, TENNESSEE WHISKIES), weekly cases:\nweek | Park Street Imports\n2026-09-07 | 0.2\n2026-09-14 | 0.0\n2026-09-21 | 0.3\n2026-09-28 | 0.0\n2026-10-05 | 0.0\n2026-10-12 | 0.0\n2026-10-19 | 0.2\n2026-10-26 | 0.0\n2026-11-02 | 0.0\n2026-11-09 | 0.0\n2026-11-16 | 0.0\n2026-11-23 | 0.0"
+ },
+ {
+  "id": "A047",
+  "supplier": "420",
+  "supplier_name": "Moet Hennessy USA",
+  "rule": "lapsed_account",
+  "store": "5496",
+  "county": "Scott",
+  "store_name": "DHAKALS LLC",
+  "brief": "Alert: account went quiet. DHAKALS LLC, Davenport (Scott County) ordered Moet Hennessy USA in 12 of the 13 weeks before the last 4 weeks (13.5 cases), and has not ordered it since.\n\nWeekly cases, this account (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | Moet Hennessy USA | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 0.5 | 0.5 | 15.9 | 12.6 | Labor Day\n2026-09-14 | 1.5 | 0.5 | 18.8 | 17.7 | \n2026-09-21 | 0.5 | 0.5 | 23.5 | 16.2 | \n2026-09-28 | 1.0 | 1.5 | 14.2 | 23.0 | \n2026-10-05 | 2.0 | 1.0 | 25.2 | 22.1 | \n2026-10-12 | 1.0 | 2.0 | 19.4 | 14.7 | \n2026-10-19 | 0.0 | 0.6 | 13.0 | 16.6 | \n2026-10-26 | 2.0 | 1.0 | 19.3 | 19.8 | \n2026-11-02 | 0.0 | 1.4 | 0.0 | 14.9 | \n2026-11-09 | 0.0 | 0.9 | 0.0 | 19.9 | \n2026-11-16 | 0.0 | 0.4 | 0.0 | 15.3 | \n2026-11-23 | 0.0 | 1.4 | 0.0 | 14.6 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in Moet Hennessy USA's main categories here (IMPORTED BRANDIES, TEMPORARY & SPECIALTY PACKAGES), weekly cases:\nweek | Remy Cointreau USA Inc | Campari America\n2026-09-07 | 0.5 | 0.0\n2026-09-14 | 0.0 | 0.0\n2026-09-21 | 0.0 | 0.0\n2026-09-28 | 0.0 | 0.0\n2026-10-05 | 0.0 | 0.0\n2026-10-12 | 0.5 | 0.0\n2026-10-19 | 0.5 | 0.5\n2026-10-26 | 0.0 | 0.0\n2026-11-02 | 0.0 | 0.0\n2026-11-09 | 0.0 | 0.0\n2026-11-16 | 0.0 | 0.0\n2026-11-23 | 0.0 | 0.0"
+ },
+ {
+  "id": "A048",
+  "supplier": "420",
+  "supplier_name": "Moet Hennessy USA",
+  "rule": "lapsed_account",
+  "store": "6140",
+  "county": "Polk",
+  "store_name": "ROYAL FOOD & LIQUOR / DES MOINES",
+  "brief": "Alert: account went quiet. ROYAL FOOD & LIQUOR / DES MOINES, Des Moines (Polk County) ordered Moet Hennessy USA in 10 of the 13 weeks before the last 4 weeks (11.0 cases), and has not ordered it since.\n\nWeekly cases, this account (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | Moet Hennessy USA | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 1.7 | 0.5 | 15.4 | 19.5 | Labor Day\n2026-09-14 | 1.0 | 0.5 | 17.6 | 17.1 | \n2026-09-21 | 0.8 | 0.2 | 19.0 | 12.6 | \n2026-09-28 | 0.3 | 1.0 | 13.6 | 16.8 | \n2026-10-05 | 1.7 | 1.3 | 14.7 | 18.5 | \n2026-10-12 | 0.0 | 0.0 | 14.5 | 0.0 | \n2026-10-19 | 1.1 | 1.5 | 17.4 | 16.8 | \n2026-10-26 | 1.5 | 0.0 | 20.8 | 13.2 | \n2026-11-02 | 0.0 | 0.7 | 14.4 | 15.1 | \n2026-11-09 | 0.0 | 1.1 | 0.0 | 8.8 | \n2026-11-16 | 0.0 | 0.8 | 0.0 | 18.2 | \n2026-11-23 | 0.0 | 0.0 | 0.0 | 10.6 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in Moet Hennessy USA's main categories here (IMPORTED BRANDIES, TEMPORARY & SPECIALTY PACKAGES), weekly cases:\nweek | Remy Cointreau USA Inc | Campari America | Park Street Imports\n2026-09-07 | 0.0 | 0.0 | 0.0\n2026-09-14 | 0.0 | 0.2 | 0.0\n2026-09-21 | 0.0 | 0.0 | 0.0\n2026-09-28 | 0.1 | 0.0 | 0.0\n2026-10-05 | 0.2 | 0.0 | 0.0\n2026-10-12 | 0.0 | 0.2 | 0.0\n2026-10-19 | 0.2 | 0.0 | 0.0\n2026-10-26 | 0.1 | 0.0 | 0.0\n2026-11-02 | 0.1 | 0.2 | 0.0\n2026-11-09 | 0.0 | 0.0 | 0.0\n2026-11-16 | 0.0 | 0.0 | 0.0\n2026-11-23 | 0.0 | 0.0 | 0.0"
+ },
+ {
+  "id": "A049",
+  "supplier": "420",
+  "supplier_name": "Moet Hennessy USA",
+  "rule": "lapsed_account",
+  "store": "010593",
+  "county": "Linn",
+  "store_name": "QUICK MART / HIAWATHA",
+  "brief": "Alert: account went quiet. QUICK MART / HIAWATHA, Hiawatha (Linn County) ordered Moet Hennessy USA in 7 of the 13 weeks before the last 4 weeks (10.4 cases), and has not ordered it since.\n\nWeekly cases, this account (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | Moet Hennessy USA | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 0.0 | 0.5 | 36.9 | 19.0 | Labor Day\n2026-09-14 | 0.0 | 0.5 | 21.2 | 21.9 | \n2026-09-21 | 2.6 | 0.5 | 31.2 | 17.3 | \n2026-09-28 | 0.0 | 0.0 | 17.9 | 9.4 | \n2026-10-05 | 0.0 | 0.5 | 16.9 | 14.3 | \n2026-10-12 | 0.0 | 1.6 | 24.4 | 17.0 | \n2026-10-19 | 1.5 | 0.5 | 24.9 | 21.6 | \n2026-10-26 | 1.6 | 0.5 | 22.2 | 16.1 | \n2026-11-02 | 0.0 | 0.0 | 0.0 | 27.9 | \n2026-11-09 | 0.0 | 1.9 | 0.0 | 20.0 | \n2026-11-16 | 0.0 | 0.0 | 0.0 | 20.1 | \n2026-11-23 | 0.0 | 0.9 | 0.0 | 18.7 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in Moet Hennessy USA's main categories here (IMPORTED BRANDIES), weekly cases:\nnone order these categories here"
+ },
+ {
+  "id": "A050",
+  "supplier": "420",
+  "supplier_name": "Moet Hennessy USA",
+  "rule": "lapsed_account",
+  "store": "010350",
+  "county": "Muscatine",
+  "store_name": "SUPER SAVER LIQUOR / MUSCATINE",
+  "brief": "Alert: account went quiet. SUPER SAVER LIQUOR / MUSCATINE, Muscatine (Muscatine County) ordered Moet Hennessy USA in 6 of the 13 weeks before the last 4 weeks (8.1 cases), and has not ordered it since.\n\nWeekly cases, this account (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | Moet Hennessy USA | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 0.0 | 0.0 | 5.0 | 10.0 | Labor Day\n2026-09-14 | 2.0 | 0.5 | 14.3 | 12.9 | \n2026-09-21 | 0.0 | 0.0 | 8.2 | 11.7 | \n2026-09-28 | 1.5 | 1.0 | 10.6 | 10.0 | \n2026-10-05 | 0.0 | 0.5 | 6.8 | 13.0 | \n2026-10-12 | 0.0 | 1.0 | 7.4 | 14.0 | \n2026-10-19 | 0.5 | 1.0 | 8.5 | 16.8 | \n2026-10-26 | 1.5 | 0.5 | 3.7 | 13.7 | \n2026-11-02 | 0.0 | 0.0 | 0.0 | 5.9 | \n2026-11-09 | 0.0 | 0.0 | 13.1 | 12.3 | \n2026-11-16 | 0.0 | 1.4 | 0.0 | 13.4 | \n2026-11-23 | 0.0 | 1.4 | 0.0 | 17.0 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in Moet Hennessy USA's main categories here (IMPORTED BRANDIES), weekly cases:\nnone order these categories here"
+ },
+ {
+  "id": "A051",
+  "supplier": "420",
+  "supplier_name": "Moet Hennessy USA",
+  "rule": "lapsed_account",
+  "store": "4186",
+  "county": "Polk",
+  "store_name": "H AND A MINI MART /BP",
+  "brief": "Alert: account went quiet. H AND A MINI MART /BP, Des Moines (Polk County) ordered Moet Hennessy USA in 9 of the 13 weeks before the last 4 weeks (5.7 cases), and has not ordered it since.\n\nWeekly cases, this account (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | Moet Hennessy USA | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 0.5 | 2.0 | 10.7 | 9.2 | Labor Day\n2026-09-14 | 0.0 | 0.0 | 14.9 | 22.5 | \n2026-09-21 | 0.5 | 0.0 | 8.7 | 16.1 | \n2026-09-28 | 1.0 | 0.0 | 4.6 | 13.5 | \n2026-10-05 | 0.5 | 0.0 | 10.1 | 10.5 | \n2026-10-12 | 0.0 | 0.0 | 8.3 | 11.8 | \n2026-10-19 | 0.5 | 0.0 | 8.3 | 12.9 | \n2026-10-26 | 2.1 | 0.0 | 11.7 | 10.1 | \n2026-11-02 | 0.0 | 0.4 | 27.5 | 8.6 | \n2026-11-09 | 0.0 | 0.0 | 11.8 | 15.3 | \n2026-11-16 | 0.0 | 0.9 | 28.6 | 10.8 | \n2026-11-23 | 0.0 | 0.0 | 11.8 | 6.3 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in Moet Hennessy USA's main categories here (IMPORTED BRANDIES, TEMPORARY & SPECIALTY PACKAGES), weekly cases:\nweek | Campari America | McCormick Distilling Co | Park Street Imports\n2026-09-07 | 0.0 | 0.0 | 0.0\n2026-09-14 | 0.0 | 0.1 | 0.0\n2026-09-21 | 0.0 | 0.0 | 0.1\n2026-09-28 | 0.0 | 0.0 | 0.0\n2026-10-05 | 0.0 | 0.0 | 0.0\n2026-10-12 | 0.0 | 0.0 | 0.0\n2026-10-19 | 0.2 | 0.0 | 0.0\n2026-10-26 | 0.0 | 0.0 | 0.0\n2026-11-02 | 0.0 | 0.0 | 0.0\n2026-11-09 | 0.0 | 0.0 | 0.0\n2026-11-16 | 0.0 | 0.0 | 0.0\n2026-11-23 | 0.0 | 0.0 | 0.0"
+ },
+ {
+  "id": "A052",
+  "supplier": "420",
+  "supplier_name": "Moet Hennessy USA",
+  "rule": "lapsed_account",
+  "store": "5434",
+  "county": "Des Moines",
+  "store_name": "MK MINIMART, INC",
+  "brief": "Alert: account went quiet. MK MINIMART, INC, West Burlington (Des Moines County) ordered Moet Hennessy USA in 8 of the 13 weeks before the last 4 weeks (4.2 cases), and has not ordered it since.\n\nWeekly cases, this account (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | Moet Hennessy USA | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 0.0 | 0.0 | 0.0 | 5.0 | Labor Day\n2026-09-14 | 0.0 | 0.0 | 16.1 | 7.0 | \n2026-09-21 | 1.0 | 0.0 | 11.3 | 4.8 | \n2026-09-28 | 0.0 | 0.0 | 5.1 | 9.2 | \n2026-10-05 | 0.5 | 0.0 | 6.7 | 10.8 | \n2026-10-12 | 0.0 | 0.5 | 9.0 | 7.5 | \n2026-10-19 | 1.0 | 0.0 | 6.2 | 12.2 | \n2026-10-26 | 0.0 | 0.0 | 9.6 | 12.8 | \n2026-11-02 | 0.0 | 0.4 | 5.2 | 5.4 | \n2026-11-09 | 0.0 | 0.0 | 11.1 | 8.9 | \n2026-11-16 | 0.0 | 0.0 | 6.2 | 9.6 | \n2026-11-23 | 0.0 | 0.9 | 8.1 | 6.6 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in Moet Hennessy USA's main categories here (IMPORTED BRANDIES), weekly cases:\nweek | Infinium Spirits | Remy Cointreau USA Inc\n2026-09-07 | 0.0 | 0.0\n2026-09-14 | 0.0 | 0.0\n2026-09-21 | 0.0 | 0.0\n2026-09-28 | 0.0 | 0.0\n2026-10-05 | 0.0 | 0.0\n2026-10-12 | 0.0 | 0.0\n2026-10-19 | 0.0 | 0.5\n2026-10-26 | 0.0 | 0.0\n2026-11-02 | 0.5 | 0.0\n2026-11-09 | 0.5 | 0.0\n2026-11-16 | 0.9 | 0.0\n2026-11-23 | 0.0 | 0.1"
+ },
+ {
+  "id": "A053",
+  "supplier": "420",
+  "supplier_name": "Moet Hennessy USA",
+  "rule": "territory_drop",
+  "store": null,
+  "county": "Pottawattamie",
+  "store_name": null,
+  "brief": "Alert: territory drop. Moet Hennessy USA cases in Pottawattamie County averaged 5.3 a week over the last 4 weeks, 44% under the 9.5 a week of the 8 weeks before.\n\nWeekly cases, Pottawattamie County (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | Moet Hennessy USA | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 4.6 | 11.2 | 1,087.7 | 1,203.3 | Labor Day\n2026-09-14 | 8.2 | 12.3 | 1,848.8 | 1,568.5 | \n2026-09-21 | 4.8 | 3.8 | 1,342.0 | 1,582.4 | \n2026-09-28 | 7.0 | 7.2 | 1,273.5 | 1,695.0 | \n2026-10-05 | 5.5 | 4.4 | 1,686.5 | 1,694.2 | \n2026-10-12 | 29.8 | 10.4 | 1,930.9 | 1,321.5 | \n2026-10-19 | 12.1 | 2.7 | 1,996.8 | 1,320.7 | \n2026-10-26 | 3.8 | 7.9 | 1,450.7 | 1,956.2 | \n2026-11-02 | 11.0 | 5.9 | 2,182.1 | 2,088.1 | \n2026-11-09 | 4.5 | 7.0 | 1,352.2 | 1,840.4 | \n2026-11-16 | 3.9 | 5.9 | 1,607.1 | 1,585.4 | \n2026-11-23 | 2.0 | 7.0 | 1,101.2 | 1,163.1 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in Moet Hennessy USA's main categories here (IMPORTED BRANDIES, TEMPORARY & SPECIALTY PACKAGES), weekly cases:\nweek | Remy Cointreau USA Inc | Mast-Jagermeister US, Inc | Campari America\n2026-09-07 | 1.0 | 0.0 | 0.3\n2026-09-14 | 2.1 | 2.8 | 0.4\n2026-09-21 | 0.2 | 0.0 | 1.6\n2026-09-28 | 1.5 | 0.0 | 0.0\n2026-10-05 | 0.5 | 1.0 | 3.0\n2026-10-12 | 0.8 | 1.0 | 1.0\n2026-10-19 | 0.4 | 0.0 | 0.5\n2026-10-26 | 0.2 | 0.5 | 0.2\n2026-11-02 | 2.1 | 0.0 | 0.5\n2026-11-09 | 0.8 | 0.0 | 0.5\n2026-11-16 | 2.0 | 0.5 | 0.6\n2026-11-23 | 0.0 | 5.0 | 0.0"
+ },
+ {
+  "id": "A054",
+  "supplier": "619",
+  "supplier_name": "Campari America",
+  "rule": "lapsed_account",
+  "store": "3563",
+  "county": "Muscatine",
+  "store_name": "WAL-MART 0559 / MUSCATINE",
+  "brief": "Alert: account went quiet. WAL-MART 0559 / MUSCATINE, Muscatine (Muscatine County) ordered Campari America in 7 of the 13 weeks before the last 4 weeks (8.8 cases), and has not ordered it since.\n\nWeekly cases, this account (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | Campari America | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 0.0 | 0.0 | 31.8 | 45.8 | Labor Day\n2026-09-14 | 1.0 | 0.0 | 52.7 | 45.8 | \n2026-09-21 | 0.0 | 0.0 | 42.3 | 58.0 | \n2026-09-28 | 0.0 | 0.0 | 29.8 | 37.3 | \n2026-10-05 | 0.0 | 0.0 | 32.5 | 49.9 | \n2026-10-12 | 1.2 | 0.0 | 43.8 | 46.0 | \n2026-10-19 | 1.2 | 0.0 | 62.9 | 81.3 | \n2026-10-26 | 0.0 | 2.2 | 40.8 | 40.9 | \n2026-11-02 | 0.0 | 0.0 | 40.4 | 54.0 | \n2026-11-09 | 0.0 | 0.0 | 47.5 | 41.2 | \n2026-11-16 | 0.0 | 1.0 | 44.8 | 26.1 | \n2026-11-23 | 0.0 | 0.0 | 63.3 | 40.8 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in Campari America's main categories here (STRAIGHT BOURBON WHISKIES, 100% AGAVE TEQUILA), weekly cases:\nweek | Mast-Jagermeister US, Inc | Intercontinental Packaging Company/Prestige Beverage Group\n2026-09-07 | 0.0 | 0.0\n2026-09-14 | 0.0 | 0.0\n2026-09-21 | 0.0 | 0.0\n2026-09-28 | 0.5 | 0.0\n2026-10-05 | 0.0 | 0.0\n2026-10-12 | 0.0 | 0.0\n2026-10-19 | 0.0 | 0.0\n2026-10-26 | 0.0 | 0.0\n2026-11-02 | 0.0 | 0.0\n2026-11-09 | 0.5 | 0.0\n2026-11-16 | 0.0 | 1.0\n2026-11-23 | 0.0 | 0.0"
+ },
+ {
+  "id": "A055",
+  "supplier": "619",
+  "supplier_name": "Campari America",
+  "rule": "lapsed_account",
+  "store": "3622",
+  "county": "Dickinson",
+  "store_name": "WAL-MART 1415 / SPIRIT LAKE",
+  "brief": "Alert: account went quiet. WAL-MART 1415 / SPIRIT LAKE, Spirit Lake (Dickinson County) ordered Campari America in 6 of the 13 weeks before the last 4 weeks (6.5 cases), and has not ordered it since.\n\nWeekly cases, this account (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | Campari America | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 0.0 | 0.0 | 77.5 | 55.6 | Labor Day\n2026-09-14 | 1.0 | 0.0 | 77.7 | 79.9 | \n2026-09-21 | 0.0 | 0.0 | 58.9 | 58.6 | \n2026-09-28 | 1.2 | 1.2 | 53.5 | 77.7 | \n2026-10-05 | 0.0 | 0.0 | 53.1 | 59.0 | \n2026-10-12 | 0.0 | 0.0 | 33.5 | 62.8 | \n2026-10-19 | 0.0 | 0.0 | 54.6 | 62.2 | \n2026-10-26 | 0.0 | 2.3 | 33.2 | 80.2 | \n2026-11-02 | 0.0 | 1.0 | 120.3 | 65.9 | \n2026-11-09 | 0.0 | 0.0 | 41.2 | 70.2 | \n2026-11-16 | 0.0 | 0.0 | 80.8 | 40.0 | \n2026-11-23 | 0.0 | 1.1 | 52.6 | 67.0 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in Campari America's main categories here (AMERICAN VODKAS, STRAIGHT BOURBON WHISKIES), weekly cases:\nweek | Blue Ox Spirits, Inc | Laird & Company | USDP / United States Distilled Products Co\n2026-09-07 | 1.2 | 1.2 | 0.0\n2026-09-14 | 1.2 | 0.0 | 0.0\n2026-09-21 | 1.2 | 1.2 | 0.0\n2026-09-28 | 0.0 | 1.2 | 0.0\n2026-10-05 | 2.3 | 1.2 | 1.2\n2026-10-12 | 0.0 | 0.0 | 0.0\n2026-10-19 | 1.2 | 0.0 | 1.2\n2026-10-26 | 0.0 | 0.0 | 0.0\n2026-11-02 | 2.3 | 1.2 | 1.2\n2026-11-09 | 0.0 | 0.0 | 0.0\n2026-11-16 | 2.3 | 1.2 | 2.3\n2026-11-23 | 0.0 | 0.0 | 0.0"
+ },
+ {
+  "id": "A056",
+  "supplier": "619",
+  "supplier_name": "Campari America",
+  "rule": "lapsed_account",
+  "store": "010201",
+  "county": "Dallas",
+  "store_name": "WORLD LIQUOR & TOBACCO PLUS VAPORS / ADEL",
+  "brief": "Alert: account went quiet. WORLD LIQUOR & TOBACCO PLUS VAPORS / ADEL, Adel (Dallas County) ordered Campari America in 8 of the 13 weeks before the last 4 weeks (3.8 cases), and has not ordered it since.\n\nWeekly cases, this account (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | Campari America | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 0.2 | 0.2 | 25.4 | 30.2 | Labor Day\n2026-09-14 | 0.0 | 0.0 | 28.3 | 21.1 | \n2026-09-21 | 0.2 | 0.0 | 23.6 | 20.8 | \n2026-09-28 | 0.0 | 0.2 | 19.3 | 35.1 | \n2026-10-05 | 0.1 | 0.2 | 22.4 | 31.6 | \n2026-10-12 | 1.0 | 0.0 | 21.6 | 32.9 | \n2026-10-19 | 1.2 | 0.0 | 22.1 | 25.2 | \n2026-10-26 | 0.3 | 0.0 | 20.0 | 27.4 | \n2026-11-02 | 0.0 | 0.2 | 23.2 | 17.0 | \n2026-11-09 | 0.0 | 0.1 | 19.5 | 25.4 | \n2026-11-16 | 0.0 | 0.0 | 22.7 | 18.7 | \n2026-11-23 | 0.0 | 0.0 | 32.2 | 0.0 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in Campari America's main categories here (STRAIGHT BOURBON WHISKIES, 100% AGAVE TEQUILA), weekly cases:\nweek | E & J Gallo Winery | Park Street Imports | Mast-Jagermeister US, Inc\n2026-09-07 | 0.0 | 0.0 | 0.0\n2026-09-14 | 0.0 | 0.0 | 0.0\n2026-09-21 | 0.0 | 0.0 | 0.0\n2026-09-28 | 1.0 | 0.3 | 0.0\n2026-10-05 | 0.0 | 0.0 | 0.0\n2026-10-12 | 0.0 | 0.0 | 0.0\n2026-10-19 | 0.0 | 0.0 | 0.0\n2026-10-26 | 0.0 | 0.0 | 0.0\n2026-11-02 | 0.0 | 0.0 | 0.2\n2026-11-09 | 0.2 | 0.0 | 0.0\n2026-11-16 | 0.0 | 0.0 | 0.0\n2026-11-23 | 0.0 | 0.0 | 0.0"
+ },
+ {
+  "id": "A057",
+  "supplier": "619",
+  "supplier_name": "Campari America",
+  "rule": "lapsed_account",
+  "store": "010680",
+  "county": "Jasper",
+  "store_name": "PIT STOP LIQUOR / NEWTON",
+  "brief": "Alert: account went quiet. PIT STOP LIQUOR / NEWTON, Newton (Jasper County) ordered Campari America in 6 of the 13 weeks before the last 4 weeks (2.6 cases), and has not ordered it since.\n\nWeekly cases, this account (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | Campari America | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 1.0 | 0.0 | 15.8 | 0.0 | Labor Day\n2026-09-14 | 0.0 | 0.0 | 12.8 | 0.0 | \n2026-09-21 | 0.2 | 0.0 | 19.8 | 0.0 | \n2026-09-28 | 1.0 | 0.0 | 19.4 | 0.0 | \n2026-10-05 | 0.0 | 0.1 | 14.7 | 43.1 | \n2026-10-12 | 0.2 | 0.3 | 18.2 | 65.9 | \n2026-10-19 | 0.0 | 0.4 | 17.4 | 52.2 | \n2026-10-26 | 0.0 | 0.0 | 20.2 | 23.9 | \n2026-11-02 | 0.0 | 0.1 | 13.5 | 47.1 | \n2026-11-09 | 0.0 | 0.0 | 15.1 | 26.7 | \n2026-11-16 | 0.0 | 0.1 | 12.2 | 14.8 | \n2026-11-23 | 0.0 | 0.3 | 5.7 | 25.6 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in Campari America's main categories here (AMERICAN CORDIALS & LIQUEUR, STRAIGHT BOURBON WHISKIES), weekly cases:\nweek | Infinium Spirits | McCormick Distilling Co | Intercontinental Packaging Company/Prestige Beverage Group\n2026-09-07 | 0.0 | 0.0 | 0.0\n2026-09-14 | 0.0 | 0.0 | 0.1\n2026-09-21 | 0.0 | 0.0 | 0.0\n2026-09-28 | 0.0 | 0.0 | 0.0\n2026-10-05 | 0.0 | 0.0 | 0.0\n2026-10-12 | 0.0 | 0.0 | 0.0\n2026-10-19 | 0.0 | 0.0 | 0.0\n2026-10-26 | 0.1 | 0.0 | 0.0\n2026-11-02 | 0.0 | 0.0 | 0.0\n2026-11-09 | 0.0 | 0.0 | 0.0\n2026-11-16 | 0.0 | 0.0 | 0.0\n2026-11-23 | 0.0 | 0.1 | 0.0"
+ },
+ {
+  "id": "A058",
+  "supplier": "619",
+  "supplier_name": "Campari America",
+  "rule": "territory_drop",
+  "store": null,
+  "county": "Pottawattamie",
+  "store_name": null,
+  "brief": "Alert: territory drop. Campari America cases in Pottawattamie County averaged 8.6 a week over the last 4 weeks, 51% under the 17.7 a week of the 8 weeks before.\n\nWeekly cases, Pottawattamie County (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | Campari America | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 1.4 | 12.1 | 1,087.7 | 1,203.3 | Labor Day\n2026-09-14 | 22.9 | 14.4 | 1,848.8 | 1,568.5 | \n2026-09-21 | 19.1 | 17.1 | 1,342.0 | 1,582.4 | \n2026-09-28 | 13.1 | 8.9 | 1,273.5 | 1,695.0 | \n2026-10-05 | 28.4 | 18.2 | 1,686.5 | 1,694.2 | \n2026-10-12 | 5.5 | 15.5 | 1,930.9 | 1,321.5 | \n2026-10-19 | 33.0 | 9.2 | 1,996.8 | 1,320.7 | \n2026-10-26 | 18.0 | 43.7 | 1,450.7 | 1,956.2 | \n2026-11-02 | 14.8 | 32.3 | 2,182.1 | 2,088.1 | \n2026-11-09 | 5.3 | 8.4 | 1,352.2 | 1,840.4 | \n2026-11-16 | 10.5 | 19.1 | 1,607.1 | 1,585.4 | \n2026-11-23 | 3.8 | 2.9 | 1,101.2 | 1,163.1 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in Campari America's main categories here (100% AGAVE TEQUILA, STRAIGHT BOURBON WHISKIES), weekly cases:\nweek | Mast-Jagermeister US, Inc | Intercontinental Packaging Company/Prestige Beverage Group | E & J Gallo Winery\n2026-09-07 | 2.5 | 0.0 | 0.0\n2026-09-14 | 2.7 | 0.0 | 0.2\n2026-09-21 | 3.3 | 0.0 | 0.5\n2026-09-28 | 2.0 | 0.0 | 1.0\n2026-10-05 | 5.6 | 0.0 | 2.7\n2026-10-12 | 1.8 | 0.0 | 1.5\n2026-10-19 | 3.2 | 0.0 | 2.5\n2026-10-26 | 3.3 | 0.0 | 2.5\n2026-11-02 | 1.5 | 0.0 | 1.7\n2026-11-09 | 4.5 | 0.0 | 2.5\n2026-11-16 | 1.3 | 20.5 | 2.7\n2026-11-23 | 3.8 | 0.0 | 2.2"
+ },
+ {
+  "id": "A059",
+  "supplier": "772",
+  "supplier_name": "Intercontinental Packaging Company/Prestige Beverage Group",
+  "rule": "lapsed_account",
+  "store": "2595",
+  "county": "Crawford",
+  "store_name": "HY-VEE WINE AND SPIRITS / DENISON",
+  "brief": "Alert: account went quiet. HY-VEE WINE AND SPIRITS / DENISON, Denison (Crawford County) ordered Intercontinental Packaging Company/Prestige Beverage Group in 8 of the 13 weeks before the last 4 weeks (5.7 cases), and has not ordered it since.\n\nWeekly cases, this account (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | Intercontinental Packaging Company/Prestige Beverage Group | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 0.0 | 2.3 | 171.0 | 58.5 | Labor Day\n2026-09-14 | 0.0 | 0.0 | 26.1 | 34.9 | \n2026-09-21 | 0.0 | 0.0 | 16.4 | 119.6 | \n2026-09-28 | 0.0 | 0.0 | 31.7 | 91.4 | \n2026-10-05 | 1.2 | 0.0 | 27.2 | 40.0 | \n2026-10-12 | 1.0 | 0.0 | 118.8 | 272.2 | \n2026-10-19 | 0.0 | 0.2 | 165.2 | 31.5 | \n2026-10-26 | 1.3 | 1.5 | 157.3 | 102.1 | \n2026-11-02 | 0.0 | 1.0 | 20.1 | 153.4 | \n2026-11-09 | 0.0 | 0.0 | 18.2 | 48.7 | \n2026-11-16 | 0.0 | 0.0 | 36.6 | 165.4 | \n2026-11-23 | 0.0 | 0.0 | 16.6 | 90.4 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in Intercontinental Packaging Company/Prestige Beverage Group's main categories here (CANADIAN WHISKIES, AMERICAN FLAVORED VODKA), weekly cases:\nweek | Park Street Imports | USDP / United States Distilled Products Co | E & J Gallo Winery\n2026-09-07 | 2.0 | 0.0 | 0.0\n2026-09-14 | 0.0 | 0.0 | 0.0\n2026-09-21 | 0.0 | 1.2 | 0.0\n2026-09-28 | 0.0 | 0.0 | 0.0\n2026-10-05 | 0.0 | 0.0 | 0.0\n2026-10-12 | 1.0 | 0.0 | 0.0\n2026-10-19 | 1.0 | 0.0 | 0.0\n2026-10-26 | 0.0 | 0.0 | 0.0\n2026-11-02 | 0.0 | 0.0 | 0.0\n2026-11-09 | 0.0 | 0.0 | 0.0\n2026-11-16 | 1.0 | 1.2 | 0.0\n2026-11-23 | 1.0 | 0.0 | 0.0"
+ },
+ {
+  "id": "A060",
+  "supplier": "772",
+  "supplier_name": "Intercontinental Packaging Company/Prestige Beverage Group",
+  "rule": "lapsed_account",
+  "store": "2606",
+  "county": "Humboldt",
+  "store_name": "HY-VEE WINE AND SPIRITS / HUMBOLDT",
+  "brief": "Alert: account went quiet. HY-VEE WINE AND SPIRITS / HUMBOLDT, Humboldt (Humboldt County) ordered Intercontinental Packaging Company/Prestige Beverage Group in 6 of the 13 weeks before the last 4 weeks (5.2 cases), and has not ordered it since.\n\nWeekly cases, this account (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | Intercontinental Packaging Company/Prestige Beverage Group | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 0.0 | 0.0 | 38.8 | 46.1 | Labor Day\n2026-09-14 | 0.0 | 0.0 | 311.7 | 47.4 | \n2026-09-21 | 1.0 | 2.2 | 223.1 | 145.0 | \n2026-09-28 | 0.6 | 0.0 | 46.4 | 160.9 | \n2026-10-05 | 0.0 | 0.0 | 1.4 | 132.9 | \n2026-10-12 | 1.2 | 0.0 | 286.2 | 122.3 | \n2026-10-19 | 0.0 | 0.0 | 473.4 | 201.6 | \n2026-10-26 | 2.3 | 0.0 | 174.0 | 48.2 | \n2026-11-02 | 0.0 | 2.3 | 9.4 | 205.2 | \n2026-11-09 | 0.0 | 0.0 | 168.4 | 292.8 | \n2026-11-16 | 0.0 | 0.0 | 69.3 | 59.8 | \n2026-11-23 | 0.0 | 2.2 | 12.4 | 383.6 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in Intercontinental Packaging Company/Prestige Beverage Group's main categories here (AMERICAN FLAVORED VODKA, CANADIAN WHISKIES), weekly cases:\nweek | USDP / United States Distilled Products Co | Park Street Imports | Campari America\n2026-09-07 | 1.3 | 2.0 | 0.0\n2026-09-14 | 6.8 | 0.0 | 0.0\n2026-09-21 | 0.0 | 0.0 | 0.0\n2026-09-28 | 0.0 | 1.0 | 1.0\n2026-10-05 | 0.0 | 0.0 | 0.0\n2026-10-12 | 0.0 | 0.0 | 0.0\n2026-10-19 | 7.0 | 3.0 | 0.0\n2026-10-26 | 0.0 | 0.0 | 1.0\n2026-11-02 | 0.0 | 0.0 | 0.0\n2026-11-09 | 0.0 | 0.0 | 0.0\n2026-11-16 | 0.0 | 5.0 | 0.0\n2026-11-23 | 0.0 | 0.0 | 0.0"
+ },
+ {
+  "id": "A061",
+  "supplier": "772",
+  "supplier_name": "Intercontinental Packaging Company/Prestige Beverage Group",
+  "rule": "lapsed_account",
+  "store": "5293",
+  "county": "Dickinson",
+  "store_name": "THE BOONEDOCKS",
+  "brief": "Alert: account went quiet. THE BOONEDOCKS, Arnolds Park (Dickinson County) ordered Intercontinental Packaging Company/Prestige Beverage Group in 6 of the 13 weeks before the last 4 weeks (4.3 cases), and has not ordered it since.\n\nWeekly cases, this account (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | Intercontinental Packaging Company/Prestige Beverage Group | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 0.0 | 0.0 | 32.7 | 20.6 | Labor Day\n2026-09-14 | 1.6 | 0.0 | 37.4 | 39.8 | \n2026-09-21 | 0.0 | 0.7 | 30.2 | 46.7 | \n2026-09-28 | 0.0 | 0.0 | 49.0 | 43.3 | \n2026-10-05 | 0.0 | 0.0 | 34.8 | 41.9 | \n2026-10-12 | 0.0 | 0.0 | 21.3 | 21.6 | \n2026-10-19 | 0.0 | 0.0 | 29.6 | 39.2 | \n2026-10-26 | 0.0 | 0.0 | 51.9 | 44.3 | \n2026-11-02 | 0.0 | 0.0 | 26.6 | 23.3 | \n2026-11-09 | 0.0 | 0.0 | 17.0 | 29.8 | \n2026-11-16 | 0.0 | 0.0 | 38.1 | 39.6 | \n2026-11-23 | 0.0 | 0.0 | 45.5 | 35.7 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in Intercontinental Packaging Company/Prestige Beverage Group's main categories here (CANADIAN WHISKIES, IMPORTED CORDIALS & LIQUEUR), weekly cases:\nweek | Campari America | Mast-Jagermeister US, Inc | Park Street Imports\n2026-09-07 | 0.4 | 0.0 | 0.1\n2026-09-14 | 0.1 | 0.0 | 0.0\n2026-09-21 | 0.2 | 0.0 | 0.0\n2026-09-28 | 0.1 | 0.2 | 0.0\n2026-10-05 | 0.0 | 0.0 | 0.0\n2026-10-12 | 0.0 | 0.0 | 0.0\n2026-10-19 | 0.1 | 0.0 | 0.0\n2026-10-26 | 0.1 | 0.0 | 0.0\n2026-11-02 | 0.0 | 0.1 | 0.0\n2026-11-09 | 0.0 | 0.2 | 0.0\n2026-11-16 | 0.0 | 0.1 | 0.0\n2026-11-23 | 0.0 | 0.0 | 0.0"
+ },
+ {
+  "id": "A062",
+  "supplier": "772",
+  "supplier_name": "Intercontinental Packaging Company/Prestige Beverage Group",
+  "rule": "lapsed_account",
+  "store": "010199",
+  "county": "Clayton",
+  "store_name": "ELKADER PIT STOP / ELKADER",
+  "brief": "Alert: account went quiet. ELKADER PIT STOP / ELKADER, Elkader (Clayton County) ordered Intercontinental Packaging Company/Prestige Beverage Group in 11 of the 13 weeks before the last 4 weeks (0.5 cases), and has not ordered it since.\n\nWeekly cases, this account (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | Intercontinental Packaging Company/Prestige Beverage Group | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 0.0 | 0.0 | 9.6 | 9.0 | Labor Day\n2026-09-14 | 0.0 | 0.0 | 10.5 | 7.9 | \n2026-09-21 | 0.0 | 0.0 | 12.7 | 8.8 | \n2026-09-28 | 0.0 | 0.0 | 12.3 | 9.4 | \n2026-10-05 | 0.0 | 0.0 | 13.7 | 7.4 | \n2026-10-12 | 0.0 | 0.0 | 6.1 | 8.8 | \n2026-10-19 | 0.0 | 0.0 | 10.2 | 10.5 | \n2026-10-26 | 0.1 | 0.0 | 14.2 | 5.5 | \n2026-11-02 | 0.0 | 0.0 | 6.5 | 13.0 | \n2026-11-09 | 0.0 | 0.0 | 8.7 | 7.1 | \n2026-11-16 | 0.0 | 0.0 | -0.1 | 6.9 | \n2026-11-23 | 0.0 | 0.0 | 11.0 | 13.4 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in Intercontinental Packaging Company/Prestige Beverage Group's main categories here (AMERICAN CORDIALS & LIQUEUR, AMERICAN FLAVORED VODKA), weekly cases:\nweek | Blue Ox Spirits, Inc | USDP / United States Distilled Products Co | E & J Gallo Winery\n2026-09-07 | 0.3 | 0.0 | 0.0\n2026-09-14 | 0.0 | 0.0 | 0.0\n2026-09-21 | 0.0 | 0.0 | 0.0\n2026-09-28 | 0.0 | 0.2 | 0.0\n2026-10-05 | 0.0 | 0.7 | 0.0\n2026-10-12 | 0.0 | 0.0 | 0.0\n2026-10-19 | 1.0 | 0.0 | 0.0\n2026-10-26 | 0.0 | 0.0 | 0.0\n2026-11-02 | 0.0 | 0.0 | 0.0\n2026-11-09 | 0.0 | 0.0 | 0.0\n2026-11-16 | 0.0 | 0.0 | 0.0\n2026-11-23 | 0.0 | 0.0 | 0.0"
+ },
+ {
+  "id": "A063",
+  "supplier": "772",
+  "supplier_name": "Intercontinental Packaging Company/Prestige Beverage Group",
+  "rule": "territory_drop",
+  "store": null,
+  "county": "Polk",
+  "store_name": null,
+  "brief": "Alert: territory drop. Intercontinental Packaging Company/Prestige Beverage Group cases in Polk County averaged 32.3 a week over the last 4 weeks, 30% under the 45.9 a week of the 8 weeks before.\n\nWeekly cases, Polk County (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | Intercontinental Packaging Company/Prestige Beverage Group | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 15.8 | 26.3 | 8,834.3 | 8,104.4 | Labor Day\n2026-09-14 | 81.7 | 78.6 | 10,172.6 | 9,278.4 | \n2026-09-21 | 79.8 | 70.2 | 9,977.9 | 11,531.2 | \n2026-09-28 | 53.1 | 71.0 | 11,713.7 | 10,285.7 | \n2026-10-05 | 32.0 | 38.3 | 11,528.4 | 13,971.5 | \n2026-10-12 | 32.6 | 21.8 | 10,682.9 | 10,006.9 | \n2026-10-19 | 48.9 | 22.7 | 11,605.7 | 8,910.4 | \n2026-10-26 | 23.5 | 28.0 | 10,808.5 | 10,886.5 | \n2026-11-02 | 53.5 | 33.8 | 10,640.4 | 11,274.3 | \n2026-11-09 | 28.6 | 23.9 | 8,854.2 | 8,515.9 | \n2026-11-16 | 28.2 | 19.1 | 10,912.3 | 10,788.3 | \n2026-11-23 | 18.8 | 17.8 | 9,668.5 | 8,342.0 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in Intercontinental Packaging Company/Prestige Beverage Group's main categories here (CANADIAN WHISKIES, IMPORTED CORDIALS & LIQUEUR), weekly cases:\nweek | Mast-Jagermeister US, Inc | Campari America | Remy Cointreau USA Inc\n2026-09-07 | 43.1 | 51.6 | 13.3\n2026-09-14 | 57.4 | 31.0 | 78.4\n2026-09-21 | 38.4 | 19.6 | 19.6\n2026-09-28 | 108.7 | 36.8 | 20.3\n2026-10-05 | 41.2 | 36.2 | 5.6\n2026-10-12 | 82.0 | 12.2 | 20.3\n2026-10-19 | 76.3 | 28.3 | 9.5\n2026-10-26 | 44.6 | 29.1 | 7.1\n2026-11-02 | 37.6 | 32.1 | 32.8\n2026-11-09 | 50.0 | 42.0 | 6.3\n2026-11-16 | 42.0 | 36.9 | 40.0\n2026-11-23 | 23.8 | 32.1 | 8.0"
+ },
+ {
+  "id": "A064",
+  "supplier": "772",
+  "supplier_name": "Intercontinental Packaging Company/Prestige Beverage Group",
+  "rule": "territory_drop",
+  "store": null,
+  "county": "Sioux",
+  "store_name": null,
+  "brief": "Alert: territory drop. Intercontinental Packaging Company/Prestige Beverage Group cases in Sioux County averaged 8.5 a week over the last 4 weeks, 50% under the 17.0 a week of the 8 weeks before.\n\nWeekly cases, Sioux County (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | Intercontinental Packaging Company/Prestige Beverage Group | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 64.2 | 1.3 | 246.1 | 358.5 | Labor Day\n2026-09-14 | 11.7 | 1.9 | 270.6 | 266.8 | \n2026-09-21 | 5.7 | 4.5 | 370.7 | 303.6 | \n2026-09-28 | 2.3 | 7.8 | 347.3 | 199.2 | \n2026-10-05 | 8.8 | 36.9 | 392.5 | 673.2 | \n2026-10-12 | 2.3 | 5.6 | 539.9 | 411.7 | \n2026-10-19 | 9.3 | 6.8 | 245.1 | 171.9 | \n2026-10-26 | 31.7 | 6.3 | 320.0 | 320.4 | \n2026-11-02 | 7.0 | 3.8 | 363.3 | 524.9 | \n2026-11-09 | 12.5 | 36.1 | 427.0 | 310.7 | \n2026-11-16 | 6.5 | 10.3 | 382.4 | 313.0 | \n2026-11-23 | 8.0 | 2.2 | 234.8 | 262.4 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in Intercontinental Packaging Company/Prestige Beverage Group's main categories here (CANADIAN WHISKIES, IMPORTED CORDIALS & LIQUEUR), weekly cases:\nweek | Mast-Jagermeister US, Inc | Campari America | USDP / United States Distilled Products Co\n2026-09-07 | 0.0 | 0.2 | 0.3\n2026-09-14 | 1.4 | 0.3 | 0.0\n2026-09-21 | 0.0 | 0.5 | 0.0\n2026-09-28 | 0.0 | 0.1 | 0.0\n2026-10-05 | 1.3 | 0.0 | 0.0\n2026-10-12 | 4.0 | 0.0 | 0.3\n2026-10-19 | 0.0 | 0.0 | 0.0\n2026-10-26 | 0.0 | 0.0 | 0.0\n2026-11-02 | 0.0 | 0.0 | 0.0\n2026-11-09 | 0.0 | 0.0 | 0.0\n2026-11-16 | 0.0 | 0.8 | 0.2\n2026-11-23 | 0.0 | 1.6 | 0.0"
+ },
+ {
+  "id": "A065",
+  "supplier": "772",
+  "supplier_name": "Intercontinental Packaging Company/Prestige Beverage Group",
+  "rule": "territory_drop",
+  "store": null,
+  "county": "Johnson",
+  "store_name": null,
+  "brief": "Alert: territory drop. Intercontinental Packaging Company/Prestige Beverage Group cases in Johnson County averaged 10.2 a week over the last 4 weeks, 33% under the 15.3 a week of the 8 weeks before.\n\nWeekly cases, Johnson County (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | Intercontinental Packaging Company/Prestige Beverage Group | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 7.0 | 7.6 | 3,853.2 | 2,537.9 | Labor Day\n2026-09-14 | 15.1 | 15.5 | 3,381.0 | 2,670.9 | \n2026-09-21 | 14.8 | 8.2 | 2,176.6 | 2,540.8 | \n2026-09-28 | 42.7 | 6.7 | 2,524.0 | 2,443.5 | \n2026-10-05 | 6.8 | 11.1 | 3,368.8 | 2,873.2 | \n2026-10-12 | 16.7 | 9.4 | 2,768.1 | 2,885.8 | \n2026-10-19 | 10.9 | 12.1 | 3,119.0 | 2,678.1 | \n2026-10-26 | 8.1 | 7.8 | 3,054.4 | 3,235.2 | \n2026-11-02 | 22.4 | 7.7 | 3,066.5 | 3,689.8 | \n2026-11-09 | 7.8 | 9.7 | 2,674.7 | 2,205.2 | \n2026-11-16 | 7.1 | 14.4 | 1,571.9 | 3,381.6 | \n2026-11-23 | 3.4 | 2.0 | 1,198.5 | 2,230.1 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in Intercontinental Packaging Company/Prestige Beverage Group's main categories here (CANADIAN WHISKIES, IMPORTED CORDIALS & LIQUEUR), weekly cases:\nweek | Mast-Jagermeister US, Inc | Campari America | Remy Cointreau USA Inc\n2026-09-07 | 5.6 | 28.7 | 5.6\n2026-09-14 | 24.7 | 5.7 | 4.0\n2026-09-21 | 5.5 | 5.9 | 1.0\n2026-09-28 | 18.0 | 6.2 | 1.3\n2026-10-05 | 8.4 | 10.8 | 4.9\n2026-10-12 | 19.1 | 17.2 | 4.0\n2026-10-19 | 35.2 | 6.8 | 2.5\n2026-10-26 | 1.9 | 15.4 | 1.3\n2026-11-02 | 7.4 | 11.0 | 8.2\n2026-11-09 | 20.2 | 15.0 | 2.6\n2026-11-16 | 2.7 | 6.0 | 1.1\n2026-11-23 | 2.4 | 7.2 | 3.1"
+ },
+ {
+  "id": "A066",
+  "supplier": "772",
+  "supplier_name": "Intercontinental Packaging Company/Prestige Beverage Group",
+  "rule": "territory_drop",
+  "store": null,
+  "county": "Dickinson",
+  "store_name": null,
+  "brief": "Alert: territory drop. Intercontinental Packaging Company/Prestige Beverage Group cases in Dickinson County averaged 4.7 a week over the last 4 weeks, 66% under the 13.9 a week of the 8 weeks before.\n\nWeekly cases, Dickinson County (9-liter cases; 'all suppliers' counts every supplier the state ships, not just the tracked ones):\nweek | Intercontinental Packaging Company/Prestige Beverage Group | same week last year | all suppliers | all suppliers last year | note\n2026-09-07 | 33.2 | 9.9 | 586.6 | 620.9 | Labor Day\n2026-09-14 | 30.6 | 6.5 | 633.9 | 401.2 | \n2026-09-21 | 7.4 | 13.3 | 502.9 | 475.2 | \n2026-09-28 | 17.1 | 12.6 | 456.6 | 471.6 | \n2026-10-05 | 7.5 | 8.9 | 444.0 | 652.2 | \n2026-10-12 | 7.3 | 8.6 | 477.4 | 358.6 | \n2026-10-19 | 6.3 | 5.5 | 580.2 | 330.9 | \n2026-10-26 | 1.5 | 10.1 | 350.1 | 574.7 | \n2026-11-02 | 5.3 | 29.8 | 557.2 | 641.7 | \n2026-11-09 | 2.0 | 10.0 | 569.1 | 637.0 | \n2026-11-16 | 10.5 | 16.4 | 692.3 | 489.2 | \n2026-11-23 | 1.1 | 6.7 | 380.3 | 379.6 | Thanksgiving, last year: Thanksgiving\n\nOther tracked suppliers in Intercontinental Packaging Company/Prestige Beverage Group's main categories here (CANADIAN WHISKIES, SPICED RUM), weekly cases:\nweek | USDP / United States Distilled Products Co | William Grant & Sons Inc | Campari America\n2026-09-07 | 1.3 | 0.0 | 0.0\n2026-09-14 | 0.2 | 2.0 | 0.2\n2026-09-21 | 0.0 | 0.4 | 0.1\n2026-09-28 | 1.3 | 0.2 | 0.0\n2026-10-05 | 0.2 | 0.2 | 1.0\n2026-10-12 | 0.5 | 0.0 | 0.0\n2026-10-19 | 0.0 | 0.0 | 0.0\n2026-10-26 | 1.2 | 1.0 | 0.0\n2026-11-02 | 0.0 | 0.0 | 0.0\n2026-11-09 | 0.3 | 0.0 | 0.0\n2026-11-16 | 0.2 | 0.0 | 0.0\n2026-11-23 | 1.2 | 0.2 | 0.0"
+ }
+]

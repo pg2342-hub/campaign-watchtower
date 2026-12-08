@@ -16,10 +16,22 @@ from . import config as C
 def load(root):
     root = Path(root)
     panel = pd.read_csv(root / "data/panel.csv.gz", dtype={"vendor": str, "store": str, "category": str})
+    # the state spells two categories both ways ("... & LIQUEUR" and "... & LIQUEURS")
+    panel["category"] = panel["category"].fillna("").str.replace(r"CORDIALS & LIQUEURS$", "CORDIALS & LIQUEUR", regex=True)
     sw = pd.read_csv(root / "data/store_week.csv.gz", dtype={"store": str})
     stores = json.loads((root / "data/stores.json").read_text())
     meta = json.loads((root / "data/vendors.json").read_text())
     return panel, sw, stores, meta
+
+
+FIX = {"Us": "US", "Usa": "USA", "Llc": "LLC", "Ll": "LLC", "Mccormick": "McCormick", "Usdp": "USDP", "Mhw": "MHW",
+       "Ltd": "Ltd", "E": "E", "J": "J"}
+
+
+def pretty(name):
+    """State vendor names are upper case; title-case them and fix the obvious acronyms."""
+    words = name.replace("&AMP;", "&").title().split(" ")
+    return " ".join(FIX.get(w.rstrip(",."), w.rstrip(",.")) + ("," if w.endswith(",") else "") for w in words).strip()
 
 
 def complete_weeks(sw, max_day):
@@ -61,7 +73,7 @@ class Frame:
 def program_suppliers(panel, meta):
     """The tracked suppliers with the widest store reach that share a category with another tracked supplier."""
     vs = {v["vendor"]: v for v in meta["vendors"]}
-    tracked = meta["tracked"]
+    tracked = [v for v in meta["tracked"] if v not in C.EXCLUDE_VENDORS]
     cats = {v: set(vs[v]["categories"][:3]) for v in tracked if v in vs}
     ok = [v for v in tracked if v in cats and any(cats[v] & cats[w] for w in cats if w != v)]
     ok.sort(key=lambda v: (-vs[v]["stores_2025"], v))
@@ -111,7 +123,7 @@ def plant(panel, sw, stores, F, programs, vnames, rng):
         lyw = [ly(w) for w in F.prior + F.recent]
         cly = weekly(pv, lyw, ["county"]).reindex(cp.index).fillna(0)
         ly_ratio = cly[lyw[-C.RECENT_WEEKS:]].mean(axis=1) / cly[lyw[:-C.RECENT_WEEKS]].mean(axis=1).replace(0, np.nan)
-        steady = (pri >= C.DROP_MIN_CASES * 1.25) & ratio.between(0.9, 1.25) & ly_ratio.between(0.85, 1.25)
+        steady = (pri >= C.DROP_MIN_CASES) & ratio.between(0.85, 1.3) & ly_ratio.between(0.8, 1.3)
         county_pace[v] = sorted(steady[steady].index, key=lambda c: -pri[c])
 
     def pick(cands):

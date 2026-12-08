@@ -7,6 +7,7 @@
 HUB_URL = "https://data.iowa.gov/catalog/dataset/1262"   # Iowa Liquor Sales, 2025 (dataset 1263 is 2026)
 START = "2025-01-01T00:00:00"   # 2025 and 2026 tables: a year of history for year-over-year on the program weeks
 VENDOR_RANKS = (11, 30)         # mid-size suppliers by 2025 sales: the 20 the build tracks
+EXCLUDE_VENDORS = {"301"}        # a second vendor number for the rank-6 supplier, so not mid-size
 PROGRAM_SUPPLIERS = 8           # of those, the ones that get a growth program and a weekly note
 LITERS_PER_CASE = 9.0
 
@@ -22,7 +23,7 @@ LAPSE_LOOKBACK = 13             # weeks before the recent window used to call an
 LAPSE_MIN_WEEKS = 6             # regular = ordered this supplier in at least 6 of those 13 weeks
 DROP_PRIOR_WEEKS = 8
 DROP_RATIO = 0.75               # territory alert: last 4 weeks at or under 75% of the prior 8 weeks' pace
-DROP_MIN_CASES = 40.0           # territory must average at least this many cases a week before
+DROP_MIN_CASES = 8.0            # territory must average at least this many cases a week before
 NATURAL_PER_RULE = 3            # real (unseeded) alerts kept per supplier per rule, largest first
 
 # Seeded issues: planted in the real data so each one has a known cause.

@@ -21,7 +21,7 @@ def work(tmp_path_factory):
     for sub in ("watch", "scripts"):
         shutil.copytree(ROOT / sub, d / sub)
     cfg = d / "watch/config.py"
-    cfg.write_text(cfg.read_text().replace("DROP_MIN_CASES = 40.0", "DROP_MIN_CASES = 5.0"))
+    cfg.write_text(cfg.read_text().replace("DROP_MIN_CASES = 12.0", "DROP_MIN_CASES = 5.0"))
     (d / "data/raw").mkdir(parents=True)
     fixture.write(d / "data/raw/fake.csv")
     subprocess.run([sys.executable, "scripts/aggregate.py", "data/raw/fake.csv"], cwd=d, check=True)

@@ -1,0 +1,295 @@
+{
+ "frame": {
+  "recent": [
+   "2026-11-02",
+   "2026-11-09",
+   "2026-11-16",
+   "2026-11-23"
+  ],
+  "prior": [
+   "2026-09-07",
+   "2026-09-14",
+   "2026-09-21",
+   "2026-09-28",
+   "2026-10-05",
+   "2026-10-12",
+   "2026-10-19",
+   "2026-10-26"
+  ],
+  "lookback": [
+   "2026-08-03",
+   "2026-08-10",
+   "2026-08-17",
+   "2026-08-24",
+   "2026-08-31",
+   "2026-09-07",
+   "2026-09-14",
+   "2026-09-21",
+   "2026-09-28",
+   "2026-10-05",
+   "2026-10-12",
+   "2026-10-19",
+   "2026-10-26"
+  ],
+  "program": [
+   "2026-08-31",
+   "2026-09-07",
+   "2026-09-14",
+   "2026-09-21",
+   "2026-09-28",
+   "2026-10-05",
+   "2026-10-12",
+   "2026-10-19",
+   "2026-10-26",
+   "2026-11-02",
+   "2026-11-09",
+   "2026-11-16",
+   "2026-11-23",
+   "2026-11-30",
+   "2026-12-07",
+   "2026-12-14",
+   "2026-12-21",
+   "2026-12-28",
+   "2027-01-04",
+   "2027-01-11",
+   "2027-01-18",
+   "2027-01-25",
+   "2027-02-01",
+   "2027-02-08",
+   "2027-02-15",
+   "2027-02-22"
+  ],
+  "elapsed": [
+   "2026-08-31",
+   "2026-09-07",
+   "2026-09-14",
+   "2026-09-21",
+   "2026-09-28",
+   "2026-10-05",
+   "2026-10-12",
+   "2026-10-19",
+   "2026-10-26",
+   "2026-11-02",
+   "2026-11-09",
+   "2026-11-16",
+   "2026-11-23"
+  ],
+  "as_of": "2026-11-23"
+ },
+ "programs": [
+  "205",
+  "192",
+  "300",
+  "346",
+  "420",
+  "772",
+  "619",
+  "125"
+ ],
+ "names": {
+  "125": "Cedar Ridge Vineyards LLC",
+  "192": "Mast-Jagermeister US, Inc",
+  "205": "E & J Gallo Winery",
+  "217": "Misa Imports Inc",
+  "240": "William Grant & Sons Inc",
+  "255": "Infinium Spirits",
+  "297": "Laird & Company",
+  "300": "McCormick Distilling Co",
+  "301": "Fifth Generation Inc",
+  "305": "MHW Ltd",
+  "322": "USDP / United States Distilled Products Co",
+  "346": "Ole Smoky Distillery LLC",
+  "368": "Park Street Imports",
+  "389": "Remy Cointreau USA Inc",
+  "420": "Moet Hennessy USA",
+  "619": "Campari America",
+  "654": "Revelton Distilling Company",
+  "772": "Intercontinental Packaging Company/Prestige Beverage Group",
+  "777": "Blue Ox Spirits, Inc",
+  "830": "Kirin Beer & Spirits Of America Inc / Four Roses Distillery"
+ },
+ "seeds": [
+  {
+   "type": "account_stopped_everything",
+   "store": "010593",
+   "county": "Linn",
+   "suppliers": [
+    "205",
+    "300"
+   ]
+  },
+  {
+   "type": "account_stopped_everything",
+   "store": "010573",
+   "county": "Scott",
+   "suppliers": [
+    "192",
+    "205",
+    "346",
+    "420",
+    "619"
+   ]
+  },
+  {
+   "type": "account_stopped_everything",
+   "store": "5496",
+   "county": "Scott",
+   "suppliers": [
+    "300",
+    "420"
+   ]
+  },
+  {
+   "type": "data_feed_gap",
+   "county": "Johnson",
+   "weeks": [
+    "2026-11-16",
+    "2026-11-23"
+   ],
+   "suppliers": [
+    "205",
+    "300",
+    "346",
+    "420",
+    "619"
+   ]
+  },
+  {
+   "type": "data_feed_gap",
+   "county": "Black Hawk",
+   "weeks": [
+    "2026-11-16",
+    "2026-11-23"
+   ],
+   "suppliers": [
+    "192",
+    "205",
+    "300",
+    "420",
+    "772"
+   ]
+  },
+  {
+   "type": "data_feed_gap",
+   "county": "Story",
+   "weeks": [
+    "2026-11-16",
+    "2026-11-23"
+   ],
+   "suppliers": [
+    "205",
+    "300"
+   ]
+  },
+  {
+   "type": "lost_to_competitor",
+   "supplier": "205",
+   "store": "5448",
+   "county": "Lee",
+   "category": "STRAIGHT BOURBON WHISKIES",
+   "competitor": "255",
+   "competitor_name": "Infinium Spirits"
+  },
+  {
+   "type": "territory_decline",
+   "supplier": "205",
+   "county": "Marshall"
+  },
+  {
+   "type": "seasonal_pattern",
+   "supplier": "205",
+   "county": "Polk"
+  },
+  {
+   "type": "lost_to_competitor",
+   "supplier": "192",
+   "store": "5417",
+   "county": "Linn",
+   "category": "100% AGAVE TEQUILA",
+   "competitor": "368",
+   "competitor_name": "Park Street Imports"
+  },
+  {
+   "type": "territory_decline",
+   "supplier": "192",
+   "county": "Woodbury"
+  },
+  {
+   "type": "seasonal_pattern",
+   "supplier": "192",
+   "county": "Clinton"
+  },
+  {
+   "type": "lost_to_competitor",
+   "supplier": "300",
+   "store": "010302",
+   "county": "Sioux",
+   "category": "AMERICAN VODKAS",
+   "competitor": "654",
+   "competitor_name": "Revelton Distilling Company"
+  },
+  {
+   "type": "territory_decline",
+   "supplier": "300",
+   "county": "Dallas"
+  },
+  {
+   "type": "seasonal_pattern",
+   "supplier": "300",
+   "county": "Dubuque"
+  },
+  {
+   "type": "lost_to_competitor",
+   "supplier": "346",
+   "store": "4275",
+   "county": "Marion",
+   "category": "TENNESSEE WHISKIES",
+   "competitor": "368",
+   "competitor_name": "Park Street Imports"
+  },
+  {
+   "type": "lost_to_competitor",
+   "supplier": "420",
+   "store": "5434",
+   "county": "Des Moines",
+   "category": "IMPORTED BRANDIES",
+   "competitor": "255",
+   "competitor_name": "Infinium Spirits"
+  },
+  {
+   "type": "lost_to_competitor",
+   "supplier": "772",
+   "store": "010199",
+   "county": "Clayton",
+   "category": "AMERICAN CORDIALS & LIQUEUR",
+   "competitor": "322",
+   "competitor_name": "USDP / United States Distilled Products Co"
+  },
+  {
+   "type": "lost_to_competitor",
+   "supplier": "619",
+   "store": "3563",
+   "county": "Muscatine",
+   "category": "STRAIGHT BOURBON WHISKIES",
+   "competitor": "772",
+   "competitor_name": "Intercontinental Packaging Company/Prestige Beverage Group"
+  },
+  {
+   "type": "territory_decline",
+   "supplier": "619",
+   "county": "Pottawattamie"
+  }
+ ],
+ "seeds_not_fired": [],
+ "alerts_fired": 172,
+ "conflicts_dropped": 37,
+ "graded": 32,
+ "real_kept": 34,
+ "max_day": "2026-11-30",
+ "rows_read": 4720238,
+ "fired_by_rule": {
+  "lapsed_account": 141,
+  "territory_drop": 31
+ },
+ "stores": 2418
+}

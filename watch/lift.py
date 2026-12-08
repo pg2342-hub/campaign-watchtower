@@ -18,7 +18,7 @@ def readout(panel, stores, F, v, rng):
     pv = with_county(panel[panel["vendor"] == v], stores)
     now = weekly(pv, F.elapsed, ["county"]).sum(axis=1)
     before = weekly(pv, [ly(w) for w in F.elapsed], ["county"]).sum(axis=1)
-    counties = sorted(c for c in set(now.index) | set(before.index) if before.get(c, 0) >= 5 * len(F.elapsed))
+    counties = sorted(c for c in set(now.index) | set(before.index) if before.get(c, 0) >= 2 * len(F.elapsed))
     now = now.reindex(counties).fillna(0.0)
     before = before.reindex(counties).fillna(0.0)
     k = min(C.LIFT_TEST_COUNTIES, max(1, len(counties) // 3))

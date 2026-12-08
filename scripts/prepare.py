@@ -19,7 +19,7 @@ from watch import config as C, engine as E, lift as L  # noqa: E402
 
 def main():
     panel, sw, stores, meta = E.load(ROOT)
-    vnames = {v["vendor"]: v["name"].title() for v in meta["vendors"]}
+    vnames = {v["vendor"]: E.pretty(v["name"]) for v in meta["vendors"]}
     weeks = E.complete_weeks(sw, meta["max_day"])
     F = E.Frame(weeks)
     programs = E.program_suppliers(panel, meta)
