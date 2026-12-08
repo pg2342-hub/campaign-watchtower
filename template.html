@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Campaign Watchtower</title>
+<meta name="description" content="__DESC__">
+<style>
+.head h1{margin:40px 0 14px}
+.head .lead{max-width:40em}
+.board{margin:32px 0 0;border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;overflow:hidden}
+.bar-top{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;padding:16px 24px;border-bottom:1px solid var(--rule)}
+.seg{display:flex;width:fit-content;max-width:100%;flex-wrap:wrap;gap:2px;padding:3px;border:1px solid var(--rule);border-radius:999px;background:var(--paper)}
+.seg button{min-height:38px;padding:0 18px;border:0;border-radius:999px;background:transparent;color:var(--ink-2);font:500 15px/1 var(--sans);cursor:pointer;white-space:nowrap}
+.seg button:hover{color:var(--ink)}
+.seg button[aria-checked=true]{background:var(--ink);color:var(--paper)}
+.cap{margin:0;color:var(--ink-2);font-size:15px}
+.vline{padding:22px 24px 6px}
+.vline h2{all:unset;display:block;font:300 34px/1.15 var(--serif)}
+.vline p{margin:8px 0 0;font-size:17px;max-width:46em}
+.tally{padding:16px 24px 22px}
+.stack{display:flex;gap:3px;height:22px}
+.stack i{border-radius:4px;min-width:3px;transition:flex-grow .35s var(--ease)}
+.k-act{background:var(--ink)}
+.k-route_to_ops{background:repeating-linear-gradient(135deg,var(--ink) 0 1.5px,transparent 1.5px 6px);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.k-no_action{background:var(--green)}
+.k-sent{background:var(--ink)}
+.counts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:14px}
+.counts div{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:10px;align-items:baseline}
+.counts b{grid-row:span 2;font:300 36px/1 var(--serif)}
+.counts .lab{display:flex;align-items:center;gap:8px;font:500 13px/1.3 var(--mono);letter-spacing:.03em}
+.counts .lab i{width:12px;height:12px;border-radius:3px;flex:none}
+.counts span:last-child{color:var(--ink-2);font-size:14px;line-height:1.35}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;padding:18px 24px 22px;border-top:1px solid var(--rule)}
+button.tile{display:flex;flex-direction:column;align-items:stretch;gap:8px;padding:12px 14px;border:1px solid var(--rule);border-radius:12px;background:var(--paper);color:var(--ink);text-align:left;font:inherit;cursor:pointer;transition:border-color .2s,transform .2s var(--ease)}
+button.tile:hover{border-color:var(--ink);transform:translateY(-2px)}
+button.tile[aria-pressed=true]{border-color:var(--ink);box-shadow:0 0 0 1.5px var(--ink)}
+.tile .name{font:300 19px/1.2 var(--serif);min-height:2.4em}
+.tile .pace{font:400 13px/1.3 var(--mono);color:var(--ink-2)}
+.tile .pace b{font:300 24px/1 var(--serif);color:var(--ink);margin-right:4px}
+.tile .mini{display:flex;gap:3px;height:8px}
+.tile .mini i{border-radius:2px;min-width:2px}
+.tile .nums{display:flex;gap:12px;font-size:13px;color:var(--ink-2)}
+.tile .nums b{font-weight:500;color:var(--ink)}
+.detail{border-top:1px solid var(--rule);padding:20px 24px 24px;background:var(--paper)}
+.detail h3{margin:0 0 4px;font:300 24px/1.2 var(--serif)}
+.detail .hint{margin:0 0 14px;color:var(--ink-2);font-size:15px}
+.dgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px}
+.mail{border:1px solid var(--rule);border-radius:12px;padding:16px 18px;background:#f7f7f5;font-size:15px}
+.mail .subj{font-weight:500;margin-bottom:8px}
+.mail p{margin:0;white-space:pre-wrap}
+.mail .chk{margin-top:10px;font:400 12.5px/1.4 var(--mono);color:var(--ink-2)}
+.pchart svg{width:100%;height:auto;display:block}
+.pchart .cap{font-size:13px;margin-top:6px}
+.alist{list-style:none;margin:16px 0 0;padding:0}
+.alist li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:4px 16px;padding:10px 0;border-top:1px solid var(--rule-soft);font-size:15px}
+.alist .w{font-weight:500}
+.alist .nx{color:var(--ink-2)}
+.vb{display:inline-flex;align-items:center;justify-self:start;min-height:24px;padding:0 9px;border-radius:999px;font:500 11.5px/1 var(--mono);letter-spacing:.03em;border:1px solid var(--rule)}
+.vb.act{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.vb.route_to_ops{border:1px dashed var(--ink)}
+.vb.no_action{background:var(--green-wash);color:var(--green);border-color:transparent}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:56px;align-items:start}
+.content h2{scroll-margin-top:24px}
+.side{position:sticky;top:24px;margin-top:64px;display:grid;gap:22px;font-size:14px;color:var(--ink-2)}
+.side h3{margin:0 0 6px;font:500 13px/1.3 var(--sans);color:var(--ink)}
+.side p{margin:0}
+.side nav a{display:block;padding:5px 0;color:var(--ink-2);text-decoration:none;border-bottom:1px solid var(--rule-soft)}
+.side nav a:hover{color:var(--ink)}
+.side pre{font-size:12px;margin:6px 0 0;white-space:pre-wrap}
+.point{font-size:17px;max-width:40em}
+.note{color:var(--ink-2);font-size:15px;max-width:44em;margin-top:14px}
+.verdict{border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;overflow:hidden}
+.vrow{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr) 7em;align-items:center;gap:18px;padding:16px 22px}
+.vrow+.vrow{border-top:1px solid var(--rule-soft)}
+.vrow b.lbl{font:300 19px/1.2 var(--serif)}
+.strip{display:flex;flex-wrap:wrap;gap:4px}
+.cell{display:block;width:16px;height:16px;border-radius:4px;border:1.5px solid transparent;cursor:pointer}
+.cell.pass{background:var(--green)}.cell.fail{background:var(--paper);border-color:var(--ink)}.cell.crit{background:var(--ink)}
+.cell.lit{box-shadow:0 0 0 2px var(--paper),0 0 0 3.5px var(--ink)}
+.vscore{font:400 13px/1.35 var(--sans);color:var(--ink-2)}
+.vscore b{display:block;font:300 30px/1 var(--serif);color:var(--ink)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 20px;padding:12px 22px;border-top:1px solid var(--rule);color:var(--ink-2);font-size:13px}
+.legend span{display:inline-flex;align-items:center;gap:8px}
+.legend i{width:12px;height:12px;border-radius:3px;border:1.5px solid transparent}
+.legend .pass{background:var(--green)}.legend .fail{border-color:var(--ink)}.legend .crit{background:var(--ink)}
+.scroll{overflow-x:auto}
+table.t{width:100%;border-collapse:collapse;font-size:14px}
+table.t th{text-align:left;font:500 12px/1.3 var(--mono);color:var(--ink-2);padding:8px 10px;border-bottom:1px solid var(--rule)}
+table.t td{padding:10px;border-bottom:1px solid var(--rule-soft);vertical-align:top}
+table.t td.n{font-family:var(--mono);font-size:13px;white-space:nowrap}
+table.t tr.lit td{background:var(--green-wash)}
+.ok{color:var(--green);font-weight:500}.bad{font-weight:500}
+details.brief summary{cursor:pointer;color:var(--ink-2);font-size:13px}
+details.brief pre{font-size:11.5px;white-space:pre;overflow-x:auto;max-width:100%;margin:6px 0 0}
+.funnel svg{width:100%;height:auto;display:block;margin-top:8px}
+.lift td.big{font:300 20px/1 var(--serif)}
+@media (max-width:1000px){
+ .layout{grid-template-columns:minmax(0,1fr);gap:0}
+ .side{position:static;margin-top:48px}
+ .dgrid{grid-template-columns:1fr}
+}
+@media (max-width:700px){
+ .bar-top,.vline,.tally,.tiles,.detail,.legend{padding-left:16px;padding-right:16px}
+ .vline h2{font-size:27px}
+ .counts{grid-template-columns:1fr;gap:10px}
+ .tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .tile .name{font-size:16px}
+ .vrow{grid-template-columns:minmax(0,1fr) auto;padding:14px 16px}
+ .vrow .strip{grid-column:1/-1;grid-row:2}
+ .alist li{grid-template-columns:1fr}
+ .seg button{padding:0 13px;font-size:14px}
+}
+@media (prefers-reduced-motion:reduce){button.tile,.stack i{transition:none}}
+</style>
+</head>
+<body><main>
+<div class="head">
+<h1>Campaign Watchtower</h1>
+<p class="lead">__LEAD__</p>
+</div>
+
+<section class="board" aria-labelledby="board-h">
+  <div class="bar-top">
+    <div class="seg" role="radiogroup" aria-label="What reaches the supplier">
+      <button type="button" role="radio" aria-checked="false" data-mode="rules">Rules alone</button>
+      <button type="button" role="radio" aria-checked="true" data-mode="triage">Rules plus Claude triage</button>
+    </div>
+    <p class="cap">__NSUP__ supplier programs, week of __ASOF__</p>
+  </div>
+  <div class="vline"><h2 id="board-h"></h2><p id="board-p"></p></div>
+  <div class="tally"><div class="stack" id="stack" aria-hidden="true"></div><div class="counts" id="counts"></div></div>
+  <div class="tiles" id="tiles" role="group" aria-label="Supplier programs"></div>
+  <div class="detail" id="detail" aria-live="polite"></div>
+</section>
+
+<div class="layout">
+<div class="content">
+  <h2 id="why">Why triage comes before the supplier sees anything</h2>
+  <p class="point">A growth program lives or dies on trust in its weekly numbers. When a rule tells a supplier's VP of Sales that a territory fell off, and the real reason is that two weeks of orders have not loaded yet, the next real alert gets ignored. The rules here are deliberately simple and fire __FIRED__ times this week. Claude reads each alert's numbers the way an analyst would: this supplier against last year, every supplier at the same place, and the rivals in the same categories.</p>
+
+  <h2 id="planted">Planted issues, __NRUNS__ runs</h2>
+  <p class="note">Issues with a known cause were planted in the real orders: an account lost to a rival, an account that stopped buying from everyone, a territory decline, a two week feed gap, and a seasonal dip that also happened last year. A case passes when the cause is right and the verdict is one the cause allows. A critical miss is a real problem called no action, or a feed gap or seasonal dip sent to the supplier.</p>
+  <section class="verdict" aria-label="Planted issues by run" id="runs"></section>
+
+  <h2 id="every">Every alert this week</h2>
+  <div class="seg" role="radiogroup" aria-label="Filter alerts" id="filt"></div>
+  <div class="scroll"><table class="t" id="cases"><thead><tr><th>#</th><th>Alert</th><th>Planted cause</th><th>Claude's call</th></tr></thead><tbody></tbody></table></div>
+
+  <h2 id="lift">How a test territory would prove lift</h2>
+  <p class="note">For each supplier, 200 fake programs were run on the real orders with no program at all. A random set of counties plays the test territory over the program's first __DONEWEEKS__ weeks. A readout claims lift when it shows more than 5%. Before and after compares the test counties with the same weeks last year; against control subtracts the growth of every other county. The last column plants a true 10% lift and counts how often the control readout sees it.</p>
+  <div class="scroll"><table class="t lift" id="lifttab"><thead><tr><th>Supplier</th><th>Market vs last year</th><th>Before and after: false lift</th><th>Against control: false lift</th><th>Against control: catches a real 10%</th></tr></thead><tbody></tbody></table></div>
+</div>
+
+<aside class="side" aria-label="About this build">
+  <nav aria-label="On this page"><a href="#why">Why triage first</a><a href="#planted">Planted issues</a><a href="#every">Every alert</a><a href="#lift">Proving lift</a></nav>
+  <div><h3>Data</h3><p>Real orders from the Iowa Data Hub's Iowa Liquor Sales tables (2025 and 2026, __ROWS__ invoice lines through __MAXDAY__): every Iowa store's orders of every supplier's products through the state, which acts as the wholesaler. A supplier stands in for a food brand, a store for a restaurant account, a county for a territory. Volume is in 9 liter cases. The growth programs, their 8% goals and the planted issues are invented; every alert, number and note on this page is computed from the real orders.</p></div>
+  <div><h3>Model and cost</h3><p>__MODEL__ through the Message Batches API, cached playbook. __NRUNS__ full runs of triage and notes cost __COST__ in total.</p></div>
+  <div><h3>Run it yourself</h3><pre>pip install -r requirements.txt
+python scripts/aggregate.py data/raw/*.csv
+python scripts/prepare.py
+python scripts/triage.py --runs 3
+python scripts/notes.py --runs 3
+python scripts/score.py
+python scripts/build_demo.py</pre></div>
+  <div><a class="pill" href="https://github.com/pg2342-hub/__REPO__">Code on GitHub</a></div>
+</aside>
+</div>
+</main>
+<script>
+const D=__DATA__;
+const $=s=>document.querySelector(s);
+const fmt=n=>n.toLocaleString('en-US');
+const pct=x=>Math.round(x*100)+'%';
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let mode='triage', cur=D.sup[0].v;
+const VN={act:'Act',route_to_ops:'Check data first',no_action:'No action'};
+function board(){
+  const t=D.total, n=D.n_alerts;
+  if(mode==='rules'){
+    $('#board-h').textContent=`${fmt(n)} alerts go straight to suppliers`;
+    $('#board-p').textContent=`Every alert the rules keep is sent as something to act on. ${D.baseline.graded_false_alarms} of the planted ones are a feed gap, a seasonal dip or an account that stopped buying from everyone, so the supplier hears about problems that are not about its brand.`;
+    $('#stack').innerHTML=`<i class="k-sent" style="flex-grow:${n}"></i>`;
+    $('#counts').innerHTML=`<div><b>${n}</b><span class="lab"><i class="k-sent"></i>SENT</span><span>every alert, no context</span></div><div class="zero"><b>0</b><span class="lab">HELD</span><span>nothing is checked first</span></div><div class="zero"><b>0</b><span class="lab">CLEARED</span><span>nothing is dismissed</span></div>`;
+  }else{
+    const r=D.runs, mp=Math.min(...r.map(x=>x.passed)), mc=Math.max(...r.map(x=>x.critical));
+    $('#board-h').textContent=`${t.act} to act on, ${t.route_to_ops+t.no_action} held back`;
+    $('#board-p').textContent=`Claude matched the planted cause on ${mp} of ${D.graded} planted issues in its weakest of ${r.length} runs, with ${mc} critical ${mc===1?'miss':'misses'}. Only the alerts to act on reach the weekly notes.`;
+    $('#stack').innerHTML=['act','route_to_ops','no_action'].map(k=>`<i class="k-${k}" style="flex-grow:${t[k]}"></i>`).join('');
+    $('#counts').innerHTML=[['act','ACT','a sales rep does something this week'],['route_to_ops','CHECK DATA FIRST','ops checks the feed or the account'],['no_action','NO ACTION','expected, nobody needs to move']].map(([k,l,s])=>`<div${t[k]?'':' class="zero"'}><b>${t[k]}</b><span class="lab"><i class="k-${k}"></i>${l}</span><span>${s}</span></div>`).join('');
+  }
+  tiles();detail();
+}
+function tiles(){
+  $('#tiles').innerHTML=D.sup.map(s=>{
+    const c=s.counts, tot=s.alerts;
+    const mini=mode==='rules'?`<i class="k-sent" style="flex-grow:${tot}"></i>`:['act','route_to_ops','no_action'].map(k=>c[k]?`<i class="k-${k}" style="flex-grow:${c[k]}"></i>`:'').join('');
+    const nums=mode==='rules'?`<span><b>${tot}</b> sent</span>`:`<span><b>${c.act}</b> act</span><span><b>${c.route_to_ops+c.no_action}</b> held</span>`;
+    return `<button type="button" class="tile" aria-pressed="${s.v===cur}" data-v="${s.v}"><span class="name">${esc(s.name)}</span><span class="pace"><b>${pct(s.pace)}</b>of goal to date</span><span class="mini">${mini}</span><span class="nums">${nums}</span></button>`;}).join('');
+  document.querySelectorAll('.tile').forEach(b=>b.onclick=()=>{cur=b.dataset.v;tiles();detail();});
+}
+function chart(s){
+  const W=460,H=170,p={l:42,r:10,t:10,b:24}, n=s.weeks.length;
+  const vals=[...s.goal_w,...s.actual,...s.ly_w], mx=Math.max(...vals)*1.08;
+  const x=i=>p.l+i*(W-p.l-p.r)/(n-1), y=v=>p.t+(H-p.t-p.b)*(1-v/mx);
+  const line=(a,cls)=>`<polyline fill="none" ${cls} points="${a.map((v,i)=>x(i).toFixed(1)+','+y(v).toFixed(1)).join(' ')}"/>`;
+  const ticks=[0,mx/2/1.08,mx/1.08].map(v=>`<text x="${p.l-6}" y="${y(v)+4}" text-anchor="end" font-size="11" fill="var(--ink-2)" style="font-variant-numeric:tabular-nums">${fmt(Math.round(v))}</text><line x1="${p.l}" x2="${W-p.r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--rule-soft)"/>`).join('');
+  const half=s.actual.length-1;
+  return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Weekly cases against the goal">${ticks}
+  <line x1="${x(half)}" x2="${x(half)}" y1="${p.t}" y2="${H-p.b}" stroke="var(--rule)" stroke-dasharray="3 3"/>
+  ${line(s.goal_w,'stroke="var(--ink)" stroke-dasharray="5 4" stroke-width="1.5"')}
+  ${line(s.actual,'stroke="var(--green)" stroke-width="2.5"')}
+  <text x="${p.l}" y="${H-6}" font-size="11" fill="var(--ink-2)">week 1</text><text x="${x(half)}" y="${H-6}" font-size="11" fill="var(--ink-2)" text-anchor="middle">this week</text><text x="${W-p.r}" y="${H-6}" font-size="11" fill="var(--ink-2)" text-anchor="end">week ${n}</text></svg>
+  <p class="cap">Solid green: weekly cases so far. Dashed: the goal, last year's same weeks plus 8%. ${fmt(s.to_date)} cases against ${fmt(s.goal_to_date)} to date; on the current trend the program ends near ${fmt(s.projected)} of ${fmt(s.goal)}.</p>`;
+}
+function detail(){
+  const s=D.sup.find(x=>x.v===cur), rows=D.rows.filter(r=>r.v===cur);
+  const note=s.note||{}, chk=s.note_check||{};
+  const shown=mode==='rules'?rows:rows.filter(r=>r.vkey==='act');
+  const list=(mode==='rules'?rows:rows).map(r=>`<li><span class="vb ${mode==='rules'?'act':r.vkey}">${mode==='rules'?'Sent':esc(r.verdict)}</span><div><div class="w">${esc(r.rule)}: ${esc(r.where)}</div>${mode==='rules'?'':`<div class="nx">${esc(r.cause)}. ${esc(r.next)}</div>`}</div></li>`).join('');
+  $('#detail').innerHTML=`<h3>${esc(s.name)}</h3><p class="hint">${s.alerts} alerts this week. ${mode==='rules'?'Without triage, every one of them goes to the supplier.':`${s.counts.act} reach the note; the rest are held.`}</p>
+  <div class="dgrid"><div>${mode==='rules'?`<div class="mail"><div class="subj">No note</div><p>The rules only send alerts. Each one arrives on its own, with no cause and no next step.</p></div>`:`<div class="mail"><div class="subj">${esc(note.subject||'')}</div><p>${esc(note.body||'')}</p><div class="chk">Note check: ${s.note_pass?'every number comes from the facts, every act item named, nothing held named':'failed: '+esc(JSON.stringify(chk))} (${chk.words??0} words)</div></div>`}</div><div class="pchart">${chart(s)}</div></div>
+  <ul class="alist">${list}</ul>`;
+}
+document.querySelectorAll('.bar-top .seg button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.bar-top .seg button').forEach(x=>x.setAttribute('aria-checked',String(x===b)));mode=b.dataset.mode;board();});
+// planted issues by run
+const graded=D.rows.filter(r=>r.truth);
+$('#runs').innerHTML=D.runs.map((r,i)=>`<div class="vrow"><b class="lbl">Run ${i+1}</b><div class="strip">${graded.map(g=>{const ok=g.runs_pass[i];return `<a class="cell ${ok?'pass':'fail'}" href="#row-${g.id}" data-id="${g.id}" aria-label="${g.id} ${ok?'passed':'failed'}"></a>`}).join('')}</div><div class="vscore"><b>${r.passed}</b>of ${D.graded}, ${r.critical} critical</div></div>`).join('')+`<div class="legend"><span><i class="pass"></i>Right cause and verdict</span><span><i class="fail"></i>Missed</span><span>Each square is one planted issue. Select one to read it.</span></div>`;
+// critical marks on the headline run's misses
+graded.forEach(g=>{if(g.crit){document.querySelectorAll(`.cell[data-id="${g.id}"].fail`).forEach(c=>{c.classList.remove('fail');c.classList.add('crit');});}});
+document.querySelectorAll('.cell').forEach(c=>c.addEventListener('click',()=>{document.querySelectorAll('#cases tr.lit').forEach(r=>r.classList.remove('lit'));const row=document.getElementById('row-'+c.dataset.id);if(row)row.classList.add('lit');}));
+// table + filter
+const F=[['all','All',D.rows.length],['planted','Planted',graded.length],['real','Real',D.rows.length-graded.length],['act','Act',D.rows.filter(r=>r.vkey==='act').length]];
+$('#filt').innerHTML=F.map(([k,l,n],i)=>`<button type="button" role="radio" aria-checked="${i===0}" data-f="${k}">${l}&nbsp; <span>${n}</span></button>`).join('');
+function table(f){
+  $('#cases tbody').innerHTML=D.rows.filter(r=>f==='all'||(f==='planted'&&r.truth)||(f==='real'&&!r.truth)||(f==='act'&&r.vkey==='act')).map(r=>`<tr id="row-${r.id}"><td class="n">${r.id}</td><td><b>${esc(r.supplier)}</b><br>${esc(r.rule)}: ${esc(r.where)}<details class="brief"><summary>What Claude saw</summary><pre>${esc(r.brief)}</pre></details></td><td>${r.truth?esc(r.truth_name):'<span class="cap">real alert, not planted</span>'}</td><td><span class="vb ${r.vkey}">${esc(r.verdict)}</span> ${esc(r.cause)}${r.truth?(r.pass?' <span class="ok">right</span>':' <span class="bad">missed</span>'):''}<div class="cap">${esc(r.next)}</div><div class="cap">${esc(r.reason)}</div></td></tr>`).join('');
+}
+document.querySelectorAll('#filt button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#filt button').forEach(x=>x.setAttribute('aria-checked',String(x===b)));table(b.dataset.f);});
+table('all');
+$('#lifttab tbody').innerHTML=D.sup.map(s=>{const L=s.lift;return `<tr><td>${esc(s.name)}</td><td class="n">${(L.market_yoy*100>=0?'+':'')+Math.round(L.market_yoy*100)}%</td><td class="big">${pct(L.naive_false_claims)}</td><td class="big">${pct(L.did_false_claims)}</td><td class="big">${pct(L.did_caught)}</td></tr>`}).join('');
+board();
+</script>
+</body>
+</html>
