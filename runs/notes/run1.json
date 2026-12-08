@@ -1,14 +1,14 @@
 {
- "prompt": "33241bf262fc",
+ "prompt": "c41a494c2fa8",
  "model": "claude-opus-5-5",
  "effort": "low",
  "usage": {
-  "input_tokens": 4746,
-  "output_tokens": 2509,
+  "input_tokens": 5097,
+  "output_tokens": 3058,
   "cache_read_input_tokens": 4256,
   "cache_creation_input_tokens": 608
  },
- "cost_usd": 0.0365,
+ "cost_usd": 0.0427,
  "facts": {
   "205": {
    "supplier": "E & J Gallo Winery",
@@ -28,22 +28,27 @@
     {
      "where": "Wal-Mart 4256 (Story County)",
      "cause": "lost_to_competitor",
-     "next_step": "Have the distributor rep visit Wal-Mart 4256 Ames this week to check Gallo vodka shelf placement and out-of-stocks, and to place a reorder."
+     "next_step": "Have the distributor rep visit Wal-Mart 4256 Ames this week to check Gallo vodka shelf presence and placement and reorder any delisted items."
     },
     {
      "where": "Polk County",
      "cause": "territory_decline",
-     "next_step": "Have the Gallo rep pull the account-level Polk County vodka orders for November to find which stores cut back since 2026-11-02 and call on the largest decliners this week."
+     "next_step": "Have the Gallo supplier rep pull Polk County account-level vodka orders for November to find which accounts cut back and call on the largest decliners this week."
     },
     {
      "where": "Warren County",
      "cause": "territory_decline",
-     "next_step": "Have the Gallo rep pull Warren County account-level vodka orders for the last four weeks and find which regular accounts slowed or skipped orders since early November."
+     "next_step": "Have the Gallo rep pull the account-level vodka orders in Warren County for the last 4 weeks against the 8 before, and call on the accounts that ordered less to check shelf and price position against McCormick and Blue Ox."
+    },
+    {
+     "where": "Webster County",
+     "cause": "territory_decline",
+     "next_step": "Have the Gallo rep pull Webster County account-level brandy and flavored vodka orders for the last 4 weeks and visit the accounts whose orders fell, checking whether the 25-case Park Street order on 11-09 went to one of them."
     }
    ],
    "more_places_on_dashboard": "0",
    "alerts_held_for_data_check": "5",
-   "alerts_needing_no_action": "5",
+   "alerts_needing_no_action": "4",
    "test_and_learn": {
     "test_counties": "10",
     "before_after_false_lift_rate": "92%",
@@ -71,22 +76,27 @@
     {
      "where": "Sam'S Club 6568 (Story County)",
      "cause": "lost_to_competitor",
-     "next_step": "Have the Jagermeister rep visit Sam's Club 6568 in Ames this week to check shelf placement and stock of its cordials and ask why reorders stopped after the 10/26 week."
+     "next_step": "Have the distributor rep visit Sam's Club 6568 Ames this week to check Jagermeister shelf placement and stock, and ask the buyer why reorders stopped while Campari and Remy items were reordered."
+    },
+    {
+     "where": "Hy-Vee Wine And Spirits (1544) (Montgomery County)",
+     "cause": "other",
+     "next_step": "Have the distributor rep visit Hy-Vee Red Oak this week to check Jagermeister shelf stock and the reorder status, and place a holiday reorder if it is out or missing from the order guide."
     },
     {
      "where": "Okoboji Avenue Liquor (Dickinson County)",
      "cause": "other",
-     "next_step": "Have the distributor rep visit Okoboji Avenue Liquor this week to check Jagermeister shelf stock and whether it was delisted, then take a reorder."
+     "next_step": "Have the Mast-Jagermeister rep visit Okoboji Avenue Liquor this week to check Jagermeister shelf stock and reorder status, and confirm whether the account has switched to another brand."
     },
     {
      "where": "Linn County",
      "cause": "territory_decline",
-     "next_step": "Have the Jagermeister rep pull Linn County account-level orders for the last 4 weeks versus the prior 8 to find which accounts cut back, and call on the biggest drops this week."
+     "next_step": "Have the Mast-Jagermeister rep pull the Linn County account list and call the top accounts whose Jagermeister orders fell since 2026-11-02 to find out why they cut back."
     }
    ],
    "more_places_on_dashboard": "0",
    "alerts_held_for_data_check": "2",
-   "alerts_needing_no_action": "4",
+   "alerts_needing_no_action": "3",
    "test_and_learn": {
     "test_counties": "7",
     "before_after_false_lift_rate": "12%",
@@ -104,27 +114,27 @@
     "weeks_done": "13",
     "growth_goal": "8%",
     "program_goal_cases": "27,548",
-    "cases_to_date": "12,496",
+    "cases_to_date": "12,502",
     "goal_to_date_cases": "14,060",
     "pace_vs_goal": "89%",
     "vs_last_year_to_date": "-4%",
-    "projected_cases_at_current_trend": "24,484"
+    "projected_cases_at_current_trend": "24,495"
    },
    "act_this_week": [
     {
      "where": "Newton Market (Jasper County)",
      "cause": "lost_to_competitor",
-     "next_step": "Have the distributor rep visit Newton Market this week to check McCormick vodka shelf presence and pricing against Blue Ox and Gallo, then place a reorder."
+     "next_step": "Have the distributor rep visit Newton Market this week to check McCormick vodka shelf and backstock, and place a reorder if the facings have been given to Blue Ox or Gallo."
     },
     {
-     "where": "Uptown Liquor, LLC (Winnebago County)",
+     "where": "Jack & Jill Store (Cedar County)",
      "cause": "lost_to_competitor",
-     "next_step": "Have the distributor rep visit Uptown Liquor this week to check McCormick's vodka and cream liqueur shelf placement and pitch a reorder, asking whether Gallo's 2.2-case order replaced it."
+     "next_step": "Have the distributor rep visiting Jack & Jill West Branch this week check McCormick vodka shelf stock and place a reorder against the Laird and USDP vodkas now taking the slot."
     },
     {
      "where": "Des Moines County",
      "cause": "territory_decline",
-     "next_step": "Have the McCormick rep pull the account-level orders for Des Moines County since late October, find which stores dropped or cut their vodka and blended whiskey reorders, and visit the top lapsed accounts this week."
+     "next_step": "Have the McCormick field rep pull account-level orders in Des Moines County for the last four weeks, find which regular vodka and blended whisky buyers cut back, and call on the top three this week."
     }
    ],
    "more_places_on_dashboard": "0",
@@ -157,17 +167,17 @@
     {
      "where": "7 Rayos Liquor Store (Marshall County)",
      "cause": "lost_to_competitor",
-     "next_step": "Have the distributor rep visit 7 Rayos Liquor Store this week to ask why Ole Smoky reorders stopped while Park Street Imports started in the same categories, and pitch a reorder of the core Ole Smoky SKUs."
+     "next_step": "Have the Ole Smoky rep visit 7 Rayos Liquor Store this week to find out why it switched its flavored/Tennessee spirits orders to Park Street Imports and to win back the shelf placement."
     },
     {
      "where": "Hy-Vee Food Store (1192) (Webster County)",
      "cause": "lost_to_competitor",
-     "next_step": "Have the Ole Smoky rep visit Hy-Vee Fort Dodge (1192) this week to check shelf placement and inventory of Ole Smoky moonshine and whiskey and secure a reorder."
+     "next_step": "Have the distributor rep visit Hy-Vee Fort Dodge (1192) this week to check Ole Smoky shelf placement and reorder status, and ask whether a rival flavored whiskey or moonshine has taken its spot."
     },
     {
      "where": "Newton Quickstop (Jasper County)",
      "cause": "other",
-     "next_step": "Have the distributor rep visit Newton Quickstop this week to check whether Ole Smoky is still on the shelf, whether it was delisted, or whether it was swapped for an untracked flavored or Tennessee whiskey brand, and take a reorder if it was simply missed."
+     "next_step": "Have the distributor rep visit Newton Quickstop this week to check Ole Smoky shelf stock and ask whether the store dropped it or just let it run out, and offer a reorder."
     }
    ],
    "more_places_on_dashboard": "0",
@@ -200,7 +210,7 @@
     {
      "where": "Speedee Mart 1512 (Pottawattamie County)",
      "cause": "lost_to_competitor",
-     "next_step": "Have the distributor rep visit Speedee Mart 1512 this week to check the Hennessy shelf facings and ask why the store switched its imported brandy orders to Misa Imports."
+     "next_step": "Have the distributor rep visit Speedee Mart 1512 this week to confirm whether Misa Imports brandy replaced Hennessy on the shelf and pitch a reorder of Moet Hennessy cognac."
     }
    ],
    "more_places_on_dashboard": "0",
@@ -233,12 +243,12 @@
     {
      "where": "Todd'S Shell (Lyon County)",
      "cause": "lost_to_competitor",
-     "next_step": "Have the distributor rep visit Todd's Shell this week to ask why the Prestige spiced rum and Canadian whisky items were dropped for USDP, and pitch a reorder with a display or pricing offer."
+     "next_step": "Have the supplier rep visit Todd's Shell this week to find out why it switched its spiced rum/Canadian whisky orders to USDP, and pitch to win back the shelf."
     },
     {
      "where": "Dickinson County",
      "cause": "territory_decline",
-     "next_step": "Have the supplier rep pull Dickinson County account-level Canadian whisky and spiced rum orders for October\u2013November and visit the top accounts that stopped reordering, to confirm shelf placement and holiday-season orders."
+     "next_step": "Have the supplier rep pull Dickinson County account-level Canadian whisky and spiced rum orders for the last 4 weeks against the same weeks last year, then visit the top accounts that dropped or stopped."
     }
    ],
    "more_places_on_dashboard": "0",
@@ -261,16 +271,22 @@
     "weeks_done": "13",
     "growth_goal": "8%",
     "program_goal_cases": "10,998",
-    "cases_to_date": "5,369",
+    "cases_to_date": "5,370",
     "goal_to_date_cases": "5,534",
     "pace_vs_goal": "97%",
     "vs_last_year_to_date": "+5%",
-    "projected_cases_at_current_trend": "10,671"
+    "projected_cases_at_current_trend": "10,673"
    },
-   "act_this_week": [],
+   "act_this_week": [
+    {
+     "where": "Wal-Mart 1415 (Dickinson County)",
+     "cause": "lost_to_competitor",
+     "next_step": "Have the distributor rep visit Walmart 1415 Spirit Lake this week to check Campari America's vodka and bourbon shelf placement and reorder status, and compare it with Blue Ox and USDP facings."
+    }
+   ],
    "more_places_on_dashboard": "0",
    "alerts_held_for_data_check": "0",
-   "alerts_needing_no_action": "2",
+   "alerts_needing_no_action": "1",
    "test_and_learn": {
     "test_counties": "8",
     "before_after_false_lift_rate": "71%",
@@ -288,11 +304,11 @@
     "weeks_done": "13",
     "growth_goal": "8%",
     "program_goal_cases": "5,217",
-    "cases_to_date": "2,501",
+    "cases_to_date": "2,511",
     "goal_to_date_cases": "2,484",
     "pace_vs_goal": "101%",
     "vs_last_year_to_date": "+9%",
-    "projected_cases_at_current_trend": "5,252"
+    "projected_cases_at_current_trend": "5,272"
    },
    "act_this_week": [],
    "more_places_on_dashboard": "0",
@@ -309,37 +325,37 @@
   }
  },
  "results": {
-  "192": {
-   "subject": "Week of November 23: program at 89% of pace, three places to act on",
-   "body": "Thirteen of 26 weeks are done. The program has shipped 4,256 cases against a to-date goal of 4,767, which is 89% of pace and -4% versus last year to date. At the current trend it projects to 8,061 cases against the 9,030 case goal for 8% growth. This week, have the Jagermeister rep visit Sam'S Club 6568 to check cordial placement and ask why reorders stopped after the 10/26 week. Have the distributor rep visit Okoboji Avenue Liquor to check shelf stock and whether it was delisted, then take a reorder. In Linn County, have the Jagermeister rep pull account orders for the last 4 weeks versus the prior 8 and call on the biggest drops. Two alerts are held back while the data is checked, and 4 need no action. To prove what the program added, we compare 7 test counties against control counties. Against a control, false lift falls from 12% to 22% risk... "
-  },
   "346": {
-   "subject": "Ole Smoky program, week of November 23: 90% of pace, three stores to visit",
-   "body": "Ole Smoky is 13 weeks into a 26 week program with a growth goal of 8%. Cases to date are 4,261 against a goal to date of 4,761, so the program is at 90% of pace and -3% versus last year to date. At the current trend it projects to 8,035 cases against a program goal of 8,978. Three stores need a visit this week. At 7 Rayos Liquor Store, the distributor rep should ask why reorders stopped and pitch the core SKUs. At Hy-Vee Food Store (1192), the Ole Smoky rep should check shelf placement and inventory and secure a reorder. At Newton Quickstop, the distributor rep should confirm whether Ole Smoky is still on the shelf and take a reorder if it was missed. Two more alerts are held back while the data is checked, and two need no action. To prove what the program added, we compare 10 test counties against control counties, which cuts false lift from 26% to 36% less reliance on before and after alone."
+   "subject": "Ole Smoky program note, week of November 23",
+   "body": "After 13 of 26 weeks, the program has shipped 4,261 cases against a goal to date of 4,761, so it is running at 90% of pace and -3% versus last year to date. At the current trend it projects to 8,035 cases against the 8,978 case goal for 8% growth. Three accounts need action this week. At 7 Rayos Liquor Store, the Ole Smoky rep should visit to learn why orders moved to Park Street Imports and win back the shelf. At Hy-Vee Food Store (1192), the distributor rep should check shelf placement and reorders and ask whether a rival brand took the spot. At Newton Quickstop, the distributor rep should check stock, ask whether it was dropped or ran out, and offer a reorder. Two alerts are held back while the data is checked, and two need no action. To prove what the program added, we compare 10 test counties against control counties, which cut false lift compared with a simple before and after view."
   },
-  "772": {
-   "subject": "Program note for the week of November 23",
-   "body": "At week 13 of 26, the program has shipped 4,243 cases against a to-date goal of 4,121, which puts it at 103% of pace and +11% versus last year to date. At the current trend it projects to 8,225 cases against the 7,988 case goal for 8% growth. Two places need action this week. At Todd'S Shell, have the distributor rep visit to learn why the spiced rum and Canadian whisky items were dropped for USDP and pitch a reorder with a display or pricing offer. In Dickinson County, have the supplier rep pull October and November orders and visit the top accounts that stopped reordering. Three alerts are held back while we check the data, and two need no action. To prove what the program added, we compare 10 test counties against controls, because before-and-after reads showed false lift 81% of the time versus 30% against controls."
-  },
-  "420": {
-   "subject": "Moet Hennessy USA program note, week of November 23",
-   "body": "Good morning. After 13 of 26 weeks, the program has shipped 3,702 cases against a goal to date of 3,734, which puts it at 99% of pace and +7% versus last year to date. At the current trend it projects to 7,014 cases against the program goal of 7,074, so the gap is small and worth closing now. This week, act on Speedee Mart 1512: have the distributor rep visit to check the Hennessy shelf facings and ask why the store moved its imported brandy orders to Misa Imports. We are also holding back 3 alerts while we check the underlying data, and will share any that hold up. To prove what the program added, we compare 5 test counties against control counties rather than against last year. A before and after view shows false lift 73% of the time versus 20% against control, and the control comparison caught a true 10% lift 74% of the time using a 5% threshold."
-  },
-  "205": {
-   "subject": "Gallo growth program, week of November 23: on pace at 100%",
-   "body": "Thirteen of 26 weeks are done. Gallo has shipped 11,815 cases against a goal to date of 11,867, which is 100% of pace and +8% versus last year to date. At the current trend the program projects to 23,071 cases against the 23,173 case goal. Three places need action this week. At Wal-Mart 4256, have the distributor rep check vodka shelf placement and out-of-stocks and place a reorder. In Polk County, have the Gallo rep pull November vodka orders and call on the largest decliners. In Warren County, have the Gallo rep pull recent account-level vodka orders to find regular accounts that slowed or skipped. Another 5 alerts are held back while we check the data, and 5 need no action. To prove what the program added, we compare 10 test counties against controls. A before-and-after read showed false lift 92% of the time versus 14% against controls, and the control method caught a true 10% lift 82% of the time."
+  "192": {
+   "subject": "Week of November 23: program at 89% of pace, four places to act on",
+   "body": "Mast-Jagermeister US is 13 of 26 weeks into the program with 4,256 cases against a goal to date of 4,767, which is 89% of pace and -4% versus last year to date. At the current trend the program projects to 8,061 cases against the 9,030 case goal. Four places need action this week. At Sam'S Club 6568, have the rep ask the buyer why reorders stopped while Campari and Remy were reordered. At Hy-Vee Wine And Spirits (1544), check stock and place a holiday reorder if needed. At Okoboji Avenue Liquor, check stock and confirm whether the account switched brands. In Linn County, call the top accounts whose orders fell to learn why. Two alerts are held back while the data is checked. To prove what the program added, results in the 7 test counties are compared with control counties. When tested on a true lift of 10%, that comparison caught it 65% of the time."
   },
   "619": {
    "subject": "Campari America program note, week of November 23",
-   "body": "Halfway through the 26 week program, Campari America has shipped 5,369 cases against a goal to date of 5,534, which is 97% of pace and +5% versus last year to date. At the current trend the program projects to 10,671 cases against the goal of 10,998. There are no accounts or territories that need action this week. The 2 alerts that came in need no action, and none are held back for a data check. To show what the program added, we compare 8 test counties against control counties rather than against their own past results. In testing, before and after comparisons showed false lift 71% of the time versus 40% with a control, and the control method caught a true 10% lift 73% of the time, using a 5% lift threshold."
-  },
-  "125": {
-   "subject": "Cedar Ridge Vineyards: week of November 23 program note",
-   "body": "At the halfway mark, 13 of 26 weeks, the program has shipped 2,501 cases against a goal to date of 2,484, putting it at 101% of pace and +9% versus last year to date. At the current trend it projects to 5,252 cases against the program goal of 5,217 for 8% growth. There are no accounts or territories that need action from your team this week. Three alerts came in, and none of them call for a next step. To show what the program itself added, we are comparing 2 test counties against matched control counties rather than reading simple before and after numbers. In our testing, before and after comparisons showed false lift 71% of the time versus 43% with a control, and the control method caught a true 10% lift 66% of the time, so we will only credit gains that clear the 5% threshold against control."
+   "body": "After 13 of 26 weeks, the program has shipped 5,370 cases against a goal to date of 5,534, which puts it at 97% of pace and +5% versus last year to date. At the current trend it projects to 10,673 cases against the program goal of 10,998, so the gap is modest but worth closing in the back half. This week, act on Wal-Mart 1415: have the distributor rep visit the Spirit Lake store to check vodka and bourbon shelf placement and reorder status against Blue Ox and USDP facings. One other alert needs no action. To show what the program added, we compare 8 test counties against matched control counties rather than against their own past. In testing, a before-and-after read showed false lift 71% of the time versus 40% with controls, and controls caught a true 10% lift 73% of the time at a 5% threshold."
   },
   "300": {
-   "subject": "McCormick program note, week of November 23",
-   "body": "Thirteen of 26 weeks are done. The program has shipped 12,496 cases against a to-date goal of 14,060, which is 89% of pace and -4% versus last year to date. At the current trend it projects to 24,484 cases against the 27,548 case goal for 8% growth. Three places need action this week. At Newton Market, have the distributor rep check vodka shelf and pricing against Blue Ox and Gallo and place a reorder. At Uptown Liquor, LLC, have the rep check vodka and cream liqueur placement, pitch a reorder and ask whether Gallo replaced it. In Des Moines County, have the McCormick rep find which stores cut reorders since late October and visit the top lapsed accounts. Four alerts are held back while we check the data, and two need no action. To prove what the program added, we compare 10 test counties against control counties, which gives a 12% false lift rate and catches a true 10% lift 76% of the time at a 5% threshold."
+   "subject": "McCormick program, week of November 23: 89% of pace, three places to act",
+   "body": "McCormick is 13 of 26 weeks into the program. Shipments stand at 12,502 cases against a goal to date of 14,060, a pace of 89%, and -4% versus last year to date. At the current trend the program projects to 24,495 cases against the 27,548 case goal for 8% growth.\n\nAt Newton Market, have the distributor rep check vodka shelf and backstock and reorder if facings went to Blue Ox or Gallo. At Jack & Jill Store, have the rep check vodka stock and reorder against the Laird and USDP vodkas in the slot. In Des Moines County, have the McCormick field rep pull four weeks of account orders and call on the top three buyers who cut back. 4 more alerts are held while we check the data, and 2 need no action.\n\nTo show what the program added, we compare 10 test counties against control counties and count only lift above 5%. In testing, that comparison caught a true 10% lift 76% of the time."
+  },
+  "205": {
+   "subject": "Gallo growth program: week of November 23",
+   "body": "At 13 of 26 weeks, the program has shipped 11,815 cases against a to-date goal of 11,867, which puts pace at 100% of goal and +8% versus last year to date. At the current trend it projects to 23,071 cases against the 23,173 case goal. Four places need action this week. At Wal-Mart 4256, the distributor rep should check vodka shelf presence and reorder any delisted items. In Polk County, pull November account orders and call on the largest decliners. In Warren County, pull recent account orders and check shelf and price against McCormick and Blue Ox where orders fell. In Webster County, pull brandy and flavored vodka orders and visit the accounts that declined. Another 5 alerts are held back while the data is checked, and 4 need no action. To prove what the program added, we compare 10 test counties against controls. That method shows false lift 14% of the time versus 92% for before and after, and it catches a true 10% lift 82% of the time."
+  },
+  "420": {
+   "subject": "Moet Hennessy USA program note, week of November 23",
+   "body": "Good morning. After 13 of 26 weeks, the program has shipped 3,702 cases against a goal to date of 3,734, a pace of 99% and +7% versus last year to date. At the current trend it projects to 7,014 cases against the program goal of 7,074. One place needs action this week. At Speedee Mart 1512, have the distributor rep visit to confirm whether Misa Imports brandy replaced Hennessy and pitch a cognac reorder. We are also holding 3 alerts back while we check the underlying data. To prove what the program added, we compare 5 test counties against control counties rather than against last year. A simple before and after view shows false lift 73% of the time versus 20% with a control, and the control comparison caught a true 10% lift 74% of the time at a 5% threshold."
+  },
+  "125": {
+   "subject": "Cedar Ridge Vineyards program note, week of November 23",
+   "body": "Good morning. At week 13 of 26, the program has shipped 2,511 cases against a goal to date of 2,484, which puts it at 101% of pace and +9% versus last year to date. At the current trend it projects to 5,272 cases against the program goal of 5,217 for 8% growth. There are no accounts or territories that need action this week. Three alerts came in, and none of them call for a next step. To show what the program added, we are comparing 2 test counties against control counties rather than looking only at before and after. A simple before and after comparison shows false lift 71% of the time, while the control comparison lowers that to 43% and catches a true 10% lift 66% of the time, judged against a 5% lift threshold."
+  },
+  "772": {
+   "subject": "Program note, week of November 23",
+   "body": "At week 13 of 26, the program has shipped 4,243 cases against a goal to date of 4,121, a pace of 103% and +11% versus last year to date. At the current trend it projects to 8,225 cases against the program goal of 7,988, ahead of the 8% growth goal. Two places need action this week. At Todd'S Shell, have the supplier rep visit to learn why spiced rum and Canadian whisky orders moved to USDP and pitch to win back the shelf. In Dickinson County, have the rep pull account-level orders for the last 4 weeks against last year and visit the top accounts that dropped or stopped. Three alerts are held back while the data is checked, and 2 need no action. To prove what the program added, we compare 10 test counties against controls. Simple before-and-after reads showed false lift 81% of the time versus 30% with controls, and controls caught a true 10% lift 70% of the time."
   }
  }
 }
