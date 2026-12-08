@@ -184,6 +184,9 @@ def plant(panel, sw, stores, F, programs, vnames, rng):
             county = stores[s]["county"]
             share = cat_cases.sum() / max(1e-9, pv[pv["county"].eq(county) & pv["week"].isin(F.lookback)]["cases"].sum())
             rec_cases = pv[pv["store"].eq(s) & pv["week"].isin(F.recent)]["cases"].sum()
+            lw = pv[pv["store"].eq(s) & pv["week"].isin(F.lookback)].groupby("week")["cases"].sum()
+            if lw.max() > 0.35 * lw.sum():          # one stocking buy dominates: a gap here would look normal
+                continue
             if (rivals and share < 0.2 and cat_cases.max() >= C.LAPSE_MIN_CASES and rec_cases >= 2.0
                     and county not in used_counties):
                 cands.append((s, cat, rivals))

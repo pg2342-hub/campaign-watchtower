@@ -44,13 +44,12 @@
  "A043": "lost_to_competitor",
  "A044": null,
  "A045": "data_feed_gap",
- "A046": "lost_to_competitor",
- "A047": null,
- "A048": "lost_to_competitor",
- "A049": "account_stopped_everything",
- "A050": null,
- "A051": "data_feed_gap",
- "A052": null,
- "A053": "data_feed_gap",
- "A054": null
+ "A046": null,
+ "A047": "lost_to_competitor",
+ "A048": "account_stopped_everything",
+ "A049": null,
+ "A050": "data_feed_gap",
+ "A051": null,
+ "A052": "data_feed_gap",
+ "A053": null
 }
